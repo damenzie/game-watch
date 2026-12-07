@@ -1,0 +1,113 @@
+{
+ "updated": "2026-12-07T23:10:40+00:00",
+ "min_discount": 30,
+ "epic": {
+  "now": [
+   {
+    "title": "Strange Antiquities",
+    "url": "https://store.epicgames.com/en-US/p/e87a7fa33e704dedb97a9927f0750857",
+    "starts": "2026-12-03T16:00:00.000Z",
+    "ends": "2026-12-10T16:00:00.000Z"
+   }
+  ],
+  "upcoming": [
+   {
+    "title": "Mystery Game 1 - Holiday Sale 2026",
+    "url": "https://store.epicgames.com/en-US/p/[]",
+    "starts": "2026-12-10T16:00:00.000Z",
+    "ends": "2026-12-17T16:00:00.000Z"
+   }
+  ]
+ },
+ "steam": [
+  {
+   "id": 1091500,
+   "title": "Cyberpunk 2077",
+   "pct": 70,
+   "was": 4999,
+   "now": 1499,
+   "url": "https://store.steampowered.com/app/1091500"
+  },
+  {
+   "id": 2668510,
+   "title": "Red Dead Redemption",
+   "pct": 60,
+   "was": 3999,
+   "now": 1599,
+   "url": "https://store.steampowered.com/app/2668510"
+  },
+  {
+   "id": 3240220,
+   "title": "Grand Theft Auto V Enhanced",
+   "pct": 50,
+   "was": 2999,
+   "now": 1499,
+   "url": "https://store.steampowered.com/app/3240220"
+  },
+  {
+   "id": 3764200,
+   "title": "Resident Evil Requiem",
+   "pct": 43,
+   "was": 5999,
+   "now": 3419,
+   "url": "https://store.steampowered.com/app/3764200"
+  },
+  {
+   "id": 108600,
+   "title": "Project Zomboid",
+   "pct": 40,
+   "was": 2249,
+   "now": 1349,
+   "url": "https://store.steampowered.com/app/108600"
+  },
+  {
+   "id": 2138330,
+   "title": "Cyberpunk 2077: Phantom Liberty",
+   "pct": 40,
+   "was": 2499,
+   "now": 1499,
+   "url": "https://store.steampowered.com/app/2138330"
+  },
+  {
+   "id": 1030300,
+   "title": "Hollow Knight: Silksong",
+   "pct": 25,
+   "was": 1675,
+   "now": 1256,
+   "url": "https://store.steampowered.com/app/1030300"
+  },
+  {
+   "id": 5275590,
+   "title": "Dirt Town",
+   "pct": 20,
+   "was": 2029,
+   "now": 1623,
+   "url": "https://store.steampowered.com/app/5275590"
+  },
+  {
+   "id": 1799840,
+   "title": "Queen's Domain",
+   "pct": 20,
+   "was": 1599,
+   "now": 1279,
+   "url": "https://store.steampowered.com/app/1799840"
+  },
+  {
+   "id": 4139890,
+   "title": "TROLLHEIM: GNOMES",
+   "pct": 20,
+   "was": 1999,
+   "now": 1599,
+   "url": "https://store.steampowered.com/app/4139890"
+  }
+ ],
+ "wishlist": [],
+ "gamepass": {
+  "catalogue_size": 811,
+  "baseline_only": true,
+  "arrived": [],
+  "departed": [],
+  "announcements": [],
+  "leaving_parsed": []
+ }
+}
