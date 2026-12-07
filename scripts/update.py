@@ -29,7 +29,10 @@ def jget(url):
 def load(path, default):
     try:
         return json.loads(Path(path).read_text(encoding="utf-8"))
-    except Exception:
+    except FileNotFoundError:
+        return default
+    except Exception as e:
+        print(f"[warn] could not read {path} (invalid JSON? check commas and quotes): {e}", file=sys.stderr)
         return default
 
 
@@ -244,8 +247,17 @@ def main():
     data["steam"] = sorted(safe("steam", steam, prev.get("steam", [])), key=lambda x: -(x["pct"] or 0))[:40]
     data["wishlist"] = [wish(t) for t in cfg["titles"]]
     sid = str(cfg.get("steam_id") or "").strip()
-    data["steam_wishlist"] = (safe("steam wishlist", lambda: steam_wishlist(sid), prev.get("steam_wishlist", []))
-                              if sid else [])
+    wl, status = [], "no steam_id found in watchlist.json"
+    if sid:
+        try:
+            wl = steam_wishlist(sid)
+            status = f"ok: {len(wl)} items" if wl else "ok but 0 items: is the profile AND Game details set to Public?"
+        except Exception as e:
+            wl = prev.get("steam_wishlist", [])
+            status = f"error: {e}"
+            print(f"[warn] steam wishlist failed: {e}", file=sys.stderr)
+    print("steam wishlist:", status)
+    data["steam_wishlist"], data["steam_wishlist_status"] = wl, status
     gp_default = prev.get("gamepass", {"arrived": [], "departed": []})
     data["gamepass"] = safe("gamepass", lambda: gamepass(now, prev), gp_default)
     wire = safe("xbox wire", xbox_wire, {"announcements": [], "leaving_parsed": []})
