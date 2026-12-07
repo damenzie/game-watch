@@ -94,7 +94,7 @@ function sales(){
  D.epic.upcoming.forEach(function(x){E.push(card(x.title,"soon","from "+uk(x.starts),false,false))});
  M.events.forEach(function(r){if(new Date(r[1])<new Date())return;V.push(card(r[0],uk(r[1]),r[3],false,false))});
  D.steam.forEach(function(x){T.push(card(x.title,"-"+x.pct+"% · "+gbp(x.now),link("was "+gbp(x.was),x.url),match(x.title,null,x.id),false,null,x.id))});
- fill($("wl"),WL,12,D.steam_wishlist&&D.steam_wishlist.length?"Nothing on your wishlist is discounted right now.":"Set steam_id in watchlist.json to see your wishlist here.");
+ fill($("wl"),WL,12,D.steam_wishlist&&D.steam_wishlist.length?"Nothing on your wishlist is discounted right now.":"Steam wishlist: "+(D.steam_wishlist_status||"no status yet. Replace update.py and re-run the workflow."));
  fill($("epic"),E,6,"Nothing detected.");fill($("events"),V,6,"");fill($("steam"),T,12,"No data yet.");
 }
 function radar(){
