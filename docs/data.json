@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:22:21+00:00",
+ "updated": "2026-12-07T23:30:14+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
@@ -103,6 +103,7 @@
  ],
  "wishlist": [],
  "steam_wishlist": [],
+ "steam_wishlist_status": "no steam_id found in watchlist.json",
  "gamepass": {
   "catalogue_size": 811,
   "baseline_only": false,
