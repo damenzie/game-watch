@@ -8,92 +8,114 @@
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark;
 --bg:#f6f7f9;--card:#fff;--tx:#14171c;--mut:#5d6672;--line:#dfe3e8;--acc:#107c10;--acc2:#0b5cad;--bad:#b3261e;--hl:#fff4c2}
 @media(prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#181c22;--tx:#eceff3;--mut:#9aa4b1;--line:#2a313a;--acc:#4cc14c;--acc2:#6aa9ff;--bad:#ff8a80;--hl:#3b3410}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:860px;margin:0 auto;padding:16px}h1{font-size:1.5rem;margin:.2em 0}h2{font-size:1.1rem;margin:20px 0 6px}
-.sub,.mut{color:var(--mut);font-size:.88rem}nav{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap}
-nav button,.chip{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer}
-nav button[aria-selected=true],.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}.card.hl{background:var(--hl)}
-.row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.nm{font-weight:600}.when{font-weight:600;color:var(--acc)}.out .when{color:var(--bad)}
-a{color:var(--acc2)}.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-right:4px;color:var(--mut)}
-input[type=text]{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--tx);width:100%}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.hide{display:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:10px 14px}h1{font-size:1.25rem;margin:.1em 0}h2{font-size:.95rem;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+.mut{color:var(--mut);font-size:.82rem}nav{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap}
+nav button,.chip,.more{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:4px 12px;font:inherit;cursor:pointer}
+nav button[aria-selected=true],.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}.more{grid-column:1/-1;justify-self:start;font-size:.82rem}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:5px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 9px;min-width:0}.card.hl{background:var(--hl)}
+.row{display:flex;justify-content:space-between;gap:8px}.nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.when{font-weight:600;color:var(--acc);white-space:nowrap;font-size:.85rem}.out .when{color:var(--bad)}
+.sub2{font-size:.78rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}a{color:var(--acc2)}
+.tag{display:inline-block;font-size:.7rem;border:1px solid var(--line);border-radius:5px;padding:0 5px;margin-right:3px}.tag.s{border-color:var(--acc);color:var(--acc)}
+#sum{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0}#sum span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:.82rem}
+input[type=text]{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--tx);width:100%;max-width:420px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}.hide{display:none}
 </style>
 </head>
 <body>
 <main>
 <h1>🎮 Game Watch UK</h1>
-<p class="sub" id="upd">Loading…</p>
+<div class="mut" id="upd">Loading…</div>
+<div id="sum"></div>
 <nav role="tablist">
 <button role="tab" data-t="gp" aria-selected="true">Game Pass</button>
-<button role="tab" data-t="sales" aria-selected="false">Sales &amp; free games</button>
+<button role="tab" data-t="sales" aria-selected="false">Sales &amp; free</button>
 <button role="tab" data-t="radar" aria-selected="false">My radar</button>
 </nav>
 <section id="gp">
-<label class="mut"><input type="checkbox" id="only"> Only show games matching my radar</label>
-<h2>Detected changes</h2><div id="det"></div>
-<h2>Leaving soon</h2><div id="leaving"></div>
-<h2>Arriving</h2><div id="arriving"></div>
-<h2>Xbox Wire announcements</h2><div id="wire"></div>
+<label class="mut"><input type="checkbox" id="only"> Only matches from my radar</label>
+<div class="cols"><div><h2>Leaving soon</h2><div class="list" id="leaving"></div></div>
+<div><h2>Arriving (recent &amp; upcoming)</h2><div class="list" id="arriving"></div></div></div>
+<h2>Detected changes</h2><div class="list" id="det"></div>
+<h2>Xbox Wire</h2><div class="list" id="wire"></div>
 </section>
 <section id="sales" class="hide">
-<h2>Free on Epic</h2><div id="epic"></div>
-<h2>Key dates</h2><div id="events"></div>
-<h2>Steam specials (biggest discounts)</h2><div id="steam"></div>
+<h2>Your Steam wishlist on sale</h2><div class="list" id="wl"></div>
+<div class="cols"><div><h2>Free on Epic</h2><div class="list" id="epic"></div><h2>Key dates</h2><div class="list" id="events"></div></div>
+<div><h2>Steam specials</h2><div class="list" id="steam"></div></div></div>
 </section>
 <section id="radar" class="hide">
 <h2>Genres I like</h2><div class="chips" id="genres"></div>
 <h2>Keywords (comma separated)</h2><input type="text" id="kw" placeholder="e.g. soulslike, farming, roguelike">
-<h2>Watchlist prices</h2><div id="wish"></div>
-<p class="mut">Add titles to <code>watchlist.json</code> in the repo. Steam prices are in £; other stores come from CheapShark in US dollars.</p>
+<h2>Watchlist prices</h2><div class="list" id="wish"></div>
+<p class="mut">Titles go in <code>watchlist.json</code>; your Steam wishlist comes from the <code>steam_id</code> setting there.</p>
 </section>
 </main>
 <script>
-var GEN=["RPG","shooter","co-op","horror","sim","platformer","sports","adventure","strategy"],S={genres:[],kw:"",only:false},M={arriving:[],leaving:[],events:[]},D={epic:{now:[],upcoming:[]},steam:[],wishlist:[],gamepass:{}};
+var GEN=["RPG","shooter","co-op","horror","sim","platformer","sports","adventure","strategy"],S={genres:[],kw:"",only:false},M={arriving:[],leaving:[],events:[]},D={epic:{now:[],upcoming:[]},steam:[],wishlist:[],steam_wishlist:[],gamepass:{}};
 try{var p=JSON.parse(localStorage.getItem("gw"));if(p)S=Object.assign(S,p)}catch(e){}
 function save(){try{localStorage.setItem("gw",JSON.stringify(S))}catch(e){}}
 function $(i){return document.getElementById(i)}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-function row(a,b){var w=el("div","row");w.appendChild(el("span","nm",a));if(b)w.appendChild(el("span","when",b));return w}
 function link(t,u){var a=el("a",null,t);if(/^https:\/\//.test(u)){a.href=u;a.target="_blank";a.rel="noopener"}return a}
 function gbp(p){return p==null?"?":"£"+(p/100).toFixed(2)}
 function uk(iso){var d=new Date(iso);return isNaN(d)?"":d.toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/London"})}
-function match(n,g){n=n.toLowerCase();var k=S.kw.toLowerCase().split(",").map(function(s){return s.trim()}).filter(Boolean);
- return (g||[]).some(function(x){return S.genres.indexOf(x)>-1})||k.some(function(w){return n.indexOf(w)>-1})||(D.wishlist||[]).some(function(w){return n.indexOf(w.title.toLowerCase())>-1})}
 function days(iso){var a=new Date(iso+"T00:00:00"),t=new Date();t.setHours(0,0,0,0);return Math.round((a-t)/864e5)}
-function rel(n){return n<0?-n+" days ago":n===0?"today":n===1?"tomorrow":"in "+n+" days"}
-function fd(iso){return new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})}
-function tags(c,g){(g||[]).forEach(function(x){c.appendChild(el("span","tag",x))})}
+function rel(n){return n<0?-n+"d ago":n===0?"today":n===1?"tomorrow":"in "+n+"d"}
+function fd(iso){return new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"})}
+function isWL(n,id){n=n.toLowerCase();return (D.steam_wishlist||[]).some(function(w){return w.id===id||w.title.toLowerCase()===n})||(D.wishlist||[]).some(function(w){return n.indexOf(w.title.toLowerCase())>-1})}
+function match(n,g,id){var k=S.kw.toLowerCase().split(",").map(function(s){return s.trim()}).filter(Boolean);
+ return isWL(n,id)||(g||[]).some(function(x){return S.genres.indexOf(x)>-1})||k.some(function(w){return n.toLowerCase().indexOf(w)>-1})}
+function card(name,when,sub,hl,out,g,id){var c=el("div","card"+(hl?" hl":"")+(out?" out":"")),r=el("div","row");r.title=name;r.appendChild(el("span","nm",name));r.appendChild(el("span","when",when));c.appendChild(r);
+ var s=el("div","sub2");if(isWL(name,id))s.appendChild(el("span","tag s","★ wishlist"));(g||[]).forEach(function(x){s.appendChild(el("span","tag",x))});
+ if(sub){if(typeof sub==="string")s.appendChild(document.createTextNode(sub));else s.appendChild(sub)}c.appendChild(s);return c}
+function fill(box,nodes,n,empty){box.textContent="";nodes.slice(0,n).forEach(function(x){box.appendChild(x)});
+ if(!nodes.length&&empty)box.appendChild(el("div","mut",empty));
+ if(nodes.length>n){var b=el("button","more","Show "+(nodes.length-n)+" more");b.onclick=function(){nodes.slice(n).forEach(function(x){box.insertBefore(x,b)});b.remove()};box.appendChild(b)}}
 function gp(){
- var L=$("leaving"),A=$("arriving"),X=$("det"),W=$("wire");[L,A,X,W].forEach(function(n){n.textContent=""});
- var g=D.gamepass||{};
- (g.departed||[]).concat(g.arrived||[]).forEach(function(h){var c=el("div","card"+(match(h.title)?" hl":""));c.appendChild(row(h.title,(g.departed||[]).indexOf(h)>-1?"Left · "+h.date:"Added · "+h.date));X.appendChild(c)});
- if(!X.children.length)X.appendChild(el("p","mut",g.baseline_only?"Baseline recorded; changes will show from the next run.":"No catalogue changes detected yet."));
- (g.leaving_parsed||[]).forEach(function(t){var c=el("div","card out");c.appendChild(el("span",null,t));X.appendChild(c)});
- M.leaving.forEach(function(r){var m=match(r[1],r[2]);if(S.only&&!m)return;var n=days(r[0]),c=el("div","card out"+(m?" hl":""));c.appendChild(row(r[1],fd(r[0])+" · "+rel(n)));tags(c,r[2]);L.appendChild(c)});
- M.arriving.forEach(function(r){var m=match(r[1],r[3]);if(S.only&&!m)return;var n=days(r[0]),c=el("div","card"+(m?" hl":""));c.appendChild(row(r[1],n<=0?"Available now":fd(r[0])+" · "+rel(n)));c.appendChild(el("div","mut",r[2]));tags(c,r[3]);A.appendChild(c)});
- (g.announcements||[]).forEach(function(a){var c=el("div","card");c.appendChild(link(a.title,a.url));W.appendChild(c)});
+ var g=D.gamepass||{},L=[],A=[],X=[],W=[];
+ M.leaving.forEach(function(r){var n=days(r[0]),m=match(r[1],r[2]);if(n<-1||(S.only&&!m))return;L.push([n,card(r[1],fd(r[0])+" · "+rel(n),"",m,true,r[2])])});
+ L.sort(function(a,b){return a[0]-b[0]});
+ M.arriving.forEach(function(r){var n=days(r[0]),m=match(r[1],r[3]);if(n<-7||(S.only&&!m))return;A.push([n,card(r[1],n<=0?"now":fd(r[0])+" · "+rel(n),r[2],m,false,r[3])])});
+ A.sort(function(a,b){return b[0]-a[0]});
+ (g.departed||[]).concat(g.arrived||[]).forEach(function(h){X.push(card(h.title,((g.departed||[]).indexOf(h)>-1?"left ":"added ")+h.date,"",match(h.title),(g.departed||[]).indexOf(h)>-1))});
+ (g.leaving_parsed||[]).forEach(function(t){X.push(card(t,"","",false,true))});
+ (g.announcements||[]).forEach(function(a){var c=el("div","card");c.appendChild(link(a.title,a.url));W.push(c)});
+ fill($("leaving"),L.map(function(x){return x[1]}),12,"Nothing leaving soon.");
+ fill($("arriving"),A.map(function(x){return x[1]}),12,"Nothing new.");
+ fill($("det"),X,6,g.baseline_only?"Baseline recorded; changes appear from the next run.":"No catalogue changes detected yet.");
+ fill($("wire"),W,3,"");
 }
 function sales(){
- var E=$("epic"),V=$("events"),T=$("steam");[E,V,T].forEach(function(n){n.textContent=""});
- D.epic.now.forEach(function(x){var c=el("div","card"+(match(x.title)?" hl":""));c.appendChild(row(x.title,"free until "+uk(x.ends)));c.appendChild(link("Claim on Epic",x.url));E.appendChild(c)});
- D.epic.upcoming.forEach(function(x){var c=el("div","card");c.appendChild(row(x.title,"free from "+uk(x.starts)));E.appendChild(c)});
- if(!E.children.length)E.appendChild(el("p","mut","Nothing detected right now."));
- M.events.forEach(function(r){var d=new Date(r[1]),past=d<new Date(),c=el("div","card");c.appendChild(row(r[0],past?"Done":uk(r[1])));if(r[3])c.appendChild(el("div","mut",r[3]));V.appendChild(c)});
- D.steam.forEach(function(x){var c=el("div","card"+(match(x.title)?" hl":""));c.appendChild(row(x.title,"-"+x.pct+"% · "+gbp(x.now)));c.appendChild(el("div","mut","was "+gbp(x.was)+" · "));c.lastChild.appendChild(link("Steam",x.url));T.appendChild(c)});
+ var WL=[],E=[],V=[],T=[];
+ (D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).forEach(function(w){WL.push(card(w.title,"-"+w.pct+"% · "+gbp(w.now),link("Steam",w.url),true,false))});
+ D.epic.now.forEach(function(x){E.push(card(x.title,"free",link("Claim · until "+uk(x.ends),x.url),match(x.title),false))});
+ D.epic.upcoming.forEach(function(x){E.push(card(x.title,"soon","from "+uk(x.starts),false,false))});
+ M.events.forEach(function(r){if(new Date(r[1])<new Date())return;V.push(card(r[0],uk(r[1]),r[3],false,false))});
+ D.steam.forEach(function(x){T.push(card(x.title,"-"+x.pct+"% · "+gbp(x.now),link("was "+gbp(x.was),x.url),match(x.title,null,x.id),false,null,x.id))});
+ fill($("wl"),WL,12,D.steam_wishlist&&D.steam_wishlist.length?"Nothing on your wishlist is discounted right now.":"Set steam_id in watchlist.json to see your wishlist here.");
+ fill($("epic"),E,6,"Nothing detected.");fill($("events"),V,6,"");fill($("steam"),T,12,"No data yet.");
 }
 function radar(){
  var G=$("genres");G.textContent="";
  GEN.forEach(function(g){var b=el("button","chip"+(S.genres.indexOf(g)>-1?" on":""),g);b.onclick=function(){var i=S.genres.indexOf(g);i>-1?S.genres.splice(i,1):S.genres.push(g);save();radar();gp();sales()};G.appendChild(b)});
- $("kw").value=S.kw;var W=$("wish");W.textContent="";
- (D.wishlist||[]).forEach(function(w){var c=el("div","card"),s=w.steam;
-  c.appendChild(row(w.title,s?gbp(s.now)+(s.pct?" (-"+s.pct+"%)":""):"not on Steam"));
-  var d=el("div","mut");if(s)d.appendChild(link("Steam",s.url));
-  (w.deals_usd||[]).forEach(function(x){d.appendChild(document.createTextNode("  ·  "));d.appendChild(link(x.store+" $"+x.sale+(x.savings?" (-"+x.savings+"%)":""),x.url))});
-  c.appendChild(d);W.appendChild(c)});
- if(!W.children.length)W.appendChild(el("p","mut","Your watchlist is empty."));
+ $("kw").value=S.kw;var W=[];
+ (D.wishlist||[]).forEach(function(w){var s=w.steam,d=el("span");if(s)d.appendChild(link("Steam",s.url));
+  (w.deals_usd||[]).forEach(function(x){d.appendChild(document.createTextNode(" · "));d.appendChild(link(x.store+" $"+x.sale,x.url))});
+  W.push(card(w.title,s?gbp(s.now)+(s.pct?" (-"+s.pct+"%)":""):"n/a",d,false,false))});
+ fill($("wish"),W,12,"Your watchlist is empty.");
 }
-function all(){gp();sales();radar();var u=D.updated;$("upd").textContent=u?"Data refreshed "+uk(u)+" (UK time)":"No data file yet. Run the update workflow once."}
+function summary(){
+ var s=$("sum");s.textContent="";var g=D.gamepass||{};
+ var lv=M.leaving.filter(function(r){var n=days(r[0]);return n>=0&&n<=14}).length,ar=M.arriving.filter(function(r){var n=days(r[0]);return n>=-3&&n<=7}).length;
+ var wl=(D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).length;
+ var parts=[lv+" leaving in 14 days",ar+" arriving this week"];
+ if((D.steam_wishlist||[]).length)parts.push(wl+" wishlist on sale");
+ if(D.epic.now.length)parts.push("Epic free: "+D.epic.now.map(function(x){return x.title}).join(", "));
+ parts.forEach(function(t){s.appendChild(el("span",null,t))});
+}
+function all(){summary();gp();sales();radar();$("upd").textContent=D.updated?"Data refreshed "+uk(D.updated)+" (UK time)":"No data file yet. Run the update workflow once."}
 document.querySelectorAll("nav button").forEach(function(b){b.onclick=function(){document.querySelectorAll("nav button").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false")});["gp","sales","radar"].forEach(function(id){$(id).classList.toggle("hide",id!==b.dataset.t)})}});
 $("kw").oninput=function(){S.kw=this.value;save();gp();sales()};
 $("only").checked=!!S.only;$("only").onchange=function(){S.only=this.checked;save();gp()};
