@@ -104,6 +104,34 @@ def wish(title):
             "deals_usd": safe(f"cheapshark {title}", lambda: cheapshark(title), [])}
 
 
+# ---------- Steam wishlist (needs a public profile, "Game details" set to public) ----------
+def steam_wishlist(steamid):
+    d = jget("https://api.steampowered.com/IWishlistService/GetWishlist/v1/?" +
+             urllib.parse.urlencode({"steamid": steamid}))
+    ids = [i["appid"] for i in d["response"].get("items", [])]
+    return steam_items(ids)
+
+
+def steam_items(ids):
+    out = []
+    for n in range(0, len(ids), 100):
+        inp = {"ids": [{"appid": a} for a in ids[n:n + 100]],
+               "context": {"language": "english", "country_code": "GB"}, "data_request": {}}
+        d = jget("https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=" +
+                 urllib.parse.quote(json.dumps(inp)))
+        for it in d["response"].get("store_items", []):
+            b = it.get("best_purchase_option") or {}
+            def cents(k):
+                try:
+                    return int(b.get(k))
+                except (TypeError, ValueError):
+                    return None
+            out.append({"id": it.get("appid"), "title": it.get("name"), "pct": b.get("discount_pct") or 0,
+                        "now": cents("final_price_in_cents"), "was": cents("original_price_in_cents"),
+                        "url": f"https://store.steampowered.com/app/{it.get('appid')}"})
+    return sorted(out, key=lambda x: -x["pct"])
+
+
 # ---------- Game Pass ----------
 def catalogue_ids():
     ids = set()
@@ -191,6 +219,10 @@ def build_messages(prev, data, cfg):
         s = w.get("steam") or {}
         if s.get("pct", 0) >= cfg["min_discount"] and w["title"] not in old_sale:
             msgs.append(f"{w['title']} is {s['pct']}% off on Steam (£{s['now'] / 100:.2f})")
+    old_wl = {w["title"] for w in prev.get("steam_wishlist", []) if w["pct"] >= cfg["min_discount"]}
+    for w in data.get("steam_wishlist", []):
+        if w["pct"] >= cfg["min_discount"] and w["title"] not in old_wl and w["now"] is not None:
+            msgs.append(f"Wishlist: {w['title']} is {w['pct']}% off (£{w['now'] / 100:.2f})")
     watch = [t.lower() for t in cfg["titles"]]
     gp, old_gp = data["gamepass"], prev.get("gamepass") or {}
     for kind in ("arrived", "departed"):
@@ -204,13 +236,16 @@ def build_messages(prev, data, cfg):
 def main():
     DOCS.mkdir(exist_ok=True)
     STATE.mkdir(exist_ok=True)
-    cfg = {"titles": [], "min_discount": 30, **load(ROOT / "watchlist.json", {})}
+    cfg = {"titles": [], "min_discount": 30, "steam_id": "", **load(ROOT / "watchlist.json", {})}
     prev = load(DOCS / "data.json", {})
     now = datetime.now(timezone.utc)
     data = {"updated": now.isoformat(timespec="seconds"), "min_discount": cfg["min_discount"]}
     data["epic"] = safe("epic", epic, prev.get("epic", {"now": [], "upcoming": []}))
     data["steam"] = sorted(safe("steam", steam, prev.get("steam", [])), key=lambda x: -(x["pct"] or 0))[:40]
     data["wishlist"] = [wish(t) for t in cfg["titles"]]
+    sid = str(cfg.get("steam_id") or "").strip()
+    data["steam_wishlist"] = (safe("steam wishlist", lambda: steam_wishlist(sid), prev.get("steam_wishlist", []))
+                              if sid else [])
     gp_default = prev.get("gamepass", {"arrived": [], "departed": []})
     data["gamepass"] = safe("gamepass", lambda: gamepass(now, prev), gp_default)
     wire = safe("xbox wire", xbox_wire, {"announcements": [], "leaving_parsed": []})
