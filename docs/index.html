@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Game Watch UK</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark;
+--bg:#f6f7f9;--card:#fff;--tx:#14171c;--mut:#5d6672;--line:#dfe3e8;--acc:#107c10;--acc2:#0b5cad;--bad:#b3261e;--hl:#fff4c2}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#181c22;--tx:#eceff3;--mut:#9aa4b1;--line:#2a313a;--acc:#4cc14c;--acc2:#6aa9ff;--bad:#ff8a80;--hl:#3b3410}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px}h1{font-size:1.5rem;margin:.2em 0}h2{font-size:1.1rem;margin:20px 0 6px}
+.sub,.mut{color:var(--mut);font-size:.88rem}nav{display:flex;gap:6px;margin:12px 0;flex-wrap:wrap}
+nav button,.chip{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer}
+nav button[aria-selected=true],.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}.card.hl{background:var(--hl)}
+.row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.nm{font-weight:600}.when{font-weight:600;color:var(--acc)}.out .when{color:var(--bad)}
+a{color:var(--acc2)}.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-right:4px;color:var(--mut)}
+input[type=text]{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--tx);width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.hide{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1>🎮 Game Watch UK</h1>
+<p class="sub" id="upd">Loading…</p>
+<nav role="tablist">
+<button role="tab" data-t="gp" aria-selected="true">Game Pass</button>
+<button role="tab" data-t="sales" aria-selected="false">Sales &amp; free games</button>
+<button role="tab" data-t="radar" aria-selected="false">My radar</button>
+</nav>
+<section id="gp">
+<label class="mut"><input type="checkbox" id="only"> Only show games matching my radar</label>
+<h2>Detected changes</h2><div id="det"></div>
+<h2>Leaving soon</h2><div id="leaving"></div>
+<h2>Arriving</h2><div id="arriving"></div>
+<h2>Xbox Wire announcements</h2><div id="wire"></div>
+</section>
+<section id="sales" class="hide">
+<h2>Free on Epic</h2><div id="epic"></div>
+<h2>Key dates</h2><div id="events"></div>
+<h2>Steam specials (biggest discounts)</h2><div id="steam"></div>
+</section>
+<section id="radar" class="hide">
+<h2>Genres I like</h2><div class="chips" id="genres"></div>
+<h2>Keywords (comma separated)</h2><input type="text" id="kw" placeholder="e.g. soulslike, farming, roguelike">
+<h2>Watchlist prices</h2><div id="wish"></div>
+<p class="mut">Add titles to <code>watchlist.json</code> in the repo. Steam prices are in £; other stores come from CheapShark in US dollars.</p>
+</section>
+</main>
+<script>
+var GEN=["RPG","shooter","co-op","horror","sim","platformer","sports","adventure","strategy"],S={genres:[],kw:"",only:false},M={arriving:[],leaving:[],events:[]},D={epic:{now:[],upcoming:[]},steam:[],wishlist:[],gamepass:{}};
+try{var p=JSON.parse(localStorage.getItem("gw"));if(p)S=Object.assign(S,p)}catch(e){}
+function save(){try{localStorage.setItem("gw",JSON.stringify(S))}catch(e){}}
+function $(i){return document.getElementById(i)}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function row(a,b){var w=el("div","row");w.appendChild(el("span","nm",a));if(b)w.appendChild(el("span","when",b));return w}
+function link(t,u){var a=el("a",null,t);if(/^https:\/\//.test(u)){a.href=u;a.target="_blank";a.rel="noopener"}return a}
+function gbp(p){return p==null?"?":"£"+(p/100).toFixed(2)}
+function uk(iso){var d=new Date(iso);return isNaN(d)?"":d.toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/London"})}
+function match(n,g){n=n.toLowerCase();var k=S.kw.toLowerCase().split(",").map(function(s){return s.trim()}).filter(Boolean);
+ return (g||[]).some(function(x){return S.genres.indexOf(x)>-1})||k.some(function(w){return n.indexOf(w)>-1})||(D.wishlist||[]).some(function(w){return n.indexOf(w.title.toLowerCase())>-1})}
+function days(iso){var a=new Date(iso+"T00:00:00"),t=new Date();t.setHours(0,0,0,0);return Math.round((a-t)/864e5)}
+function rel(n){return n<0?-n+" days ago":n===0?"today":n===1?"tomorrow":"in "+n+" days"}
+function fd(iso){return new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})}
+function tags(c,g){(g||[]).forEach(function(x){c.appendChild(el("span","tag",x))})}
+function gp(){
+ var L=$("leaving"),A=$("arriving"),X=$("det"),W=$("wire");[L,A,X,W].forEach(function(n){n.textContent=""});
+ var g=D.gamepass||{};
+ (g.departed||[]).concat(g.arrived||[]).forEach(function(h){var c=el("div","card"+(match(h.title)?" hl":""));c.appendChild(row(h.title,(g.departed||[]).indexOf(h)>-1?"Left · "+h.date:"Added · "+h.date));X.appendChild(c)});
+ if(!X.children.length)X.appendChild(el("p","mut",g.baseline_only?"Baseline recorded; changes will show from the next run.":"No catalogue changes detected yet."));
+ (g.leaving_parsed||[]).forEach(function(t){var c=el("div","card out");c.appendChild(el("span",null,t));X.appendChild(c)});
+ M.leaving.forEach(function(r){var m=match(r[1],r[2]);if(S.only&&!m)return;var n=days(r[0]),c=el("div","card out"+(m?" hl":""));c.appendChild(row(r[1],fd(r[0])+" · "+rel(n)));tags(c,r[2]);L.appendChild(c)});
+ M.arriving.forEach(function(r){var m=match(r[1],r[3]);if(S.only&&!m)return;var n=days(r[0]),c=el("div","card"+(m?" hl":""));c.appendChild(row(r[1],n<=0?"Available now":fd(r[0])+" · "+rel(n)));c.appendChild(el("div","mut",r[2]));tags(c,r[3]);A.appendChild(c)});
+ (g.announcements||[]).forEach(function(a){var c=el("div","card");c.appendChild(link(a.title,a.url));W.appendChild(c)});
+}
+function sales(){
+ var E=$("epic"),V=$("events"),T=$("steam");[E,V,T].forEach(function(n){n.textContent=""});
+ D.epic.now.forEach(function(x){var c=el("div","card"+(match(x.title)?" hl":""));c.appendChild(row(x.title,"free until "+uk(x.ends)));c.appendChild(link("Claim on Epic",x.url));E.appendChild(c)});
+ D.epic.upcoming.forEach(function(x){var c=el("div","card");c.appendChild(row(x.title,"free from "+uk(x.starts)));E.appendChild(c)});
+ if(!E.children.length)E.appendChild(el("p","mut","Nothing detected right now."));
+ M.events.forEach(function(r){var d=new Date(r[1]),past=d<new Date(),c=el("div","card");c.appendChild(row(r[0],past?"Done":uk(r[1])));if(r[3])c.appendChild(el("div","mut",r[3]));V.appendChild(c)});
+ D.steam.forEach(function(x){var c=el("div","card"+(match(x.title)?" hl":""));c.appendChild(row(x.title,"-"+x.pct+"% · "+gbp(x.now)));c.appendChild(el("div","mut","was "+gbp(x.was)+" · "));c.lastChild.appendChild(link("Steam",x.url));T.appendChild(c)});
+}
+function radar(){
+ var G=$("genres");G.textContent="";
+ GEN.forEach(function(g){var b=el("button","chip"+(S.genres.indexOf(g)>-1?" on":""),g);b.onclick=function(){var i=S.genres.indexOf(g);i>-1?S.genres.splice(i,1):S.genres.push(g);save();radar();gp();sales()};G.appendChild(b)});
+ $("kw").value=S.kw;var W=$("wish");W.textContent="";
+ (D.wishlist||[]).forEach(function(w){var c=el("div","card"),s=w.steam;
+  c.appendChild(row(w.title,s?gbp(s.now)+(s.pct?" (-"+s.pct+"%)":""):"not on Steam"));
+  var d=el("div","mut");if(s)d.appendChild(link("Steam",s.url));
+  (w.deals_usd||[]).forEach(function(x){d.appendChild(document.createTextNode("  ·  "));d.appendChild(link(x.store+" $"+x.sale+(x.savings?" (-"+x.savings+"%)":""),x.url))});
+  c.appendChild(d);W.appendChild(c)});
+ if(!W.children.length)W.appendChild(el("p","mut","Your watchlist is empty."));
+}
+function all(){gp();sales();radar();var u=D.updated;$("upd").textContent=u?"Data refreshed "+uk(u)+" (UK time)":"No data file yet. Run the update workflow once."}
+document.querySelectorAll("nav button").forEach(function(b){b.onclick=function(){document.querySelectorAll("nav button").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false")});["gp","sales","radar"].forEach(function(id){$(id).classList.toggle("hide",id!==b.dataset.t)})}});
+$("kw").oninput=function(){S.kw=this.value;save();gp();sales()};
+$("only").checked=!!S.only;$("only").onchange=function(){S.only=this.checked;save();gp()};
+function load(u,f){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(f).catch(function(){})}
+Promise.all([load("manual.json",function(j){M=Object.assign(M,j)}),load("data.json",function(j){D=Object.assign(D,j)})]).then(all);
+</script>
+</body>
+</html>
