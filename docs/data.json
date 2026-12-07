@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:30:14+00:00",
+ "updated": "2026-12-07T23:33:33+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
@@ -102,8 +102,129 @@
   }
  ],
  "wishlist": [],
- "steam_wishlist": [],
- "steam_wishlist_status": "no steam_id found in watchlist.json",
+ "steam_wishlist": [
+  {
+   "id": 1096530,
+   "title": "Solasta: Crown of the Magister",
+   "pct": 75,
+   "now": 624,
+   "was": 2499,
+   "url": "https://store.steampowered.com/app/1096530"
+  },
+  {
+   "id": 4854120,
+   "title": "Ski Lines: Trail Map",
+   "pct": 10,
+   "now": 953,
+   "was": 1059,
+   "url": "https://store.steampowered.com/app/4854120"
+  },
+  {
+   "id": 281990,
+   "title": "Stellaris",
+   "pct": 0,
+   "now": 4199,
+   "was": null,
+   "url": "https://store.steampowered.com/app/281990"
+  },
+  {
+   "id": 294100,
+   "title": "RimWorld",
+   "pct": 0,
+   "now": 2849,
+   "was": null,
+   "url": "https://store.steampowered.com/app/294100"
+  },
+  {
+   "id": 365360,
+   "title": "Battle Brothers",
+   "pct": 0,
+   "now": 2499,
+   "was": null,
+   "url": "https://store.steampowered.com/app/365360"
+  },
+  {
+   "id": 441830,
+   "title": "I am Setsuna",
+   "pct": 0,
+   "now": 2999,
+   "was": null,
+   "url": "https://store.steampowered.com/app/441830"
+  },
+  {
+   "id": 465490,
+   "title": "Stellar Tactics",
+   "pct": 0,
+   "now": 1675,
+   "was": null,
+   "url": "https://store.steampowered.com/app/465490"
+  },
+  {
+   "id": 1043810,
+   "title": "Tactical Breach Wizards",
+   "pct": 0,
+   "now": 1675,
+   "was": null,
+   "url": "https://store.steampowered.com/app/1043810"
+  },
+  {
+   "id": 1152340,
+   "title": "Book of Travels",
+   "pct": 0,
+   "now": 459,
+   "was": null,
+   "url": "https://store.steampowered.com/app/1152340"
+  },
+  {
+   "id": 1155970,
+   "title": "Roadwarden",
+   "pct": 0,
+   "now": 829,
+   "was": null,
+   "url": "https://store.steampowered.com/app/1155970"
+  },
+  {
+   "id": 1295660,
+   "title": "Sid Meier's Civilization VII",
+   "pct": 0,
+   "now": 5999,
+   "was": null,
+   "url": "https://store.steampowered.com/app/1295660"
+  },
+  {
+   "id": 1817070,
+   "title": "Marvel’s Spider-Man Remastered",
+   "pct": 0,
+   "now": 4999,
+   "was": null,
+   "url": "https://store.steampowered.com/app/1817070"
+  },
+  {
+   "id": 2178480,
+   "title": "Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island",
+   "pct": 0,
+   "now": 3499,
+   "was": null,
+   "url": "https://store.steampowered.com/app/2178480"
+  },
+  {
+   "id": 2186680,
+   "title": "Warhammer 40,000: Rogue Trader",
+   "pct": 0,
+   "now": 4299,
+   "was": null,
+   "url": "https://store.steampowered.com/app/2186680"
+  },
+  {
+   "id": 1158310,
+   "title": "Crusader Kings III",
+   "pct": 0,
+   "now": 4199,
+   "was": null,
+   "url": "https://store.steampowered.com/app/1158310"
+  }
+ ],
+ "steam_wishlist_status": "ok: 15 items",
  "gamepass": {
   "catalogue_size": 811,
   "baseline_only": false,
