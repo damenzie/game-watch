@@ -6,36 +6,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;
---bg:#0a0d14;--card:#121724;--card2:#171e2e;--tx:#e8ebf2;--mut:#8a94a8;--line:#222a3b;--acc:#7c5cff;--acc2:#8fb4ff;--ok:#34d399;--bad:#ff6b81;--star:#f5b942;--hl:rgba(124,92,255,.16)}
+--bg:#080b12;--card:#111726;--card2:#172036;--tx:#eef1f8;--mut:#8d98b0;--line:#222c42;--acc:#8b6cff;--acc2:#9cc0ff;--ok:#2ee6a6;--bad:#ff4d6d;--star:#ffc247;--pink:#ff5fb7}
 *{box-sizing:border-box}
-body{margin:0;color:var(--tx);font:14px/1.4 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg) radial-gradient(900px 420px at 12% -8%,rgba(124,92,255,.22),transparent 60%),radial-gradient(700px 380px at 95% 0,rgba(52,211,153,.10),transparent 55%) no-repeat fixed}
-main{max-width:1180px;margin:0 auto;padding:16px 16px 40px}
-h1{font-size:1.5rem;margin:.1em 0 .1em;font-weight:750;letter-spacing:-.02em;background:linear-gradient(90deg,#fff,#b7a8ff 60%,#7ee0b8);-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{font-size:.72rem;margin:18px 0 8px;text-transform:uppercase;letter-spacing:.12em;color:var(--mut);font-weight:700}
-.mut{color:var(--mut);font-size:.82rem}
-nav{display:inline-flex;gap:2px;margin:12px 0 4px;padding:3px;background:var(--card);border:1px solid var(--line);border-radius:12px;flex-wrap:wrap}
-nav button{border:0;background:transparent;color:var(--mut);border-radius:9px;padding:7px 16px;font:inherit;font-weight:600;cursor:pointer;transition:.15s}
-nav button:hover{color:var(--tx)}nav button[aria-selected=true]{background:var(--acc);color:#fff;box-shadow:0 4px 18px rgba(124,92,255,.35)}
-.chip,.more{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:5px 13px;font:inherit;cursor:pointer;transition:.15s}
-.chip:hover,.more:hover{border-color:var(--acc);background:var(--card2)}.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
-.more{grid-column:1/-1;justify-self:start;font-size:.82rem;color:var(--acc2)}
-.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:7px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 22px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 11px;min-width:0;transition:.15s}
-.card:hover{background:var(--card2);border-color:#2e3850;transform:translateY(-1px)}
-.card.hl{background:var(--hl);border-color:rgba(124,92,255,.55)}
-.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+body{margin:0;color:var(--tx);font:13.5px/1.35 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg) radial-gradient(800px 380px at 10% -6%,rgba(139,108,255,.32),transparent 60%),radial-gradient(700px 360px at 98% 0,rgba(46,230,166,.16),transparent 55%),radial-gradient(600px 300px at 60% 105%,rgba(255,95,183,.10),transparent 60%) no-repeat fixed}
+main{max-width:1180px;margin:0 auto;padding:12px 14px 36px}
+h1{font-size:1.45rem;margin:.1em 0;font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,#fff,#c3b4ff 45%,#5cf0bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:.7rem;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.13em;color:var(--mut);font-weight:800;display:flex;align-items:center;gap:7px}
+h2:before{content:"";width:8px;height:8px;border-radius:3px;background:var(--c,var(--acc));box-shadow:0 0 10px var(--c,var(--acc))}
+.mut{color:var(--mut);font-size:.8rem}
+nav{display:inline-flex;gap:2px;margin:10px 0 2px;padding:3px;background:var(--card);border:1px solid var(--line);border-radius:12px;flex-wrap:wrap}
+nav button{border:0;background:transparent;color:var(--mut);border-radius:9px;padding:6px 15px;font:inherit;font-weight:700;cursor:pointer;transition:.15s}
+nav button:hover{color:var(--tx)}nav button[aria-selected=true]{background:linear-gradient(135deg,var(--acc),var(--pink));color:#fff;box-shadow:0 4px 18px rgba(139,108,255,.45)}
+.chip,.more{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:4px 12px;font:inherit;cursor:pointer;transition:.15s}
+.chip:hover,.more:hover{border-color:var(--acc);background:var(--card2)}.chip.on{background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 0 12px rgba(139,108,255,.5)}
+.more{grid-column:1/-1;justify-self:start;font-size:.8rem;color:var(--acc2)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:5px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c,var(--line));border-radius:8px;padding:5px 9px;min-width:0;transition:.15s}
+.card:hover{background:var(--card2);transform:translateY(-1px)}.card.hl{background:linear-gradient(90deg,rgba(139,108,255,.22),var(--card) 70%);--c:var(--acc)}
+.card.k-ok{--c:var(--ok)}.card.k-bad{--c:var(--bad)}.card.k-star{--c:var(--star)}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .nm{font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.when{font-weight:650;color:var(--ok);white-space:nowrap;font-size:.82rem}.out .when{color:var(--bad)}
-.sub2{font-size:.76rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.when{font-weight:700;color:var(--ok);white-space:nowrap;font-size:.8rem}.k-bad .when,.out .when{color:var(--bad)}.k-star .when{color:var(--star)}
+.sub2{font-size:.74rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 a{color:var(--acc2);text-decoration:none}a:hover{text-decoration:underline}
-.tag{display:inline-block;font-size:.68rem;border:1px solid var(--line);background:#0e1320;border-radius:6px;padding:0 6px;margin-right:4px;color:var(--mut)}
-.tag.s{border-color:rgba(245,185,66,.5);color:var(--star);background:rgba(245,185,66,.08)}
-#sum{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 2px}
-#sum span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.8rem;color:var(--tx)}
-input[type=text]{font:inherit;padding:8px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--tx);width:100%;max-width:420px}
-input:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}input[type=checkbox]{accent-color:var(--acc)}
-code{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 5px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.hide{display:none}
+.tag{display:inline-block;font-size:.66rem;border:1px solid var(--line);background:#0b1020;border-radius:5px;padding:0 5px;margin-right:3px;color:var(--mut)}
+.tag.g{border-color:rgba(46,230,166,.6);color:var(--ok)}.tag.l{border-color:rgba(255,95,183,.7);color:var(--pink)}.tag.s{border-color:rgba(255,194,71,.55);color:var(--star)}
+.badge{font-size:.62rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;border-radius:5px;padding:1px 6px;margin-right:6px;color:#071018;background:var(--c,var(--acc))}
+.b-ok{--c:var(--ok)}.b-bad{--c:var(--bad)}.b-star{--c:var(--star)}.b-pink{--c:var(--pink)}.b-acc{--c:var(--acc);color:#fff}
+.x{border:0;background:none;color:var(--mut);cursor:pointer;font-size:1rem;line-height:1;padding:0 2px}.x:hover{color:var(--bad)}
+.gh{display:flex;align-items:baseline;gap:8px;margin:9px 0 4px;font-weight:800}.gh span{font-size:.75rem;font-weight:700;padding:0 8px;border-radius:999px;background:var(--c);color:#071018}
+.gh.in{--c:var(--ok)}.gh.out{--c:var(--bad)}.gh em{font-style:normal;font-weight:600;color:var(--mut);font-size:.74rem}
+.pills{display:flex;flex-wrap:wrap;gap:4px}
+.pill{display:inline-flex;align-items:baseline;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:7px;padding:2px 8px;font-weight:600;font-size:.82rem}
+.pill i{font-style:normal;font-weight:600;font-size:.64rem;color:var(--mut)}.pill b{color:var(--star)}
+.pill.in{border-color:rgba(46,230,166,.45);background:rgba(46,230,166,.07)}.pill.out{border-color:rgba(255,77,109,.5);background:rgba(255,77,109,.08)}
+.pill.hl{background:linear-gradient(90deg,rgba(139,108,255,.35),rgba(139,108,255,.12));border-color:var(--acc);box-shadow:0 0 10px rgba(139,108,255,.35)}
+#sum{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0}
+#sum span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:.78rem}
+#sum span:nth-child(1){border-color:rgba(255,77,109,.6)}#sum span:nth-child(2){border-color:rgba(46,230,166,.6)}#sum span:nth-child(n+3){border-color:rgba(255,194,71,.6)}
+input[type=text]{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--tx);width:100%;max-width:420px}
+input:focus,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}input[type=checkbox]{accent-color:var(--acc)}
+details{margin:12px 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px}summary{cursor:pointer;font-weight:700;color:var(--acc2)}
+code{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 5px}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.hide{display:none}
 </style>
 </head>
 <body>
@@ -46,29 +58,34 @@ code{background:var(--card);border:1px solid var(--line);border-radius:5px;paddi
 <nav role="tablist">
 <button role="tab" data-t="gp" aria-selected="true">Game Pass</button>
 <button role="tab" data-t="sales" aria-selected="false">Sales &amp; free</button>
-<button role="tab" data-t="radar" aria-selected="false">My radar</button>
+<button role="tab" data-t="radar" aria-selected="false">For you</button>
 </nav>
 <section id="gp">
 <label class="mut"><input type="checkbox" id="only"> Only matches from my radar</label>
-<div class="cols"><div><h2>Leaving soon</h2><div class="list" id="leaving"></div></div>
-<div><h2>Arriving (recent &amp; upcoming)</h2><div class="list" id="arriving"></div></div></div>
-<h2>Detected changes</h2><div class="list" id="det"></div>
-<h2>Xbox Wire</h2><div class="list" id="wire"></div>
+<div class="cols"><div><h2 style="--c:var(--bad)">Leaving</h2><div id="leaving"></div></div>
+<div><h2 style="--c:var(--ok)">Arriving</h2><div id="arriving"></div></div></div>
+<h2>Detected changes</h2><div class="pills" id="det"></div>
+<h2>Xbox Wire</h2><div class="pills" id="wire"></div>
 </section>
 <section id="sales" class="hide">
-<h2>Your Steam wishlist on sale</h2><div class="list" id="wl"></div>
-<div class="cols"><div><h2>Free on Epic</h2><div class="list" id="epic"></div><h2>Key dates</h2><div class="list" id="events"></div></div>
-<div><h2>Steam specials</h2><div class="list" id="steam"></div></div></div>
+<h2 style="--c:var(--star)">Your Steam wishlist on sale</h2><div class="list" id="wl"></div>
+<div class="cols"><div><h2 style="--c:var(--ok)">Free on Epic</h2><div class="list" id="epic"></div><h2>Key dates</h2><div class="list" id="events"></div></div>
+<div><h2 style="--c:var(--pink)">Specials by store</h2><div class="chips" id="stores"></div><div class="list" id="steam"></div></div></div>
 </section>
 <section id="radar" class="hide">
-<h2>Genres I like</h2><div class="chips" id="genres"></div>
-<h2>Keywords (comma separated)</h2><input type="text" id="kw" placeholder="e.g. soulslike, farming, roguelike">
+<details><summary>Tune my radar</summary>
+<div class="chips" id="genres"></div>
+<input type="text" id="kw" placeholder="Keywords, comma separated (soulslike, farming…)">
+<p class="mut">Titles live in <code>watchlist.json</code>. <button class="more" id="reset">Restore hidden items</button></p></details>
+<h2 id="h0" style="--c:var(--ok)">Already on Game Pass</h2><div class="list" id="f0"></div>
+<h2 style="--c:var(--bad)">Act soon</h2><div class="list" id="f1"></div>
+<h2 style="--c:var(--star)">Deals for you</h2><div class="list" id="f2"></div>
+<h2 style="--c:var(--ok)">New on Game Pass</h2><div class="list" id="f3"></div>
 <h2>Watchlist prices</h2><div class="list" id="wish"></div>
-<p class="mut">Titles go in <code>watchlist.json</code>; your Steam wishlist comes from the <code>steam_id</code> setting there.</p>
 </section>
 </main>
 <script>
-var GEN=["RPG","shooter","co-op","horror","sim","platformer","sports","adventure","strategy"],S={genres:[],kw:"",only:false},M={arriving:[],leaving:[],events:[]},D={epic:{now:[],upcoming:[]},steam:[],wishlist:[],steam_wishlist:[],gamepass:{}};
+var GEN=["RPG","shooter","co-op","horror","sim","platformer","sports","adventure","strategy"],S={genres:[],kw:"",only:false,hidden:{},store:"steam"},M={arriving:[],leaving:[],events:[]},D={epic:{now:[],upcoming:[]},steam:[],wishlist:[],steam_wishlist:[],gog:[],humble:[],usd_gbp:null,gamepass:{}};
 try{var p=JSON.parse(localStorage.getItem("gw"));if(p)S=Object.assign(S,p)}catch(e){}
 function save(){try{localStorage.setItem("gw",JSON.stringify(S))}catch(e){}}
 function $(i){return document.getElementById(i)}
@@ -77,62 +94,88 @@ function link(t,u){var a=el("a",null,t);if(/^https:\/\//.test(u)){a.href=u;a.tar
 function gbp(p){return p==null?"?":"£"+(p/100).toFixed(2)}
 function uk(iso){var d=new Date(iso);return isNaN(d)?"":d.toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/London"})}
 function days(iso){var a=new Date(iso+"T00:00:00"),t=new Date();t.setHours(0,0,0,0);return Math.round((a-t)/864e5)}
+function dto(iso){return Math.ceil((new Date(iso)-new Date())/864e5)}
 function rel(n){return n<0?-n+"d ago":n===0?"today":n===1?"tomorrow":"in "+n+"d"}
-function fd(iso){return new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"})}
-function isWL(n,id){n=n.toLowerCase();return (D.steam_wishlist||[]).some(function(w){return w.id===id||w.title.toLowerCase()===n})||(D.wishlist||[]).some(function(w){return n.indexOf(w.title.toLowerCase())>-1})}
+function fd(iso){return new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})}
+function isWL(n,id){n=n.toLowerCase();return (D.steam_wishlist||[]).some(function(w){return w.id===id||(w.title.length>=6&&n.indexOf(w.title.toLowerCase())>-1)})||(D.wishlist||[]).some(function(w){return n.indexOf(w.title.toLowerCase())>-1})}
 function match(n,g,id){var k=S.kw.toLowerCase().split(",").map(function(s){return s.trim()}).filter(Boolean);
  return isWL(n,id)||(g||[]).some(function(x){return S.genres.indexOf(x)>-1})||k.some(function(w){return n.toLowerCase().indexOf(w)>-1})}
-function card(name,when,sub,hl,out,g,id){var c=el("div","card"+(hl?" hl":"")+(out?" out":"")),r=el("div","row");r.title=name;r.appendChild(el("span","nm",name));r.appendChild(el("span","when",when));c.appendChild(r);
- var s=el("div","sub2");if(isWL(name,id))s.appendChild(el("span","tag s","★ wishlist"));(g||[]).forEach(function(x){s.appendChild(el("span","tag",x))});
- if(sub){if(typeof sub==="string")s.appendChild(document.createTextNode(sub));else s.appendChild(sub)}c.appendChild(s);return c}
+function onGP(n){n=n.toLowerCase();return ((D.gamepass||{}).wishlist_matches||[]).find(function(m){return m.title.toLowerCase()===n})}
+function usd(v){var x=parseFloat(v),r=D.usd_gbp;return "$"+x.toFixed(2)+(r?" (≈£"+(x*r).toFixed(2)+")":"")}
+function lowTag(l){return l&&l.flag==="low"?"🔥 all-time low":l&&l.flag==="near"?"near all-time low":""}
+function card(name,when,sub,hl,kind,g,id,low){var c=el("div","card"+(hl?" hl":"")+(kind?" k-"+kind:"")),r=el("div","row");r.title=name;r.appendChild(el("span","nm",name));r.appendChild(el("span","when",when));c.appendChild(r);
+ var s=el("div","sub2");if(isWL(name,id))s.appendChild(el("span","tag s","★ wishlist"));var gm=onGP(name);if(gm)s.appendChild(el("span","tag g","✓ Game Pass"));var lt=lowTag(low);if(lt)s.appendChild(el("span","tag l",lt));(g||[]).forEach(function(x){s.appendChild(el("span","tag",x))});
+ if(sub){if(typeof sub==="string")s.appendChild(document.createTextNode(sub));else s.appendChild(sub)}if(s.childNodes.length)c.appendChild(s);return c}
 function fill(box,nodes,n,empty){box.textContent="";nodes.slice(0,n).forEach(function(x){box.appendChild(x)});
  if(!nodes.length&&empty)box.appendChild(el("div","mut",empty));
  if(nodes.length>n){var b=el("button","more","Show "+(nodes.length-n)+" more");b.onclick=function(){nodes.slice(n).forEach(function(x){box.insertBefore(x,b)});b.remove()};box.appendChild(b)}}
+function tier(t){return (t||"").replace("Ultimate","U").replace("Premium","P").replace("Game Pass members","all").replace(/ · /g,"·")}
+function pill(name,cls,extra,id,tip){var s=el("span","pill "+cls);if(isWL(name,id))s.appendChild(el("b",null,"★"));s.appendChild(document.createTextNode(name));if(extra)s.appendChild(el("i",null,extra));if(tip)s.title=tip;return s}
+function grouped(box,items,kind,empty){box.textContent="";var by={};items.forEach(function(x){(by[x.d]=by[x.d]||[]).push(x)});
+ var ks=Object.keys(by).sort(function(a,b){var x=days(a),y=days(b);return (x>0)===(y>0)?(x>0?x-y:y-x):(x>0?-1:1)});
+ ks.forEach(function(d){var n=days(d),h=el("div","gh "+kind);h.appendChild(el("b",null,fd(d)));h.appendChild(el("span",null,kind==="in"&&n<=0?"added "+rel(n):rel(n)));h.appendChild(el("em",null,by[d].length+(by[d].length>1?" games":" game")));box.appendChild(h);
+  var w=el("div","pills");by[d].forEach(function(x){w.appendChild(pill(x.n,kind+(x.m?" hl":""),x.t,null,x.tip))});box.appendChild(w)});
+ if(!ks.length)box.appendChild(el("div","mut",empty))}
 function gp(){
  var g=D.gamepass||{},L=[],A=[],X=[],W=[];
- M.leaving.forEach(function(r){var n=days(r[0]),m=match(r[1],r[2]);if(n<-1||(S.only&&!m))return;L.push([n,card(r[1],fd(r[0])+" · "+rel(n),"",m,true,r[2])])});
- L.sort(function(a,b){return a[0]-b[0]});
- M.arriving.forEach(function(r){var n=days(r[0]),m=match(r[1],r[3]);if(n<-7||(S.only&&!m))return;A.push([n,card(r[1],n<=0?"now":fd(r[0])+" · "+rel(n),r[2],m,false,r[3])])});
- A.sort(function(a,b){return b[0]-a[0]});
- (g.departed||[]).concat(g.arrived||[]).forEach(function(h){X.push(card(h.title,((g.departed||[]).indexOf(h)>-1?"left ":"added ")+h.date,"",match(h.title),(g.departed||[]).indexOf(h)>-1))});
- (g.leaving_parsed||[]).forEach(function(t){X.push(card(t,"","",false,true))});
- (g.announcements||[]).forEach(function(a){var c=el("div","card");c.appendChild(link(a.title,a.url));W.push(c)});
- fill($("leaving"),L.map(function(x){return x[1]}),12,"Nothing leaving soon.");
- fill($("arriving"),A.map(function(x){return x[1]}),12,"Nothing new.");
- fill($("det"),X,6,g.baseline_only?"Baseline recorded; changes appear from the next run.":"No catalogue changes detected yet.");
- fill($("wire"),W,3,"");
+ M.leaving.forEach(function(r){var n=days(r[0]),m=match(r[1],r[2]);if(n<-1||(S.only&&!m))return;L.push({d:r[0],n:r[1],m:m,tip:(r[2]||[]).join(", ")})});
+ M.arriving.forEach(function(r){var n=days(r[0]),m=match(r[1],r[3]);if(n<-7||(S.only&&!m))return;A.push({d:r[0],n:r[1],m:m,t:tier(r[2]),tip:r[2]+((r[3]||[]).length?" · "+r[3].join(", "):"")})});
+ grouped($("leaving"),L,"out","Nothing leaving soon.");grouped($("arriving"),A,"in","Nothing new.");
+ var dep=g.departed||[];dep.concat(g.arrived||[]).forEach(function(h){X.push(pill(h.title,dep.indexOf(h)>-1?"out":"in",(dep.indexOf(h)>-1?"left ":"added ")+h.date))});
+ (g.leaving_parsed||[]).forEach(function(t){X.push(pill(t,"out"))});
+ var d=$("det");d.textContent="";X.forEach(function(x){d.appendChild(x)});if(!X.length)d.appendChild(el("span","mut",g.baseline_only?"Baseline recorded; changes appear from the next run.":"No catalogue changes detected yet."));
+ var w=$("wire");w.textContent="";(g.announcements||[]).slice(0,3).forEach(function(a){var s=el("span","pill");s.appendChild(link(a.title,a.url));w.appendChild(s)});
 }
 function sales(){
  var WL=[],E=[],V=[],T=[];
- (D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).forEach(function(w){WL.push(card(w.title,"-"+w.pct+"% · "+gbp(w.now),link("Steam",w.url),true,false))});
- D.epic.now.forEach(function(x){E.push(card(x.title,"free",link("Claim · until "+uk(x.ends),x.url),match(x.title),false))});
- D.epic.upcoming.forEach(function(x){E.push(card(x.title,"soon","from "+uk(x.starts),false,false))});
- M.events.forEach(function(r){if(new Date(r[1])<new Date())return;V.push(card(r[0],uk(r[1]),r[3],false,false))});
- D.steam.forEach(function(x){T.push(card(x.title,"-"+x.pct+"% · "+gbp(x.now),link("was "+gbp(x.was),x.url),match(x.title,null,x.id),false,null,x.id))});
+ (D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).forEach(function(w){WL.push(card(w.title,"-"+w.pct+"% · "+gbp(w.now),link("Steam",w.url),false,"star",null,w.id,w.low))});
+ D.epic.now.forEach(function(x){E.push(card(x.title,"free",link("Claim · until "+uk(x.ends),x.url),match(x.title),"ok"))});
+ D.epic.upcoming.forEach(function(x){E.push(card(x.title,"soon","from "+uk(x.starts),false,null))});
+ M.events.forEach(function(r){if(new Date(r[1])<new Date())return;V.push(card(r[0],uk(r[1]),r[3],false,null))});
+ var SC=$("stores");SC.textContent="";[["steam","Steam",D.steam],["gog","GOG",D.gog],["humble","Humble",D.humble]].forEach(function(s){var b=el("button","chip"+(S.store===s[0]?" on":""),s[1]+" "+(s[2]||[]).length);b.onclick=function(){S.store=s[0];save();sales()};SC.appendChild(b)});
+ if(S.store==="gog"||S.store==="humble")(S.store==="gog"?D.gog:D.humble).forEach(function(x){T.push(card(x.title,"-"+x.savings+"% · "+usd(x.sale),link("was "+usd(x.normal),x.url),match(x.title),null))});
+ else D.steam.forEach(function(x){T.push(card(x.title,"-"+x.pct+"% · "+gbp(x.now),link("was "+gbp(x.was),x.url),match(x.title,null,x.id),null,null,x.id))});
  fill($("wl"),WL,12,D.steam_wishlist&&D.steam_wishlist.length?"Nothing on your wishlist is discounted right now.":"Steam wishlist: "+(D.steam_wishlist_status||"no status yet. Replace update.py and re-run the workflow."));
- fill($("epic"),E,6,"Nothing detected.");fill($("events"),V,6,"");fill($("steam"),T,12,"No data yet.");
+ fill($("epic"),E,6,"Nothing detected.");fill($("events"),V,6,"");fill($("steam"),T,14,"No data yet.");
+}
+function fcard(it){var c=el("div","card k-"+it.c),r=el("div","row"),l=el("span","nm");l.title=it.name;l.appendChild(el("span","badge b-"+it.c,it.b));if(it.low)l.appendChild(el("span","badge b-pink","🔥 low"));l.appendChild(it.url?link(it.name,it.url):document.createTextNode(it.name));
+ r.appendChild(l);var rt=el("span","when",it.when),x=el("button","x","×");x.title="Hide";x.onclick=function(){S.hidden[it.k]=1;save();feed()};rt.appendChild(document.createTextNode(" "));rt.appendChild(x);r.appendChild(rt);c.appendChild(r);return c}
+function feed(){
+ var H=S.hidden||{},F0=[],F1=[],F2=[],F3=[];
+ ((D.gamepass||{}).wishlist_matches||[]).forEach(function(m){F0.push({n:0,k:"g:"+m.title,b:"Pass",c:"ok",name:m.title,when:(m.plat||[]).join("/")||"included"})});
+ D.epic.now.forEach(function(x){F1.push({n:dto(x.ends),k:"e:"+x.title,b:"Free",c:"ok",name:x.title,when:"ends "+uk(x.ends),url:x.url})});
+ M.leaving.forEach(function(r){var n=days(r[0]);if(n>=0&&match(r[1],r[2]))F1.push({n:n,k:"l:"+r[1],b:"Leaving",c:"bad",name:r[1],when:fd(r[0])+" · "+rel(n)})});
+ (D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).forEach(function(w){var lo=w.low&&w.low.flag==="low";F2.push({n:-w.pct-(lo?1000:0),k:"w:"+w.id,b:"Wishlist",c:"star",low:lo,name:w.title,when:"-"+w.pct+"% · "+gbp(w.now),url:w.url})});
+ D.steam.forEach(function(x){if(!isWL(x.title,x.id)&&match(x.title,null,x.id))F2.push({n:-x.pct+1000,k:"s:"+x.id,b:"Steam",c:"acc",name:x.title,when:"-"+x.pct+"% · "+gbp(x.now),url:x.url})});
+ [["GOG",D.gog],["Humble",D.humble]].forEach(function(s){(s[1]||[]).forEach(function(x){if(match(x.title))F2.push({n:-x.savings+1500,k:s[0]+":"+x.title,b:s[0],c:"acc",name:x.title,when:"-"+x.savings+"% · "+usd(x.sale),url:x.url})})});
+ M.arriving.forEach(function(r){var n=days(r[0]);if(n>=-3&&n<=21&&match(r[1],r[3]))F3.push({n:n,k:"a:"+r[1],b:"Pass",c:"ok",name:r[1],when:n<=0?"now":fd(r[0])})});
+ [[F0,"f0",""],[F1,"f1","Nothing urgent."],[F2,"f2","Nothing matching yet. Tune your radar or add a Steam ID."],[F3,"f3","No matching arrivals."]].forEach(function(a){
+  var v=a[0].filter(function(i){return !H[i.k]});a[0].sort(function(x,y){return x.n-y.n});v=a[0].filter(function(i){return !H[i.k]});fill($(a[1]),v.map(fcard),8,a[2]);if(a[1]==="f0"){$("h0").classList.toggle("hide",!v.length)}})
 }
 function radar(){
  var G=$("genres");G.textContent="";
- GEN.forEach(function(g){var b=el("button","chip"+(S.genres.indexOf(g)>-1?" on":""),g);b.onclick=function(){var i=S.genres.indexOf(g);i>-1?S.genres.splice(i,1):S.genres.push(g);save();radar();gp();sales()};G.appendChild(b)});
+ GEN.forEach(function(g){var b=el("button","chip"+(S.genres.indexOf(g)>-1?" on":""),g);b.onclick=function(){var i=S.genres.indexOf(g);i>-1?S.genres.splice(i,1):S.genres.push(g);save();all2()};G.appendChild(b)});
  $("kw").value=S.kw;var W=[];
  (D.wishlist||[]).forEach(function(w){var s=w.steam,d=el("span");if(s)d.appendChild(link("Steam",s.url));
   (w.deals_usd||[]).forEach(function(x){d.appendChild(document.createTextNode(" · "));d.appendChild(link(x.store+" $"+x.sale,x.url))});
-  W.push(card(w.title,s?gbp(s.now)+(s.pct?" (-"+s.pct+"%)":""):"n/a",d,false,false))});
- fill($("wish"),W,12,"Your watchlist is empty.");
+  W.push(card(w.title,s?gbp(s.now)+(s.pct?" (-"+s.pct+"%)":""):"n/a",d,false,s&&s.pct?"star":null,null,null,w.low))});
+ fill($("wish"),W,10,"Your watchlist is empty.");feed();
 }
 function summary(){
- var s=$("sum");s.textContent="";var g=D.gamepass||{};
+ var s=$("sum");s.textContent="";
  var lv=M.leaving.filter(function(r){var n=days(r[0]);return n>=0&&n<=14}).length,ar=M.arriving.filter(function(r){var n=days(r[0]);return n>=-3&&n<=7}).length;
  var wl=(D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).length;
  var parts=[lv+" leaving in 14 days",ar+" arriving this week"];
  if((D.steam_wishlist||[]).length)parts.push(wl+" wishlist on sale");
+ var gm=((D.gamepass||{}).wishlist_matches||[]).length;if(gm)parts.push(gm+" wishlist game"+(gm>1?"s":"")+" on Game Pass");
  if(D.epic.now.length)parts.push("Epic free: "+D.epic.now.map(function(x){return x.title}).join(", "));
  parts.forEach(function(t){s.appendChild(el("span",null,t))});
 }
-function all(){summary();gp();sales();radar();$("upd").textContent=D.updated?"Data refreshed "+uk(D.updated)+" (UK time)":"No data file yet. Run the update workflow once."}
+function all2(){gp();sales();radar()}
+function all(){summary();all2();$("upd").textContent=D.updated?"Data refreshed "+uk(D.updated)+" (UK time)":"No data file yet. Run the update workflow once."}
 document.querySelectorAll("nav button").forEach(function(b){b.onclick=function(){document.querySelectorAll("nav button").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false")});["gp","sales","radar"].forEach(function(id){$(id).classList.toggle("hide",id!==b.dataset.t)})}});
-$("kw").oninput=function(){S.kw=this.value;save();gp();sales()};
+$("kw").oninput=function(){S.kw=this.value;save();gp();sales();feed()};
+$("reset").onclick=function(){S.hidden={};save();feed()};
 $("only").checked=!!S.only;$("only").onchange=function(){S.only=this.checked;save();gp()};
 function load(u,f){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(f).catch(function(){})}
 Promise.all([load("manual.json",function(j){M=Object.assign(M,j)}),load("data.json",function(j){D=Object.assign(D,j)})]).then(all);
