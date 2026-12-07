@@ -5,22 +5,37 @@
 <title>Game Watch UK</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark;
---bg:#f6f7f9;--card:#fff;--tx:#14171c;--mut:#5d6672;--line:#dfe3e8;--acc:#107c10;--acc2:#0b5cad;--bad:#b3261e;--hl:#fff4c2}
-@media(prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#181c22;--tx:#eceff3;--mut:#9aa4b1;--line:#2a313a;--acc:#4cc14c;--acc2:#6aa9ff;--bad:#ff8a80;--hl:#3b3410}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:1180px;margin:0 auto;padding:10px 14px}h1{font-size:1.25rem;margin:.1em 0}h2{font-size:.95rem;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
-.mut{color:var(--mut);font-size:.82rem}nav{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap}
-nav button,.chip,.more{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:4px 12px;font:inherit;cursor:pointer}
-nav button[aria-selected=true],.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}.more{grid-column:1/-1;justify-self:start;font-size:.82rem}
-.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:5px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 9px;min-width:0}.card.hl{background:var(--hl)}
-.row{display:flex;justify-content:space-between;gap:8px}.nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.when{font-weight:600;color:var(--acc);white-space:nowrap;font-size:.85rem}.out .when{color:var(--bad)}
-.sub2{font-size:.78rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}a{color:var(--acc2)}
-.tag{display:inline-block;font-size:.7rem;border:1px solid var(--line);border-radius:5px;padding:0 5px;margin-right:3px}.tag.s{border-color:var(--acc);color:var(--acc)}
-#sum{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0}#sum span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:.82rem}
-input[type=text]{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--tx);width:100%;max-width:420px}
-.chips{display:flex;flex-wrap:wrap;gap:5px}.hide{display:none}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;
+--bg:#0a0d14;--card:#121724;--card2:#171e2e;--tx:#e8ebf2;--mut:#8a94a8;--line:#222a3b;--acc:#7c5cff;--acc2:#8fb4ff;--ok:#34d399;--bad:#ff6b81;--star:#f5b942;--hl:rgba(124,92,255,.16)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--tx);font:14px/1.4 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg) radial-gradient(900px 420px at 12% -8%,rgba(124,92,255,.22),transparent 60%),radial-gradient(700px 380px at 95% 0,rgba(52,211,153,.10),transparent 55%) no-repeat fixed}
+main{max-width:1180px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:1.5rem;margin:.1em 0 .1em;font-weight:750;letter-spacing:-.02em;background:linear-gradient(90deg,#fff,#b7a8ff 60%,#7ee0b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:.72rem;margin:18px 0 8px;text-transform:uppercase;letter-spacing:.12em;color:var(--mut);font-weight:700}
+.mut{color:var(--mut);font-size:.82rem}
+nav{display:inline-flex;gap:2px;margin:12px 0 4px;padding:3px;background:var(--card);border:1px solid var(--line);border-radius:12px;flex-wrap:wrap}
+nav button{border:0;background:transparent;color:var(--mut);border-radius:9px;padding:7px 16px;font:inherit;font-weight:600;cursor:pointer;transition:.15s}
+nav button:hover{color:var(--tx)}nav button[aria-selected=true]{background:var(--acc);color:#fff;box-shadow:0 4px 18px rgba(124,92,255,.35)}
+.chip,.more{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:5px 13px;font:inherit;cursor:pointer;transition:.15s}
+.chip:hover,.more:hover{border-color:var(--acc);background:var(--card2)}.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.more{grid-column:1/-1;justify-self:start;font-size:.82rem;color:var(--acc2)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:7px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 11px;min-width:0;transition:.15s}
+.card:hover{background:var(--card2);border-color:#2e3850;transform:translateY(-1px)}
+.card.hl{background:var(--hl);border-color:rgba(124,92,255,.55)}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.nm{font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.when{font-weight:650;color:var(--ok);white-space:nowrap;font-size:.82rem}.out .when{color:var(--bad)}
+.sub2{font-size:.76rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+a{color:var(--acc2);text-decoration:none}a:hover{text-decoration:underline}
+.tag{display:inline-block;font-size:.68rem;border:1px solid var(--line);background:#0e1320;border-radius:6px;padding:0 6px;margin-right:4px;color:var(--mut)}
+.tag.s{border-color:rgba(245,185,66,.5);color:var(--star);background:rgba(245,185,66,.08)}
+#sum{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 2px}
+#sum span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.8rem;color:var(--tx)}
+input[type=text]{font:inherit;padding:8px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--tx);width:100%;max-width:420px}
+input:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}input[type=checkbox]{accent-color:var(--acc)}
+code{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.hide{display:none}
 </style>
 </head>
 <body>
