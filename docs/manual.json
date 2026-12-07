@@ -1,0 +1,263 @@
+{
+ "note": "Hand-curated fallback lists. Edit freely.",
+ "arriving": [
+  [
+   "2026-12-01",
+   "The Outlast Trials",
+   "Ultimate · Premium · PC",
+   [
+    "horror",
+    "co-op"
+   ]
+  ],
+  [
+   "2026-12-01",
+   "Hela: of Mice & Magic",
+   "Ultimate · PC",
+   [
+    "co-op",
+    "adventure"
+   ]
+  ],
+  [
+   "2026-12-02",
+   "The Outer Worlds 2",
+   "Premium",
+   [
+    "RPG"
+   ]
+  ],
+  [
+   "2026-12-02",
+   "Crashout Crew",
+   "Premium",
+   []
+  ],
+  [
+   "2026-12-02",
+   "inKonbini: One Store. Many Stories",
+   "Premium",
+   [
+    "sim"
+   ]
+  ],
+  [
+   "2026-12-03",
+   "ARC Raiders",
+   "Ultimate · Premium · PC",
+   [
+    "shooter",
+    "co-op"
+   ]
+  ],
+  [
+   "2026-12-03",
+   "FreeStyle Football 2",
+   "Ultimate · PC",
+   [
+    "sports"
+   ]
+  ],
+  [
+   "2026-12-04",
+   "A Game About Digging A Hole Together",
+   "Ultimate · PC",
+   [
+    "co-op"
+   ]
+  ],
+  [
+   "2026-12-08",
+   "The Grinch 2: Saving Christmas",
+   "Ultimate · Premium · PC",
+   [
+    "platformer"
+   ]
+  ],
+  [
+   "2026-12-08",
+   "The Precinct",
+   "Ultimate · Premium · PC",
+   [
+    "adventure"
+   ]
+  ],
+  [
+   "2026-12-09",
+   "There Are No Ghosts at the Grand (preview)",
+   "Ultimate · PC",
+   [
+    "co-op"
+   ]
+  ],
+  [
+   "2026-12-10",
+   "Schedule I",
+   "Ultimate · Premium · PC",
+   [
+    "sim"
+   ]
+  ],
+  [
+   "2026-12-15",
+   "Doki Doki Literature Club Plus!",
+   "Ultimate · Premium · PC",
+   [
+    "horror"
+   ]
+  ],
+  [
+   "2026-12-15",
+   "Luna Abyss",
+   "Premium",
+   [
+    "shooter"
+   ]
+  ],
+  [
+   "2026-12-17",
+   "Echo Generation 2",
+   "Premium",
+   [
+    "RPG"
+   ]
+  ],
+  [
+   "2026-12-17",
+   "Bethesda expansions: Starfield: Shattered Space, DOOM Eternal: The Ancient Gods, Prey: Mooncrash and more",
+   "Game Pass members",
+   [
+    "RPG",
+    "shooter"
+   ]
+  ]
+ ],
+ "leaving": [
+  [
+   "2026-12-15",
+   "A Game About Digging A Hole",
+   [
+    "co-op"
+   ]
+  ],
+  [
+   "2026-12-15",
+   "Clone Drone in the Danger Zone",
+   [
+    "shooter"
+   ]
+  ],
+  [
+   "2026-12-15",
+   "For The King II",
+   [
+    "RPG",
+    "strategy"
+   ]
+  ],
+  [
+   "2026-12-15",
+   "Lost Records: Bloom & Rage",
+   [
+    "adventure"
+   ]
+  ],
+  [
+   "2026-12-15",
+   "Monster Sanctuary",
+   [
+    "RPG"
+   ]
+  ],
+  [
+   "2026-12-15",
+   "Symphonia",
+   [
+    "platformer"
+   ]
+  ],
+  [
+   "2026-12-31",
+   "Brews & Bastards",
+   []
+  ],
+  [
+   "2026-12-31",
+   "Final Fantasy",
+   [
+    "RPG"
+   ]
+  ],
+  [
+   "2026-12-31",
+   "House Flipper",
+   [
+    "sim"
+   ]
+  ],
+  [
+   "2026-12-31",
+   "Legend of Mana",
+   [
+    "RPG"
+   ]
+  ],
+  [
+   "2026-12-31",
+   "Nickelodeon All-Star Brawl 2",
+   []
+  ],
+  [
+   "2026-12-31",
+   "Trials of Mana",
+   [
+    "RPG"
+   ]
+  ],
+  [
+   "2026-12-31",
+   "Visions of Mana",
+   [
+    "RPG"
+   ]
+  ]
+ ],
+ "events": [
+  [
+   "Epic: Strange Antiquities free to keep",
+   "2026-12-10T16:00:00Z",
+   "ends",
+   "Weekly free game; claim before it goes."
+  ],
+  [
+   "Epic Holiday Sale starts",
+   "2026-12-10T16:00:00Z",
+   "starts",
+   "Runs to 7 Jan 2027 (per Epic’s developer guide; exact start time unconfirmed)."
+  ],
+  [
+   "Epic holiday mystery free game 1",
+   "2026-12-10T16:00:00Z",
+   "unlocks",
+   "Free for a week, to 17 Dec at 4pm; Epic may switch to daily games after."
+  ],
+  [
+   "Steam Winter Sale starts",
+   "2026-12-17T18:00:00Z",
+   "starts",
+   "Runs to 4 Jan 2027, 6pm UK. Steam Awards voting runs alongside."
+  ],
+  [
+   "Steam Winter Sale ends",
+   "2027-01-04T18:00:00Z",
+   "ends",
+   ""
+  ],
+  [
+   "Epic Holiday Sale ends",
+   "2027-01-07T16:00:00Z",
+   "ends",
+   "Approximate end time."
+  ]
+ ]
+}
