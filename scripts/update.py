@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Game Watch updater (standard library only). Writes docs/data.json.
 Every source is wrapped so one failing endpoint never breaks the run."""
-import json, os, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -14,8 +14,10 @@ SIGLS = {  # Game Pass catalogue lists (unofficial; IDs recalled from community 
     "console": "f6f1f99f-9b49-4ccd-b3bf-4d9767a77f5e",
     "pc": "fdd9e2a7-0fee-49f6-ad69-4354098401ff",
 }
-STORES = {"1": "Steam", "7": "GOG", "25": "Epic", "11": "Humble"}  # refined from CheapShark at run time
+STORES = {"1": "Steam", "7": "GOG", "25": "Epic", "11": "Humble"}  # CheapShark store IDs
 CS = "https://www.cheapshark.com/api/1.0/"
+CSC = {"ids": {}, "lows": {}, "today": "", "cutoff": ""}  # cached CheapShark lookups
+_last, _blocked = [0.0], [False]
 
 
 def get(url, timeout=30):
@@ -88,23 +90,104 @@ def steam_price(title):
             "url": f"https://store.steampowered.com/app/{best['id']}"}
 
 
-# ---------- CheapShark: other stores, GOG/Humble lists, all-time lows ----------
-def resolve_stores():
-    want = {"steam": "Steam", "gog": "GOG", "epic games store": "Epic", "humble store": "Humble"}
-    m = {s["storeID"]: want[s["storeName"].lower()] for s in jget(CS + "stores")
-         if s.get("storeName", "").lower() in want}
-    if len(m) >= 3:
-        STORES.clear()
-        STORES.update(m)
+# ---------- GOG and Humble (their own storefront APIs, so no CheapShark rate limits) ----------
+def gog_deals():
+    out, seen = [], set()
+    for page in (1, 2, 3):
+        d = jget("https://catalog.gog.com/v1/catalog?" + urllib.parse.urlencode({
+            "limit": 48, "order": "desc:trending", "discounted": "eq:true", "productType": "in:game,pack",
+            "page": page, "countryCode": "GB", "locale": "en-GB", "currencyCode": "GBP"}))
+        for p in d.get("products", []):
+            pr = p.get("price") or {}
+            try:
+                now = round(float(pr["finalMoney"]["amount"]) * 100)
+                was = round(float(pr["baseMoney"]["amount"]) * 100)
+            except (KeyError, TypeError, ValueError):
+                continue
+            if not was or now >= was or p.get("title") in seen:
+                continue
+            seen.add(p.get("title"))
+            out.append({"title": p.get("title"), "savings": round(100 * (1 - now / was)), "now": now, "was": was,
+                        "url": p.get("storeLink") or "https://www.gog.com/en/game/" + str(p.get("slug", ""))})
+    if not out:
+        raise RuntimeError("no priced products parsed from the GOG catalogue")
+    return sorted(out, key=lambda x: -x["savings"])[:40]
+
+
+def humble_deals():
+    out = []
+    for page in (0, 1):
+        d = jget("https://www.humblebundle.com/store/api/search?" + urllib.parse.urlencode(
+            {"sort": "bestselling", "filter": "onsale", "request": 1, "page": page}))
+        for r in d.get("results", []):
+            try:
+                cp, fp = r["current_price"], r["full_price"]
+                sale, normal = float(cp["amount"]), float(fp["amount"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if normal > 0 and sale < normal and r.get("human_name") not in {o["title"] for o in out}:
+                out.append({"title": r.get("human_name"), "savings": round(100 * (1 - sale / normal)),
+                            "sale": f"{sale:.2f}", "normal": f"{normal:.2f}", "cur": cp.get("currency", "USD"),
+                            "url": "https://www.humblebundle.com/store/" + str(r.get("machine_name", ""))})
+    if not out:
+        raise RuntimeError("no priced products parsed from the Humble store")
+    return sorted(out, key=lambda x: -x["savings"])[:40]
+
+
+def first_ok(name, *fns, default):
+    for fn in fns:
+        try:
+            r = fn()
+            if r:
+                return r
+        except Exception as e:
+            print(f"[warn] {name} via {fn.__name__} failed: {e}", file=sys.stderr)
+    return default
+
+
+# ---------- CheapShark (rate limited: throttled, retried, cached, and skipped once it blocks us) ----------
+def cs_get(path, **params):
+    if _blocked[0]:
+        raise RuntimeError("CheapShark skipped for the rest of this run (rate limited)")
+    url = CS + path + "?" + urllib.parse.urlencode(params)
+    for wait in (0, 8, 25, 60):
+        time.sleep(wait)
+        gap = 1.3 - (time.time() - _last[0])
+        if gap > 0:
+            time.sleep(gap)
+        _last[0] = time.time()
+        try:
+            return jget(url)
+        except urllib.error.HTTPError as e:
+            if e.code != 429:
+                raise
+    _blocked[0] = True
+    raise RuntimeError("HTTP 429 from CheapShark after retries; skipping it for the rest of this run")
 
 
 def store_id(name):
     return next((k for k, v in STORES.items() if v == name), None)
 
 
+def store_deals(sid):
+    d = cs_get("deals", storeID=sid, onSale=1, pageSize=60, sortBy="Deal Rating")
+    out = [{"title": x["title"], "sale": x["salePrice"], "normal": x["normalPrice"],
+            "savings": round(float(x["savings"])),
+            "url": CS.replace("api/1.0/", "redirect?dealID=") + x["dealID"]}
+           for x in d if float(x.get("savings", 0)) >= 20]
+    return out[:40]
+
+
+def gog_via_cheapshark():
+    return store_deals(store_id("GOG"))
+
+
+def humble_via_cheapshark():
+    return store_deals(store_id("Humble"))
+
+
 def cheapshark(title):
-    d = jget(CS + "deals?" + urllib.parse.urlencode(
-        {"title": title, "storeID": ",".join(STORES), "pageSize": 15}))
+    d = cs_get("deals", title=title, storeID=",".join(STORES), pageSize=15)
     best, gid = {}, None
     for x in d:
         if title.lower() not in x.get("title", "").lower():
@@ -120,26 +203,36 @@ def cheapshark(title):
 
 def low_flag(game_id):
     """Compares the cheapest current deal with CheapShark's lowest price ever (both USD)."""
-    g = jget(CS + "games?" + urllib.parse.urlencode({"id": game_id}))
+    g = cs_get("games", id=game_id)
     ever = float(g["cheapestPriceEver"]["price"])
     cur = min(float(x["price"]) for x in g["deals"])
     flag = "low" if cur <= ever + 0.01 else "near" if cur <= ever * 1.15 else None
     return {"flag": flag, "ever": ever, "now": cur}
 
 
+def low_for(key, get_gid):
+    """Fresh flag when possible; otherwise a cached one up to 3 days old."""
+    ent = CSC["lows"].get(key)
+    try:
+        gid = get_gid()
+        if gid:
+            low = low_flag(gid)
+            CSC["lows"][key] = {"low": low, "day": CSC["today"]}
+            return low
+    except Exception as e:
+        if not _blocked[0]:
+            print(f"[warn] price history {key} failed: {e}", file=sys.stderr)
+    if ent and ent.get("day", "") >= CSC["cutoff"]:
+        return ent["low"]
+    return None
+
+
 def game_id_for_steam(appid):
-    d = jget(CS + "games?" + urllib.parse.urlencode({"steamAppID": appid}))
-    return d[0]["gameID"] if d else None
-
-
-def store_deals(sid):
-    d = jget(CS + "deals?" + urllib.parse.urlencode(
-        {"storeID": sid, "onSale": 1, "pageSize": 60, "sortBy": "Deal Rating"}))
-    out = [{"title": x["title"], "sale": x["salePrice"], "normal": x["normalPrice"],
-            "savings": round(float(x["savings"])),
-            "url": CS.replace("api/1.0/", "redirect?dealID=") + x["dealID"]}
-           for x in d if float(x.get("savings", 0)) >= 20]
-    return out[:40]
+    k = str(appid)
+    if k not in CSC["ids"]:
+        d = cs_get("games", steamAppID=appid)
+        CSC["ids"][k] = d[0]["gameID"] if d else None
+    return CSC["ids"][k]
 
 
 def fx():
@@ -151,7 +244,7 @@ def wish(title):
     return {"title": title,
             "steam": safe(f"steam price {title}", lambda: steam_price(title), None),
             "deals_usd": deals,
-            "low": safe(f"low flag {title}", lambda: low_flag(gid), None) if gid else None}
+            "low": low_for("t:" + title.lower(), lambda: gid)}
 
 
 # ---------- Steam wishlist (needs a public profile, "Game details" set to public) ----------
@@ -159,10 +252,8 @@ def steam_wishlist(steamid):
     d = jget("https://api.steampowered.com/IWishlistService/GetWishlist/v1/?" +
              urllib.parse.urlencode({"steamid": steamid}))
     items = steam_items([i["appid"] for i in d["response"].get("items", [])])
-    for it in [i for i in items if i["pct"] > 0][:40]:  # price history only for discounted games
-        gid = safe(f"cheapshark id {it['title']}", lambda: game_id_for_steam(it["id"]), None)
-        it["low"] = safe(f"low flag {it['title']}", lambda: low_flag(gid), None) if gid else None
-        time.sleep(0.25)
+    for it in [i for i in items if i["pct"] > 0][:15]:  # price history only for the biggest discounts
+        it["low"] = low_for(f"s{it['id']}", lambda: game_id_for_steam(it["id"]))
     return items
 
 
@@ -330,12 +421,15 @@ def main():
     cfg = {"titles": [], "min_discount": 30, "steam_id": "", **load(ROOT / "watchlist.json", {})}
     prev = load(DOCS / "data.json", {})
     now = datetime.now(timezone.utc)
-    safe("cheapshark stores", resolve_stores, None)
+    CSC["ids"], CSC["lows"] = {}, {}
+    CSC.update(load(STATE / "cheapshark.json", {}))
+    CSC["today"] = now.date().isoformat()
+    CSC["cutoff"] = (now - timedelta(days=3)).date().isoformat()
     data = {"schema": SCHEMA, "updated": now.isoformat(timespec="seconds"), "min_discount": cfg["min_discount"]}
     data["epic"] = safe("epic", epic, prev.get("epic", {"now": [], "upcoming": []}))
     data["steam"] = sorted(safe("steam", steam, prev.get("steam", [])), key=lambda x: -(x["pct"] or 0))[:40]
-    data["gog"] = safe("gog deals", lambda: store_deals(store_id("GOG")), prev.get("gog", []))
-    data["humble"] = safe("humble deals", lambda: store_deals(store_id("Humble")), prev.get("humble", []))
+    data["gog"] = first_ok("gog deals", gog_deals, gog_via_cheapshark, default=prev.get("gog", []))
+    data["humble"] = first_ok("humble deals", humble_deals, humble_via_cheapshark, default=prev.get("humble", []))
     data["usd_gbp"] = safe("exchange rate", fx, prev.get("usd_gbp"))
     data["wishlist"] = [wish(t) for t in cfg["titles"]]
     sid = str(cfg.get("steam_id") or "").strip()
@@ -354,6 +448,7 @@ def main():
     data["gamepass"] = safe("gamepass", lambda: gamepass(now, wanted),
                             prev.get("gamepass", {"arrived": [], "departed": []}))
     data["gamepass"].update(safe("xbox wire", xbox_wire, {"announcements": [], "leaving_parsed": []}))
+    (STATE / "cheapshark.json").write_text(json.dumps({"ids": CSC["ids"], "lows": CSC["lows"]}), encoding="utf-8")
     (DOCS / "data.json").write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
     notify(build_messages(prev, data, cfg))
     print("done", data["updated"])
