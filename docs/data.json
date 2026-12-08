@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-07T23:59:54+00:00",
+ "updated": "2026-12-08T18:16:13+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
@@ -21,6 +21,14 @@
   ]
  },
  "steam": [
+  {
+   "id": 2186680,
+   "title": "Warhammer 40,000: Rogue Trader",
+   "pct": 75,
+   "was": 4299,
+   "now": 1074,
+   "url": "https://store.steampowered.com/app/2186680"
+  },
   {
    "id": 1091500,
    "title": "Cyberpunk 2077",
@@ -46,14 +54,6 @@
    "url": "https://store.steampowered.com/app/3240220"
   },
   {
-   "id": 3764200,
-   "title": "Resident Evil Requiem",
-   "pct": 43,
-   "was": 5999,
-   "now": 3419,
-   "url": "https://store.steampowered.com/app/3764200"
-  },
-  {
    "id": 108600,
    "title": "Project Zomboid",
    "pct": 40,
@@ -62,28 +62,12 @@
    "url": "https://store.steampowered.com/app/108600"
   },
   {
-   "id": 2138330,
-   "title": "Cyberpunk 2077: Phantom Liberty",
-   "pct": 40,
-   "was": 2499,
-   "now": 1499,
-   "url": "https://store.steampowered.com/app/2138330"
-  },
-  {
    "id": 1030300,
    "title": "Hollow Knight: Silksong",
    "pct": 25,
    "was": 1675,
    "now": 1256,
    "url": "https://store.steampowered.com/app/1030300"
-  },
-  {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "pct": 20,
-   "was": 1599,
-   "now": 1279,
-   "url": "https://store.steampowered.com/app/1799840"
   },
   {
    "id": 5275590,
@@ -100,11 +84,27 @@
    "was": 1999,
    "now": 1599,
    "url": "https://store.steampowered.com/app/4139890"
+  },
+  {
+   "id": 1799840,
+   "title": "Queen's Domain",
+   "pct": 20,
+   "was": 1599,
+   "now": 1279,
+   "url": "https://store.steampowered.com/app/1799840"
+  },
+  {
+   "id": 3734220,
+   "title": "Guns of Eschaton",
+   "pct": 10,
+   "was": 4499,
+   "now": 4049,
+   "url": "https://store.steampowered.com/app/3734220"
   }
  ],
  "gog": [],
  "humble": [],
- "usd_gbp": 0.77009,
+ "usd_gbp": 0.76978,
  "wishlist": [],
  "steam_wishlist": [
   {
@@ -117,12 +117,12 @@
    "low": null
   },
   {
-   "id": 4854120,
-   "title": "Ski Lines: Trail Map",
-   "pct": 10,
-   "now": 953,
-   "was": 1059,
-   "url": "https://store.steampowered.com/app/4854120",
+   "id": 2186680,
+   "title": "Warhammer 40,000: Rogue Trader",
+   "pct": 75,
+   "now": 1074,
+   "was": 4299,
+   "url": "https://store.steampowered.com/app/2186680",
    "low": null
   },
   {
@@ -214,12 +214,12 @@
    "url": "https://store.steampowered.com/app/2178480"
   },
   {
-   "id": 2186680,
-   "title": "Warhammer 40,000: Rogue Trader",
+   "id": 4854120,
+   "title": "Ski Lines: Trail Map",
    "pct": 0,
-   "now": 4299,
+   "now": 1059,
    "was": null,
-   "url": "https://store.steampowered.com/app/2186680"
+   "url": "https://store.steampowered.com/app/4854120"
   },
   {
    "id": 1158310,
@@ -232,7 +232,7 @@
  ],
  "steam_wishlist_status": "ok: 15 items",
  "gamepass": {
-  "catalogue_size": 811,
+  "catalogue_size": 813,
   "baseline_only": false,
   "wishlist_matches": [
    {
@@ -244,7 +244,18 @@
     ]
    }
   ],
-  "arrived": [],
+  "arrived": [
+   {
+    "kind": "arrived",
+    "date": "2026-12-08",
+    "title": "The Precinct"
+   },
+   {
+    "kind": "arrived",
+    "date": "2026-12-08",
+    "title": "The Grinch 2: Saving Christmas"
+   }
+  ],
   "departed": [],
   "announcements": [],
   "leaving_parsed": []
