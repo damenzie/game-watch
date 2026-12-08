@@ -1,5 +1,6 @@
 {
- "updated": "2026-12-07T23:43:39+00:00",
+ "schema": 2,
+ "updated": "2026-12-07T23:59:54+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
@@ -77,20 +78,20 @@
    "url": "https://store.steampowered.com/app/1030300"
   },
   {
-   "id": 5275590,
-   "title": "Dirt Town",
-   "pct": 20,
-   "was": 2029,
-   "now": 1623,
-   "url": "https://store.steampowered.com/app/5275590"
-  },
-  {
    "id": 1799840,
    "title": "Queen's Domain",
    "pct": 20,
    "was": 1599,
    "now": 1279,
    "url": "https://store.steampowered.com/app/1799840"
+  },
+  {
+   "id": 5275590,
+   "title": "Dirt Town",
+   "pct": 20,
+   "was": 2029,
+   "now": 1623,
+   "url": "https://store.steampowered.com/app/5275590"
   },
   {
    "id": 4139890,
@@ -101,6 +102,9 @@
    "url": "https://store.steampowered.com/app/4139890"
   }
  ],
+ "gog": [],
+ "humble": [],
+ "usd_gbp": 0.77009,
  "wishlist": [],
  "steam_wishlist": [
   {
@@ -109,7 +113,8 @@
    "pct": 75,
    "now": 624,
    "was": 2499,
-   "url": "https://store.steampowered.com/app/1096530"
+   "url": "https://store.steampowered.com/app/1096530",
+   "low": null
   },
   {
    "id": 4854120,
@@ -117,7 +122,8 @@
    "pct": 10,
    "now": 953,
    "was": 1059,
-   "url": "https://store.steampowered.com/app/4854120"
+   "url": "https://store.steampowered.com/app/4854120",
+   "low": null
   },
   {
    "id": 281990,
@@ -228,6 +234,16 @@
  "gamepass": {
   "catalogue_size": 811,
   "baseline_only": false,
+  "wishlist_matches": [
+   {
+    "title": "Warhammer 40,000: Rogue Trader",
+    "gp": "Warhammer 40,000: Rogue Trader",
+    "plat": [
+     "console",
+     "pc"
+    ]
+   }
+  ],
   "arrived": [],
   "departed": [],
   "announcements": [],
