@@ -107,7 +107,7 @@ def gog_deals():
             if not was or now >= was or p.get("title") in seen:
                 continue
             seen.add(p.get("title"))
-            out.append({"title": p.get("title"), "savings": round(100 * (1 - now / was)), "now": now, "was": was,
+            out.append({"id": p.get("id"), "title": p.get("title"), "savings": round(100 * (1 - now / was)), "now": now, "was": was,
                         "url": p.get("storeLink") or "https://www.gog.com/en/game/" + str(p.get("slug", ""))})
     if not out:
         raise RuntimeError("no priced products parsed from the GOG catalogue")
