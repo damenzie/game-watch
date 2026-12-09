@@ -20,14 +20,18 @@ CSC = {"ids": {}, "lows": {}, "today": "", "cutoff": ""}  # cached CheapShark lo
 _last, _blocked = [0.0], [False]
 
 
-def get(url, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+           "Chrome/124.0 Safari/537.36", "Accept": "application/json", "Referer": "https://www.humblebundle.com/store"}
+
+
+def get(url, timeout=30, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode("utf-8", "replace")
 
 
-def jget(url):
-    return json.loads(get(url))
+def jget(url, headers=None):
+    return json.loads(get(url, headers=headers))
 
 
 def load(path, default):
@@ -118,7 +122,7 @@ def humble_deals():
     out = []
     for page in (0, 1):
         d = jget("https://www.humblebundle.com/store/api/search?" + urllib.parse.urlencode(
-            {"sort": "bestselling", "filter": "onsale", "request": 1, "page": page}))
+            {"sort": "bestselling", "filter": "onsale", "request": 1, "page": page}), headers=BROWSER)
         for r in d.get("results", []):
             try:
                 cp, fp = r["current_price"], r["full_price"]
@@ -132,6 +136,38 @@ def humble_deals():
     if not out:
         raise RuntimeError("no priced products parsed from the Humble store")
     return sorted(out, key=lambda x: -x["savings"])[:40]
+
+
+def itad_humble():
+    """Optional: IsThereAnyDeal API (free key in the ITAD_API_KEY secret). Prices come back in GBP."""
+    key = os.environ.get("ITAD_API_KEY", "").strip()
+    if not key:
+        return []
+    base, shop = "https://api.isthereanydeal.com/", 37
+    try:
+        for sh in jget(base + "service/shops/v1?" + urllib.parse.urlencode({"country": "GB"})):
+            t = sh.get("title", "").lower()
+            if "humble" in t and "store" in t:
+                shop = sh["id"]
+                break
+    except Exception as e:
+        print(f"[warn] ITAD shop lookup failed, assuming id {shop}: {e}", file=sys.stderr)
+    d = jget(base + "deals/v2?" + urllib.parse.urlencode(
+        {"key": key, "country": "GB", "shops": shop, "limit": 200}))
+    out = []
+    for it in d.get("list", []):
+        x = it.get("deal") or it
+        try:
+            now, was = int(x["price"]["amountInt"]), int(x["regular"]["amountInt"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        cut = x.get("cut") or (round(100 * (1 - now / was)) if was else 0)
+        if was > 0 and now < was and cut >= 20:
+            out.append({"title": it.get("title"), "savings": cut, "now": now, "was": was,
+                        "url": x.get("url") or "https://www.humblebundle.com/store"})
+    if not out:
+        raise RuntimeError("no Humble deals parsed from the ITAD response")
+    return sorted(out, key=lambda v: -v["savings"])[:40]
 
 
 def first_ok(name, *fns, default):
@@ -150,7 +186,7 @@ def cs_get(path, **params):
     if _blocked[0]:
         raise RuntimeError("CheapShark skipped for the rest of this run (rate limited)")
     url = CS + path + "?" + urllib.parse.urlencode(params)
-    for wait in (0, 8, 25, 60):
+    for wait in (0, 12):
         time.sleep(wait)
         gap = 1.3 - (time.time() - _last[0])
         if gap > 0:
@@ -429,7 +465,7 @@ def main():
     data["epic"] = safe("epic", epic, prev.get("epic", {"now": [], "upcoming": []}))
     data["steam"] = sorted(safe("steam", steam, prev.get("steam", [])), key=lambda x: -(x["pct"] or 0))[:40]
     data["gog"] = first_ok("gog deals", gog_deals, gog_via_cheapshark, default=prev.get("gog", []))
-    data["humble"] = first_ok("humble deals", humble_deals, humble_via_cheapshark, default=prev.get("humble", []))
+    data["humble"] = first_ok("humble deals", itad_humble, humble_deals, humble_via_cheapshark, default=prev.get("humble", []))
     data["usd_gbp"] = safe("exchange rate", fx, prev.get("usd_gbp"))
     data["wishlist"] = [wish(t) for t in cfg["titles"]]
     sid = str(cfg.get("steam_id") or "").strip()
