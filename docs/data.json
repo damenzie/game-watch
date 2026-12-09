@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-09T00:32:05+00:00",
+ "updated": "2026-12-09T00:34:59+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
@@ -424,7 +424,288 @@
    "url": "https://www.gog.com/en/game/tomb_raider_ivi_remastered"
   }
  ],
- "humble": [],
+ "humble": [
+  {
+   "title": "Shadows and Lies",
+   "savings": 94,
+   "now": 43,
+   "was": 719,
+   "url": "https://itad.link/018d9386-c4b2-7265-ab25-7c95244730e5/?app=tpolff"
+  },
+  {
+   "title": "Elendia Ceus",
+   "savings": 94,
+   "now": 42,
+   "was": 699,
+   "url": "https://itad.link/018d9386-56f1-73a8-9218-8a17e8170b93/?app=tpolff"
+  },
+  {
+   "title": "NeverSynth",
+   "savings": 94,
+   "now": 72,
+   "was": 1199,
+   "url": "https://itad.link/018d9386-a119-7306-b56b-3ea29fc90d75/?app=tpolff"
+  },
+  {
+   "title": "The King's Heroes",
+   "savings": 94,
+   "now": 42,
+   "was": 699,
+   "url": "https://itad.link/018d9386-8769-710a-a2d5-e3bc15a59c8c/?app=tpolff"
+  },
+  {
+   "title": "Vagrant Hearts 2",
+   "savings": 94,
+   "now": 42,
+   "was": 699,
+   "url": "https://itad.link/018d9386-ed31-7148-87dc-38c81a2454d2/?app=tpolff"
+  },
+  {
+   "title": "Valiant: Resurrection",
+   "savings": 94,
+   "now": 42,
+   "was": 699,
+   "url": "https://itad.link/018d9386-ed38-7310-a2f9-1e8f9cb6cf71/?app=tpolff"
+  },
+  {
+   "title": "Fated Souls",
+   "savings": 94,
+   "now": 42,
+   "was": 699,
+   "url": "https://itad.link/018d9386-61a7-72d7-b4a7-e62a1cf1ff48/?app=tpolff"
+  },
+  {
+   "title": "A Timely Intervention",
+   "savings": 94,
+   "now": 42,
+   "was": 699,
+   "url": "https://itad.link/018d9386-2a99-736e-b2fd-88250a8e70fa/?app=tpolff"
+  },
+  {
+   "title": "Black Home",
+   "savings": 94,
+   "now": 42,
+   "was": 699,
+   "url": "https://itad.link/018d9386-31fa-71e5-bb54-e5bd3e852f1b/?app=tpolff"
+  },
+  {
+   "title": "Ashes of Immortality",
+   "savings": 94,
+   "now": 42,
+   "was": 699,
+   "url": "https://itad.link/018d9386-269a-7151-a42c-ca3fc5294f27/?app=tpolff"
+  },
+  {
+   "title": "Undefeated",
+   "savings": 94,
+   "now": 42,
+   "was": 699,
+   "url": "https://itad.link/018d9386-ebfc-7291-8f88-bd501a7fdbb3/?app=tpolff"
+  },
+  {
+   "title": "Fantasy Heroes 2",
+   "savings": 92,
+   "now": 47,
+   "was": 589,
+   "url": "https://itad.link/0196da25-fc98-73ea-aaf0-8bb63e41f497/?app=tpolff"
+  },
+  {
+   "title": "You... and who else?",
+   "savings": 92,
+   "now": 40,
+   "was": 499,
+   "url": "https://itad.link/018d9386-fbb8-7268-bc31-c302373ac4f4/?app=tpolff"
+  },
+  {
+   "title": "Skyfall",
+   "savings": 92,
+   "now": 42,
+   "was": 519,
+   "url": "https://itad.link/0196da26-4688-70af-8f19-695b39cfab03/?app=tpolff"
+  },
+  {
+   "title": "Opaline",
+   "savings": 92,
+   "now": 38,
+   "was": 479,
+   "url": "https://itad.link/018d9386-a6fe-710a-b44e-78b40f5522f0/?app=tpolff"
+  },
+  {
+   "title": "Wind Child",
+   "savings": 91,
+   "now": 43,
+   "was": 479,
+   "url": "https://itad.link/018d9386-f618-725a-abf6-582f79b8f605/?app=tpolff"
+  },
+  {
+   "title": "A Plunge into Darkness",
+   "savings": 91,
+   "now": 43,
+   "was": 479,
+   "url": "https://itad.link/018d9386-24f9-71f3-8924-3f08649c0e9b/?app=tpolff"
+  },
+  {
+   "title": "Witch Hunt",
+   "savings": 90,
+   "now": 150,
+   "was": 1499,
+   "url": "https://itad.link/018d9386-f730-72bc-8e42-90b26be3f720/?app=tpolff"
+  },
+  {
+   "title": "Bus Driver Simulator - Murom Suburbs",
+   "savings": 90,
+   "now": 130,
+   "was": 1299,
+   "url": "https://itad.link/018d9386-37dc-735f-ac1e-b7a12e2c4b99/?app=tpolff"
+  },
+  {
+   "title": "Bus Driver Simulator",
+   "savings": 90,
+   "now": 180,
+   "was": 1799,
+   "url": "https://itad.link/018d9386-37db-73a2-8779-cb80869ec1bd/?app=tpolff"
+  },
+  {
+   "title": "The Companion",
+   "savings": 90,
+   "now": 72,
+   "was": 719,
+   "url": "https://itad.link/018d9386-3fa5-71fa-a153-76cddc5eb568/?app=tpolff"
+  },
+  {
+   "title": "Metro Simulator",
+   "savings": 90,
+   "now": 150,
+   "was": 1499,
+   "url": "https://itad.link/018d9386-96c6-731c-bf10-06721bce9099/?app=tpolff"
+  },
+  {
+   "title": "Fantasy Heroes",
+   "savings": 89,
+   "now": 44,
+   "was": 399,
+   "url": "https://itad.link/018d9386-5ffd-7060-9cf1-e5d8f4782747/?app=tpolff"
+  },
+  {
+   "title": "IronBorn",
+   "savings": 89,
+   "now": 44,
+   "was": 399,
+   "url": "https://itad.link/018d9386-81b9-707d-8bbe-7ffeb38b7877/?app=tpolff"
+  },
+  {
+   "title": "Thorne - Son of Slaves (Ep.2)",
+   "savings": 87,
+   "now": 38,
+   "was": 289,
+   "url": "https://itad.link/018d9386-de3b-70f2-a4fe-ef8ee9bd7f99/?app=tpolff"
+  },
+  {
+   "title": "Thorne - Death Merchants",
+   "savings": 87,
+   "now": 38,
+   "was": 289,
+   "url": "https://itad.link/018d9386-de3a-7125-8ab2-093a1b7bd9bb/?app=tpolff"
+  },
+  {
+   "title": "Invasion Protocol",
+   "savings": 85,
+   "now": 135,
+   "was": 899,
+   "url": "https://itad.link/019ff6b9-050f-73f5-a3c4-0f9e4c0438fd/?app=tpolff"
+  },
+  {
+   "title": "Paws Against the World",
+   "savings": 85,
+   "now": 90,
+   "was": 599,
+   "url": "https://itad.link/0197bf6c-7993-72df-b6a1-c161f30d9b3b/?app=tpolff"
+  },
+  {
+   "title": "Nauticrawl",
+   "savings": 85,
+   "now": 192,
+   "was": 1279,
+   "url": "https://itad.link/018d9386-a033-733a-981d-4fb931e9ce25/?app=tpolff"
+  },
+  {
+   "title": "Expect the Unexpected",
+   "savings": 85,
+   "now": 90,
+   "was": 599,
+   "url": "https://itad.link/018d9386-5cee-736c-bb5a-fd11daf32cd8/?app=tpolff"
+  },
+  {
+   "title": "Mutant Meltdown",
+   "savings": 85,
+   "now": 135,
+   "was": 899,
+   "url": "https://itad.link/018d9386-9cf4-70ed-867f-1c24f0c47a74/?app=tpolff"
+  },
+  {
+   "title": "Paths & Danger",
+   "savings": 85,
+   "now": 135,
+   "was": 899,
+   "url": "https://itad.link/018d9386-aa9b-72ef-8d80-5d394e09b2c6/?app=tpolff"
+  },
+  {
+   "title": "Commander Bug Wars",
+   "savings": 85,
+   "now": 135,
+   "was": 899,
+   "url": "https://itad.link/01943d72-1f60-72f0-b4e2-330dd12b7e19/?app=tpolff"
+  },
+  {
+   "title": "Z Dawn",
+   "savings": 85,
+   "now": 135,
+   "was": 899,
+   "url": "https://itad.link/018d9386-fcfa-723e-85eb-bc8f1cd9eb1c/?app=tpolff"
+  },
+  {
+   "title": "YOU - God Mode",
+   "savings": 82,
+   "now": 38,
+   "was": 209,
+   "url": "https://itad.link/018d9386-fbbd-7134-bf2c-a1d4d4ddee9e/?app=tpolff"
+  },
+  {
+   "title": "Last Heroes",
+   "savings": 82,
+   "now": 38,
+   "was": 209,
+   "url": "https://itad.link/018d9386-89bf-733a-bf43-7049f687f838/?app=tpolff"
+  },
+  {
+   "title": "Lost Planet 3 Complete Pack",
+   "savings": 80,
+   "now": 600,
+   "was": 2999,
+   "url": "https://itad.link/018d9386-8fde-7018-a839-8402d758a86d/?app=tpolff"
+  },
+  {
+   "title": "VCB: Why City 4k",
+   "savings": 80,
+   "now": 80,
+   "was": 399,
+   "url": "https://itad.link/018d9386-ed4c-73ec-a167-2f94d9aeb199/?app=tpolff"
+  },
+  {
+   "title": "Bus Driver Simulator - European Minibus",
+   "savings": 80,
+   "now": 80,
+   "was": 399,
+   "url": "https://itad.link/018d9386-37dc-735f-ac1e-b7a11e472524/?app=tpolff"
+  },
+  {
+   "title": "Bus Driver Simulator - Hungarian Legend",
+   "savings": 80,
+   "now": 80,
+   "was": 399,
+   "url": "https://itad.link/018d9386-37dc-735f-ac1e-b7a11eafcd49/?app=tpolff"
+  }
+ ],
  "usd_gbp": 0.76978,
  "wishlist": [],
  "steam_wishlist": [
