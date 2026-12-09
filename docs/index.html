@@ -17,7 +17,7 @@ h2:before{content:"";width:9px;height:9px;border-radius:3px;background:var(--c,v
 nav{display:inline-flex;gap:3px;margin:14px 0 4px;padding:4px;background:var(--card);border:1px solid var(--line);border-radius:13px;flex-wrap:wrap}
 nav button{border:0;background:transparent;color:var(--mut);border-radius:10px;padding:9px 20px;font:inherit;font-weight:700;cursor:pointer;transition:.15s}
 nav button:hover{color:var(--tx)}nav button[aria-selected=true]{background:linear-gradient(135deg,var(--acc),var(--pink));color:#fff;box-shadow:0 4px 18px rgba(139,108,255,.45)}
-.stores{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:0 24px;align-items:start}.stack{display:grid;gap:10px}
+.stores{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:0 24px;align-items:start}.stack{display:grid;gap:10px}
 .k-steam,.b-steam{--c:#66c0f4}.k-gog,.b-gog{--c:#b07cff}.k-humble,.b-humble{--c:#ff6b4a}.k-epic{--c:#e6e6e6}
 .chip,.more{border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:6px 15px;font:inherit;cursor:pointer;transition:.15s}
 .chip:hover,.more:hover{border-color:var(--acc);background:var(--card2)}.chip.on{background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 0 12px rgba(139,108,255,.5)}
@@ -29,6 +29,7 @@ nav button:hover{color:var(--tx)}nav button[aria-selected=true]{background:linea
 .row{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
 .nm{font-weight:650;font-size:1rem;overflow-wrap:anywhere}
 .when{font-weight:700;color:var(--ok);white-space:nowrap;font-size:.9rem}.k-bad .when,.out .when{color:var(--bad)}.k-star .when{color:var(--star)}
+.meta{display:flex;flex-wrap:wrap;gap:5px 8px;align-items:center;margin-top:6px}
 .sub2{font-size:.85rem;color:var(--mut);margin-top:5px;display:flex;flex-wrap:wrap;gap:4px 5px;align-items:center}
 a{color:var(--acc2);text-decoration:none}a:hover{text-decoration:underline}
 .tag{display:inline-block;font-size:.76rem;border:1px solid var(--line);background:#0c1222;border-radius:6px;padding:1px 8px;color:var(--mut)}
@@ -99,7 +100,7 @@ code{background:var(--card);border:1px solid var(--line);border-radius:5px;paddi
 </section>
 </main>
 <script>
-var GEN=["RPG","shooter","co-op","horror","sim","platformer","sports","adventure","strategy"],S={genres:[],kw:"",only:false,hidden:{},store:"steam"},M={arriving:[],leaving:[],events:[]},D={epic:{now:[],upcoming:[]},steam:[],wishlist:[],steam_wishlist:[],gog:[],humble:[],usd_gbp:null,gamepass:{}};
+var GEN=["RPG","Action","Adventure","Strategy","sim","Indie","Casual","Racing","sports","shooter","co-op","horror","platformer"],S={genres:[],kw:"",only:false,hidden:{},store:"steam"},M={arriving:[],leaving:[],events:[]},D={epic:{now:[],upcoming:[]},steam:[],wishlist:[],steam_wishlist:[],gog:[],humble:[],usd_gbp:null,gamepass:{}};
 try{var p=JSON.parse(localStorage.getItem("gw"));if(p)S=Object.assign(S,p)}catch(e){}
 function save(){try{localStorage.setItem("gw",JSON.stringify(S))}catch(e){}}
 function $(i){return document.getElementById(i)}
@@ -117,16 +118,20 @@ function dto(iso){return Math.ceil((new Date(iso)-new Date())/864e5)}
 function rel(n){return n<0?-n+"d ago":n===0?"today":n===1?"tomorrow":"in "+n+"d"}
 function fd(iso){return new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})}
 function isWL(n,id){n=n.toLowerCase();return (D.steam_wishlist||[]).some(function(w){return w.id===id||(w.title.length>=6&&n.indexOf(w.title.toLowerCase())>-1)})||(D.wishlist||[]).some(function(w){return n.indexOf(w.title.toLowerCase())>-1})}
+function gn(x){x=String(x).toLowerCase();return x==="simulation"?"sim":x}
 function match(n,g,id){var k=S.kw.toLowerCase().split(",").map(function(s){return s.trim()}).filter(Boolean);
- return isWL(n,id)||(g||[]).some(function(x){return S.genres.indexOf(x)>-1})||k.some(function(w){return n.toLowerCase().indexOf(w)>-1})}
+ return isWL(n,id)||(g||[]).some(function(x){return S.genres.some(function(y){return gn(y)===gn(x)})})||k.some(function(w){return n.toLowerCase().indexOf(w)>-1})}
 function onGP(n){n=n.toLowerCase();return ((D.gamepass||{}).wishlist_matches||[]).find(function(m){return m.title.toLowerCase()===n})}
 function usd(v){var x=parseFloat(v),r=D.usd_gbp;return "$"+x.toFixed(2)+(r?" (≈£"+(x*r).toFixed(2)+")":"")}
 function px(x){return x.now!=null?gbp(x.now):x.cur==="GBP"?"£"+parseFloat(x.sale).toFixed(2):usd(x.sale)}
 function pw(x){return x.was!=null?gbp(x.was):x.cur==="GBP"?"£"+parseFloat(x.normal).toFixed(2):usd(x.normal)}
 function lowTag(l){return l&&l.flag==="low"?"🔥 all-time low":l&&l.flag==="near"?"near all-time low":""}
-function card(name,when,sub,hl,kind,g,id,low){var c=el("div","card"+(hl?" hl":"")+(kind?" k-"+kind:"")),r=el("div","row");r.title=name;r.appendChild(el("span","nm",name));r.appendChild(el("span","when",when));c.appendChild(r);
- var s=el("div","sub2");if(isWL(name,id))s.appendChild(el("span","tag s","★ wishlist"));var gm=onGP(name);if(gm)s.appendChild(el("span","tag g","✓ Game Pass"));var lt=lowTag(low);if(lt)s.appendChild(el("span","tag l",lt));(g||[]).forEach(function(x){s.appendChild(el("span","tag",x))});
- if(sub){if(typeof sub==="string")s.appendChild(document.createTextNode(sub));else s.appendChild(sub)}if(s.childNodes.length)c.appendChild(s);return c}
+function card(name,when,sub,hl,kind,g,id,low){var c=el("div","card"+(hl?" hl":"")+(kind?" k-"+kind:"")),n=el("div","nm",name);n.title=name;c.appendChild(n);
+ var s=el("div","meta");if(when)s.appendChild(el("span","when",when));
+ if(isWL(name,id))s.appendChild(el("span","tag s","★ wishlist"));var gm=onGP(name);if(gm)s.appendChild(el("span","tag g","✓ Game Pass"));var lt=lowTag(low);if(lt)s.appendChild(el("span","tag l",lt));
+ (g||[]).forEach(function(x){s.appendChild(el("span","tag",x))});
+ if(sub){var w=el("span","mut");if(typeof sub==="string")w.textContent=sub;else w.appendChild(sub);s.appendChild(w)}
+ c.appendChild(s);return c}
 function fill(box,nodes,n,empty){box.textContent="";nodes.slice(0,n).forEach(function(x){box.appendChild(x)});
  if(!nodes.length&&empty)box.appendChild(el("div","mut",empty));
  if(nodes.length>n){var b=el("button","more","Show "+(nodes.length-n)+" more");b.onclick=function(){nodes.slice(n).forEach(function(x){box.insertBefore(x,b)});b.remove()};box.appendChild(b)}}
@@ -149,26 +154,27 @@ function gp(){
 }
 function sales(){
  var WL=[],E=[],V=[],T=[],G=[],H=[];
- (D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).forEach(function(w){WL.push(card(w.title,"-"+w.pct+"% · "+gbp(w.now),link("Steam",w.url),false,"star",null,w.id,w.low))});
- D.epic.now.forEach(function(x){E.push(card(x.title,"free",link("Claim · until "+uk(x.ends),x.url),match(x.title),"ok"))});
- D.epic.upcoming.forEach(function(x){E.push(card(x.title,"soon","from "+uk(x.starts),false,null))});
+ (D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).forEach(function(w){WL.push(card(w.title,"-"+w.pct+"% · "+gbp(w.now),link("Steam",w.url),false,"star",w.genres,w.id,w.low))});
+ D.epic.now.forEach(function(x){E.push(card(x.title,"free",link("Claim · until "+uk(x.ends),x.url),match(x.title,x.genres),"ok",x.genres))});
+ D.epic.upcoming.forEach(function(x){E.push(card(x.title,"soon","from "+uk(x.starts),false,null,x.genres))});
  M.events.forEach(function(r){if(new Date(r[1])<new Date())return;V.push(card(r[0],uk(r[1]),r[3],false,null))});
- D.steam.forEach(function(x){T.push(card(x.title,"-"+x.pct+"% · "+gbp(x.now),link("was "+gbp(x.was),x.url),match(x.title,null,x.id),"steam",null,x.id))});
- (D.gog||[]).forEach(function(x){G.push(card(x.title,"-"+x.savings+"% · "+px(x),link("was "+pw(x),x.url,x.id),match(x.title),"gog"))});
- (D.humble||[]).forEach(function(x){H.push(card(x.title,"-"+x.savings+"% · "+px(x),link("was "+pw(x),x.url),match(x.title),"humble"))});
+ D.steam.forEach(function(x){T.push(card(x.title,"-"+x.pct+"% · "+gbp(x.now),link("was "+gbp(x.was),x.url),match(x.title,x.genres,x.id),"steam",x.genres,x.id))});
+ (D.gog||[]).forEach(function(x){G.push(card(x.title,"-"+x.savings+"% · "+px(x),link("was "+pw(x),x.url,x.id),match(x.title,x.genres),"gog",x.genres))});
+ (D.humble||[]).forEach(function(x){H.push(card(x.title,"-"+x.savings+"% · "+px(x),link("was "+pw(x),x.url),match(x.title,x.genres),"humble",x.genres))});
  fill($("wl"),WL,12,D.steam_wishlist&&D.steam_wishlist.length?"Nothing on your wishlist is discounted right now.":"Steam wishlist: "+(D.steam_wishlist_status||"no status yet. Replace update.py and re-run the workflow."));
  fill($("epic"),E,8,"Nothing detected.");fill($("events"),V,6,"");fill($("steam"),T,15,"No data yet.");fill($("gog"),G,15,"No GOG deals found. Check the workflow log.");fill($("humble"),H,15,"No Humble deals. Humble blocks GitHub’s servers, so this needs a free IsThereAnyDeal key (ITAD_API_KEY secret).");
 }
 function fcard(it){var c=el("div","card k-"+it.c),r=el("div","row"),l=el("span","nm");l.title=it.name;l.appendChild(el("span","badge b-"+it.c,it.b));if(it.low)l.appendChild(el("span","badge b-pink","🔥 low"));l.appendChild(it.url?link(it.name,it.url,it.gid):document.createTextNode(it.name));
- r.appendChild(l);var rt=el("span","when",it.when),x=el("button","x","×");x.title="Hide";x.onclick=function(){S.hidden[it.k]=1;save();feed()};rt.appendChild(document.createTextNode(" "));rt.appendChild(x);r.appendChild(rt);c.appendChild(r);return c}
+ r.appendChild(l);var x=el("button","x","×");x.title="Hide";x.onclick=function(){S.hidden[it.k]=1;save();feed()};r.appendChild(x);c.appendChild(r);
+ var m=el("div","meta");m.appendChild(el("span","when",it.when));(it.g||[]).forEach(function(g){m.appendChild(el("span","tag",g))});c.appendChild(m);return c}
 function feed(){
  var H=S.hidden||{},F0=[],F1=[],F2=[],F3=[];
  ((D.gamepass||{}).wishlist_matches||[]).forEach(function(m){F0.push({n:0,k:"g:"+m.title,b:"Pass",c:"ok",name:m.title,when:(m.plat||[]).join("/")||"included"})});
  D.epic.now.forEach(function(x){F1.push({n:dto(x.ends),k:"e:"+x.title,b:"Free",c:"ok",name:x.title,when:"ends "+uk(x.ends),url:x.url})});
  M.leaving.forEach(function(r){var n=days(r[0]);if(n>=0&&match(r[1],r[2]))F1.push({n:n,k:"l:"+r[1],b:"Leaving",c:"bad",name:r[1],when:fd(r[0])+" · "+rel(n)})});
- (D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).forEach(function(w){var lo=w.low&&w.low.flag==="low";F2.push({n:-w.pct-(lo?1000:0),k:"w:"+w.id,b:"Wishlist",c:"star",st:"s",low:lo,name:w.title,when:"-"+w.pct+"% · "+gbp(w.now),url:w.url})});
- D.steam.forEach(function(x){if(!isWL(x.title,x.id)&&match(x.title,null,x.id))F2.push({n:-x.pct+1000,k:"s:"+x.id,b:"Steam",c:"steam",st:"s",name:x.title,when:"-"+x.pct+"% · "+gbp(x.now),url:x.url})});
- [["GOG",D.gog],["Humble",D.humble]].forEach(function(s){(s[1]||[]).forEach(function(x){if(match(x.title))F2.push({n:-x.savings+1500,k:s[0]+":"+x.title,b:s[0],c:s[0].toLowerCase(),st:s[0]==="GOG"?"g":"h",gid:x.id,name:x.title,when:"-"+x.savings+"% · "+px(x),url:x.url})})});
+ (D.steam_wishlist||[]).filter(function(w){return w.pct>0&&w.now!=null}).forEach(function(w){var lo=w.low&&w.low.flag==="low";F2.push({n:-w.pct-(lo?1000:0),k:"w:"+w.id,b:"Wishlist",c:"star",st:"s",g:w.genres,low:lo,name:w.title,when:"-"+w.pct+"% · "+gbp(w.now),url:w.url})});
+ D.steam.forEach(function(x){if(!isWL(x.title,x.id)&&match(x.title,x.genres,x.id))F2.push({n:-x.pct+1000,k:"s:"+x.id,b:"Steam",c:"steam",st:"s",g:x.genres,name:x.title,when:"-"+x.pct+"% · "+gbp(x.now),url:x.url})});
+ [["GOG",D.gog],["Humble",D.humble]].forEach(function(s){(s[1]||[]).forEach(function(x){if(match(x.title,x.genres))F2.push({n:-x.savings+1500,k:s[0]+":"+x.title,b:s[0],c:s[0].toLowerCase(),st:s[0]==="GOG"?"g":"h",gid:x.id,g:x.genres,name:x.title,when:"-"+x.savings+"% · "+px(x),url:x.url})})});
  M.arriving.forEach(function(r){var n=days(r[0]);if(n>=-3&&n<=21&&match(r[1],r[3]))F3.push({n:n,k:"a:"+r[1],b:"Pass",c:"ok",name:r[1],when:n<=0?"now":fd(r[0])})});
  [[F0,"f0",""],[F1,"f1","Nothing urgent."],[F2.filter(function(i){return i.st==="s"}),"f2s","Nothing matching yet. Tune your radar or add a Steam ID."],[F2.filter(function(i){return i.st==="g"}),"f2g","Nothing matching."],[F2.filter(function(i){return i.st==="h"}),"f2h","Nothing matching."],[F3,"f3","No matching arrivals."]].forEach(function(a){
   var v=a[0].filter(function(i){return !H[i.k]});a[0].sort(function(x,y){return x.n-y.n});v=a[0].filter(function(i){return !H[i.k]});fill($(a[1]),v.map(fcard),8,a[2]);if(a[1]==="f0"){$("h0").classList.toggle("hide",!v.length)}})
