@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-08T23:54:17+00:00",
+ "updated": "2026-12-09T00:16:48+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
@@ -54,14 +54,6 @@
    "url": "https://store.steampowered.com/app/3240220"
   },
   {
-   "id": 367520,
-   "title": "Hollow Knight",
-   "pct": 50,
-   "was": 1279,
-   "now": 639,
-   "url": "https://store.steampowered.com/app/367520"
-  },
-  {
    "id": 108600,
    "title": "Project Zomboid",
    "pct": 40,
@@ -94,6 +86,14 @@
    "url": "https://store.steampowered.com/app/5275590"
   },
   {
+   "id": 1799840,
+   "title": "Queen's Domain",
+   "pct": 20,
+   "was": 1599,
+   "now": 1279,
+   "url": "https://store.steampowered.com/app/1799840"
+  },
+  {
    "id": 3734220,
    "title": "Guns of Eschaton",
    "pct": 10,
@@ -104,6 +104,7 @@
  ],
  "gog": [
   {
+   "id": "1091409855",
    "title": "Outward Definitive Edition",
    "savings": 95,
    "now": 175,
@@ -111,6 +112,7 @@
    "url": "https://www.gog.com/en/game/outward_definitive_edition"
   },
   {
+   "id": "1428305992",
    "title": "Warhammer: Chaosbane Slayer Edition",
    "savings": 95,
    "now": 175,
@@ -118,6 +120,7 @@
    "url": "https://www.gog.com/en/game/warhammer_chaosbane_slayer_edition"
   },
   {
+   "id": "1929434313",
    "title": "Dex",
    "savings": 94,
    "now": 69,
@@ -125,6 +128,7 @@
    "url": "https://www.gog.com/en/game/dex"
   },
   {
+   "id": "1403000599",
    "title": "The Saboteur™",
    "savings": 90,
    "now": 159,
@@ -132,6 +136,7 @@
    "url": "https://www.gog.com/en/game/saboteur"
   },
   {
+   "id": "1757179626",
    "title": "Hitman: Absolution",
    "savings": 90,
    "now": 149,
@@ -139,6 +144,7 @@
    "url": "https://www.gog.com/en/game/hitman_absolution"
   },
   {
+   "id": "1207659037",
    "title": "Alan Wake",
    "savings": 90,
    "now": 115,
@@ -146,6 +152,7 @@
    "url": "https://www.gog.com/en/game/alan_wake"
   },
   {
+   "id": "1942346586",
    "title": "Hitman: Blood Money",
    "savings": 90,
    "now": 95,
@@ -153,6 +160,7 @@
    "url": "https://www.gog.com/en/game/hitman_blood_money"
   },
   {
+   "id": "1207658996",
    "title": "Hitman: Codename 47",
    "savings": 90,
    "now": 69,
@@ -160,6 +168,7 @@
    "url": "https://www.gog.com/en/game/hitman_codename_47"
   },
   {
+   "id": "1432297044",
    "title": "Crypt of the NecroDancer",
    "savings": 90,
    "now": 109,
@@ -167,6 +176,7 @@
    "url": "https://www.gog.com/en/game/crypt_of_the_necrodancer"
   },
   {
+   "id": "1207660853",
    "title": "Hitman 3: Contracts",
    "savings": 90,
    "now": 85,
@@ -174,6 +184,7 @@
    "url": "https://www.gog.com/en/game/hitman_contracts"
   },
   {
+   "id": "1459073823",
    "title": "Project Warlock",
    "savings": 90,
    "now": 99,
@@ -181,6 +192,7 @@
    "url": "https://www.gog.com/en/game/project_warlock"
   },
   {
+   "id": "1207659038",
    "title": "Alan Wake's American Nightmare",
    "savings": 90,
    "now": 59,
@@ -188,6 +200,7 @@
    "url": "https://www.gog.com/en/game/alan_wakes_american_nightmare"
   },
   {
+   "id": "1207659002",
    "title": "Hitman 2: Silent Assassin",
    "savings": 90,
    "now": 85,
@@ -195,6 +208,7 @@
    "url": "https://www.gog.com/en/game/hitman_2_silent_assassin"
   },
   {
+   "id": "1407750955",
    "title": "Tomb Raider I-III Remastered Starring Lara Croft",
    "savings": 90,
    "now": 249,
@@ -202,6 +216,7 @@
    "url": "https://www.gog.com/en/game/tomb_raider_i_to_iii_remastered"
   },
   {
+   "id": "1844816308",
    "title": "Blasphemous Digital Deluxe Edition",
    "savings": 90,
    "now": 275,
@@ -209,6 +224,7 @@
    "url": "https://www.gog.com/en/game/blasphemous_digital_deluxe_edition"
   },
   {
+   "id": "1207658755",
    "title": "POSTAL 2",
    "savings": 90,
    "now": 85,
@@ -216,6 +232,7 @@
    "url": "https://www.gog.com/en/game/postal_2"
   },
   {
+   "id": "1435294665",
    "title": "Metro Exodus - Gold Edition",
    "savings": 90,
    "now": 349,
@@ -223,6 +240,7 @@
    "url": "https://www.gog.com/en/game/metro_exodus_gold_edition"
   },
   {
+   "id": "2068474256",
    "title": "Blasphemous",
    "savings": 90,
    "now": 199,
@@ -230,6 +248,7 @@
    "url": "https://www.gog.com/en/game/blasphemous"
   },
   {
+   "id": "1487502333",
    "title": "Warhammer 40,000: Mechanicus - Omnissiah Edition",
    "savings": 90,
    "now": 295,
@@ -237,6 +256,7 @@
    "url": "https://www.gog.com/en/game/warhammer_40000_mechanicus_omnissiah_edition"
   },
   {
+   "id": "1345222405",
    "title": "Sniper: Ghost Warrior",
    "savings": 90,
    "now": 49,
@@ -244,6 +264,7 @@
    "url": "https://www.gog.com/en/game/sniper_ghost_warrior"
   },
   {
+   "id": "1578751181",
    "title": "Darkwood",
    "savings": 90,
    "now": 179,
@@ -251,6 +272,7 @@
    "url": "https://www.gog.com/en/game/darkwood"
   },
   {
+   "id": "1574905103",
    "title": "Sniper: Ghost Warrior 2",
    "savings": 90,
    "now": 69,
@@ -258,6 +280,7 @@
    "url": "https://www.gog.com/en/game/sniper_ghost_warrior_2"
   },
   {
+   "id": "1435738629",
    "title": "Saints Row®: The Third™ Remastered",
    "savings": 90,
    "now": 265,
@@ -265,20 +288,7 @@
    "url": "https://www.gog.com/en/game/saints_row_the_third_remastered"
   },
   {
-   "title": "Slain: Back From Hell",
-   "savings": 90,
-   "now": 99,
-   "was": 999,
-   "url": "https://www.gog.com/en/game/slain"
-  },
-  {
-   "title": "RoboCop: Rogue City",
-   "savings": 90,
-   "now": 349,
-   "was": 3499,
-   "url": "https://www.gog.com/en/game/robocop_rogue_city"
-  },
-  {
+   "id": "1169744036",
    "title": "XIII - Remake",
    "savings": 90,
    "now": 159,
@@ -286,6 +296,23 @@
    "url": "https://www.gog.com/en/game/xiii_remake"
   },
   {
+   "id": "1458053826",
+   "title": "Slain: Back From Hell",
+   "savings": 90,
+   "now": 99,
+   "was": 999,
+   "url": "https://www.gog.com/en/game/slain"
+  },
+  {
+   "id": "1950574400",
+   "title": "RoboCop: Rogue City",
+   "savings": 90,
+   "now": 349,
+   "was": 3499,
+   "url": "https://www.gog.com/en/game/robocop_rogue_city"
+  },
+  {
+   "id": "2098644729",
    "title": "Vampyr",
    "savings": 90,
    "now": 349,
@@ -293,6 +320,7 @@
    "url": "https://www.gog.com/en/game/vampyr"
   },
   {
+   "id": "1637928515",
    "title": "Ruiner",
    "savings": 90,
    "now": 149,
@@ -300,6 +328,7 @@
    "url": "https://www.gog.com/en/game/ruiner"
   },
   {
+   "id": "1332215619",
    "title": "Sniper Ghost Warrior 3 Gold Edition",
    "savings": 90,
    "now": 199,
@@ -307,13 +336,7 @@
    "url": "https://www.gog.com/en/game/sniper_ghost_warrior_3_gold_edition"
   },
   {
-   "title": "Atlantis: The Lost Tales",
-   "savings": 90,
-   "now": 49,
-   "was": 475,
-   "url": "https://www.gog.com/en/game/atlantis_the_lost_tales"
-  },
-  {
+   "id": "2010300617",
    "title": "Old World",
    "savings": 90,
    "now": 349,
@@ -321,6 +344,7 @@
    "url": "https://www.gog.com/en/game/old_world"
   },
   {
+   "id": "1939903548",
    "title": "Valfaris",
    "savings": 90,
    "now": 225,
@@ -328,6 +352,7 @@
    "url": "https://www.gog.com/en/game/valfaris"
   },
   {
+   "id": "1407287452",
    "title": "Metro Exodus",
    "savings": 90,
    "now": 265,
@@ -335,6 +360,7 @@
    "url": "https://www.gog.com/en/game/metro_exodus"
   },
   {
+   "id": "1965973671",
    "title": "Syberia 3: The Complete Journey",
    "savings": 90,
    "now": 129,
@@ -342,6 +368,7 @@
    "url": "https://www.gog.com/en/game/syberia_3_the_complete_journey"
   },
   {
+   "id": "1900745791",
    "title": "Tomb Raider: Underworld",
    "savings": 89,
    "now": 79,
@@ -349,6 +376,7 @@
    "url": "https://www.gog.com/en/game/tomb_raider_underworld"
   },
   {
+   "id": "1202885143",
    "title": "Tomb Raider: Anniversary",
    "savings": 89,
    "now": 79,
@@ -356,6 +384,7 @@
    "url": "https://www.gog.com/en/game/tomb_raider_anniversary"
   },
   {
+   "id": "1810841502",
    "title": "Tomb Raider: Legend",
    "savings": 86,
    "now": 85,
@@ -363,6 +392,7 @@
    "url": "https://www.gog.com/en/game/tomb_raider_legend"
   },
   {
+   "id": "1376745214",
    "title": "Thief Bundle",
    "savings": 86,
    "now": 475,
@@ -370,6 +400,7 @@
    "url": "https://www.gog.com/en/game/thief_bundle"
   },
   {
+   "id": "1963606710",
    "title": "Lara Croft and the Guardian of Light",
    "savings": 85,
    "now": 185,
@@ -377,11 +408,20 @@
    "url": "https://www.gog.com/en/game/lara_croft_and_the_guardian_of_light"
   },
   {
+   "id": "1680301192",
    "title": "LARA CROFT AND THE TEMPLE OF OSIRIS™",
    "savings": 85,
    "now": 245,
    "was": 1649,
    "url": "https://www.gog.com/en/game/lara_croft_and_the_temple_of_osiris"
+  },
+  {
+   "id": "2060118552",
+   "title": "Lara Croft GO",
+   "savings": 85,
+   "now": 125,
+   "was": 849,
+   "url": "https://www.gog.com/en/game/lara_croft_go"
   }
  ],
  "humble": [],
@@ -513,7 +553,7 @@
  ],
  "steam_wishlist_status": "ok: 15 items",
  "gamepass": {
-  "catalogue_size": 813,
+  "catalogue_size": 814,
   "baseline_only": false,
   "wishlist_matches": [
    {
@@ -535,6 +575,11 @@
     "kind": "arrived",
     "date": "2026-12-08",
     "title": "The Grinch 2: Saving Christmas"
+   },
+   {
+    "kind": "arrived",
+    "date": "2026-12-09",
+    "title": "There are No Ghosts at the Grand (Game Preview)"
    }
   ],
   "departed": [],
