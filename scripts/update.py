@@ -18,6 +18,7 @@ STORES = {"1": "Steam", "7": "GOG", "25": "Epic", "11": "Humble"}  # CheapShark 
 CS = "https://www.cheapshark.com/api/1.0/"
 CSC = {"ids": {}, "lows": {}, "today": "", "cutoff": ""}  # cached CheapShark lookups
 _last, _blocked = [0.0], [False]
+GC, _gen_budget = {}, [60]  # genre cache (permanent) and a per-run lookup budget
 
 
 BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -112,6 +113,7 @@ def gog_deals():
                 continue
             seen.add(p.get("title"))
             out.append({"id": p.get("id"), "title": p.get("title"), "savings": round(100 * (1 - now / was)), "now": now, "was": was,
+                        "genres": [(g.get("name") if isinstance(g, dict) else str(g)) for g in (p.get("genres") or [])][:3],
                         "url": p.get("storeLink") or "https://www.gog.com/en/game/" + str(p.get("slug", ""))})
     if not out:
         raise RuntimeError("no priced products parsed from the GOG catalogue")
@@ -314,6 +316,62 @@ def steam_items(ids):
     return sorted(out, key=lambda x: -x["pct"])
 
 
+# ---------- Genres (Steam store data; cached forever so each game is looked up once) ----------
+SKIP_GENRES = {"early access", "free to play"}
+
+
+def steam_genres(appid):
+    k = f"app:{appid}"
+    if k not in GC:
+        if _gen_budget[0] <= 0:
+            return None
+        _gen_budget[0] -= 1
+        time.sleep(0.5)
+        d = jget(f"https://store.steampowered.com/api/appdetails?appids={appid}&filters=genres&l=english")
+        info = d.get(str(appid)) or {}
+        gs = [g["description"] for g in (info.get("data") or {}).get("genres", [])] if info.get("success") else []
+        GC[k] = [g for g in gs if g.lower() not in SKIP_GENRES][:3]
+    return GC[k]
+
+
+def steam_appid_for(title):
+    k = "t:" + norm(title)
+    if k not in GC:
+        if _gen_budget[0] <= 0:
+            return None
+        _gen_budget[0] -= 1
+        time.sleep(0.5)
+        d = jget("https://store.steampowered.com/api/storesearch/?" +
+                 urllib.parse.urlencode({"term": title, "cc": "gb", "l": "english"}))
+        hit = next((i for i in d.get("items", []) if norm(i.get("name")) == norm(title)), None)
+        GC[k] = hit["id"] if hit else None
+    return GC[k]
+
+
+def genres_for(title, appid=None, own=None):
+    if own:
+        return own
+    appid = appid or steam_appid_for(title)
+    return (steam_genres(appid) or []) if appid else []
+
+
+def add_genres(data):
+    groups = [(data["epic"]["now"], False), (data["epic"]["upcoming"], False), (data["steam"], True),
+              (data.get("steam_wishlist", []), True), (data["gog"], False), (data["humble"], False)]
+    fails = 0
+    for items, has_app in groups:
+        for it in items:
+            if fails >= 5:
+                return
+            if has_app and "pct" in it and not it["pct"]:
+                continue  # wishlist games that are not on sale
+            try:
+                it["genres"] = genres_for(it["title"], it.get("id") if has_app else None, it.get("genres"))
+            except Exception as e:
+                fails += 1
+                print(f"[warn] genre lookup for {it['title']} failed: {e}", file=sys.stderr)
+
+
 # ---------- Game Pass ----------
 def catalogue():
     ids = {}
@@ -481,6 +539,9 @@ def main():
     print("steam wishlist:", status)
     data["steam_wishlist"], data["steam_wishlist_status"] = wl, status
     wanted = [w["title"] for w in wl] + list(cfg["titles"])
+    GC.update(load(STATE / "genres.json", {}))
+    add_genres(data)
+    (STATE / "genres.json").write_text(json.dumps(GC), encoding="utf-8")
     data["gamepass"] = safe("gamepass", lambda: gamepass(now, wanted),
                             prev.get("gamepass", {"arrived": [], "departed": []}))
     data["gamepass"].update(safe("xbox wire", xbox_wire, {"announcements": [], "leaving_parsed": []}))
