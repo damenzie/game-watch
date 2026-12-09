@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-09T00:34:59+00:00",
+ "updated": "2026-12-09T00:42:47+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
@@ -8,7 +8,12 @@
     "title": "Strange Antiquities",
     "url": "https://store.epicgames.com/en-US/p/e87a7fa33e704dedb97a9927f0750857",
     "starts": "2026-12-03T16:00:00.000Z",
-    "ends": "2026-12-10T16:00:00.000Z"
+    "ends": "2026-12-10T16:00:00.000Z",
+    "genres": [
+     "Adventure",
+     "Casual",
+     "Indie"
+    ]
    }
   ],
   "upcoming": [
@@ -16,7 +21,8 @@
     "title": "Mystery Game 1 - Holiday Sale 2026",
     "url": "https://store.epicgames.com/en-US/p/[]",
     "starts": "2026-12-10T16:00:00.000Z",
-    "ends": "2026-12-17T16:00:00.000Z"
+    "ends": "2026-12-17T16:00:00.000Z",
+    "genres": []
    }
   ]
  },
@@ -27,7 +33,12 @@
    "pct": 75,
    "was": 4299,
    "now": 1074,
-   "url": "https://store.steampowered.com/app/2186680"
+   "url": "https://store.steampowered.com/app/2186680",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ]
   },
   {
    "id": 1091500,
@@ -35,7 +46,10 @@
    "pct": 70,
    "was": 4999,
    "now": 1499,
-   "url": "https://store.steampowered.com/app/1091500"
+   "url": "https://store.steampowered.com/app/1091500",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": 2668510,
@@ -43,7 +57,10 @@
    "pct": 60,
    "was": 3999,
    "now": 1599,
-   "url": "https://store.steampowered.com/app/2668510"
+   "url": "https://store.steampowered.com/app/2668510",
+   "genres": [
+    "Action"
+   ]
   },
   {
    "id": 3240220,
@@ -51,7 +68,25 @@
    "pct": 50,
    "was": 2999,
    "now": 1499,
-   "url": "https://store.steampowered.com/app/3240220"
+   "url": "https://store.steampowered.com/app/3240220",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Racing"
+   ]
+  },
+  {
+   "id": 367520,
+   "title": "Hollow Knight",
+   "pct": 50,
+   "was": 1279,
+   "now": 639,
+   "url": "https://store.steampowered.com/app/367520",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ]
   },
   {
    "id": 108600,
@@ -59,7 +94,12 @@
    "pct": 40,
    "was": 2249,
    "now": 1349,
-   "url": "https://store.steampowered.com/app/108600"
+   "url": "https://store.steampowered.com/app/108600",
+   "genres": [
+    "Indie",
+    "RPG",
+    "Simulation"
+   ]
   },
   {
    "id": 2138330,
@@ -67,7 +107,10 @@
    "pct": 40,
    "was": 2499,
    "now": 1499,
-   "url": "https://store.steampowered.com/app/2138330"
+   "url": "https://store.steampowered.com/app/2138330",
+   "genres": [
+    "RPG"
+   ]
   },
   {
    "id": 1030300,
@@ -75,7 +118,12 @@
    "pct": 25,
    "was": 1675,
    "now": 1256,
-   "url": "https://store.steampowered.com/app/1030300"
+   "url": "https://store.steampowered.com/app/1030300",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ]
   },
   {
    "id": 5275590,
@@ -83,15 +131,11 @@
    "pct": 20,
    "was": 2029,
    "now": 1623,
-   "url": "https://store.steampowered.com/app/5275590"
-  },
-  {
-   "id": 1799840,
-   "title": "Queen's Domain",
-   "pct": 20,
-   "was": 1599,
-   "now": 1279,
-   "url": "https://store.steampowered.com/app/1799840"
+   "url": "https://store.steampowered.com/app/5275590",
+   "genres": [
+    "Indie",
+    "Simulation"
+   ]
   },
   {
    "id": 3734220,
@@ -99,7 +143,11 @@
    "pct": 10,
    "was": 4499,
    "now": 4049,
-   "url": "https://store.steampowered.com/app/3734220"
+   "url": "https://store.steampowered.com/app/3734220",
+   "genres": [
+    "Action",
+    "RPG"
+   ]
   }
  ],
  "gog": [
@@ -109,6 +157,11 @@
    "savings": 95,
    "now": 175,
    "was": 3499,
+   "genres": [
+    "Role-playing",
+    "Fantasy",
+    "Survival"
+   ],
    "url": "https://www.gog.com/en/game/outward_definitive_edition"
   },
   {
@@ -117,6 +170,11 @@
    "savings": 95,
    "now": 175,
    "was": 3499,
+   "genres": [
+    "Role-playing",
+    "Action",
+    "Fantasy"
+   ],
    "url": "https://www.gog.com/en/game/warhammer_chaosbane_slayer_edition"
   },
   {
@@ -125,6 +183,11 @@
    "savings": 94,
    "now": 69,
    "was": 1185,
+   "genres": [
+    "Role-playing",
+    "Action",
+    "Sci-fi"
+   ],
    "url": "https://www.gog.com/en/game/dex"
   },
   {
@@ -133,6 +196,11 @@
    "savings": 90,
    "now": 149,
    "was": 1499,
+   "genres": [
+    "Action",
+    "TPP",
+    "Stealth"
+   ],
    "url": "https://www.gog.com/en/game/hitman_absolution"
   },
   {
@@ -141,6 +209,11 @@
    "savings": 90,
    "now": 115,
    "was": 1139,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Horror"
+   ],
    "url": "https://www.gog.com/en/game/alan_wake"
   },
   {
@@ -149,6 +222,11 @@
    "savings": 90,
    "now": 95,
    "was": 929,
+   "genres": [
+    "Action",
+    "TPP",
+    "Stealth"
+   ],
    "url": "https://www.gog.com/en/game/hitman_blood_money"
   },
   {
@@ -157,6 +235,11 @@
    "savings": 90,
    "now": 69,
    "was": 719,
+   "genres": [
+    "Action",
+    "Simulation",
+    "Stealth"
+   ],
    "url": "https://www.gog.com/en/game/hitman_codename_47"
   },
   {
@@ -165,6 +248,11 @@
    "savings": 90,
    "now": 109,
    "was": 1099,
+   "genres": [
+    "Role-playing",
+    "Turn-based",
+    "Roguelike"
+   ],
    "url": "https://www.gog.com/en/game/crypt_of_the_necrodancer"
   },
   {
@@ -173,6 +261,11 @@
    "savings": 90,
    "now": 85,
    "was": 829,
+   "genres": [
+    "Action",
+    "TPP",
+    "Stealth"
+   ],
    "url": "https://www.gog.com/en/game/hitman_contracts"
   },
   {
@@ -181,6 +274,11 @@
    "savings": 90,
    "now": 99,
    "was": 1000,
+   "genres": [
+    "Shooter",
+    "Action",
+    "FPP"
+   ],
    "url": "https://www.gog.com/en/game/project_warlock"
   },
   {
@@ -189,6 +287,11 @@
    "savings": 90,
    "now": 59,
    "was": 619,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Horror"
+   ],
    "url": "https://www.gog.com/en/game/alan_wakes_american_nightmare"
   },
   {
@@ -197,6 +300,11 @@
    "savings": 90,
    "now": 85,
    "was": 829,
+   "genres": [
+    "Action",
+    "Simulation",
+    "Stealth"
+   ],
    "url": "https://www.gog.com/en/game/hitman_2_silent_assassin"
   },
   {
@@ -205,6 +313,11 @@
    "savings": 90,
    "now": 85,
    "was": 850,
+   "genres": [
+    "Shooter",
+    "Action",
+    "Modern"
+   ],
    "url": "https://www.gog.com/en/game/postal_2"
   },
   {
@@ -213,6 +326,11 @@
    "savings": 90,
    "now": 275,
    "was": 2729,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Metroidvania"
+   ],
    "url": "https://www.gog.com/en/game/blasphemous_digital_deluxe_edition"
   },
   {
@@ -221,6 +339,11 @@
    "savings": 90,
    "now": 349,
    "was": 3499,
+   "genres": [
+    "Shooter",
+    "FPP",
+    "Sci-fi"
+   ],
    "url": "https://www.gog.com/en/game/metro_exodus_gold_edition"
   },
   {
@@ -229,6 +352,11 @@
    "savings": 90,
    "now": 199,
    "was": 1999,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Metroidvania"
+   ],
    "url": "https://www.gog.com/en/game/blasphemous"
   },
   {
@@ -237,6 +365,11 @@
    "savings": 90,
    "now": 295,
    "was": 2950,
+   "genres": [
+    "Strategy",
+    "Turn-based",
+    "Sci-fi"
+   ],
    "url": "https://www.gog.com/en/game/warhammer_40000_mechanicus_omnissiah_edition"
   },
   {
@@ -245,6 +378,11 @@
    "savings": 90,
    "now": 179,
    "was": 1799,
+   "genres": [
+    "Action",
+    "Horror",
+    "Survival"
+   ],
    "url": "https://www.gog.com/en/game/darkwood"
   },
   {
@@ -253,6 +391,11 @@
    "savings": 90,
    "now": 69,
    "was": 699,
+   "genres": [
+    "Shooter",
+    "Action",
+    "Stealth"
+   ],
    "url": "https://www.gog.com/en/game/sniper_ghost_warrior_2"
   },
   {
@@ -261,6 +404,11 @@
    "savings": 90,
    "now": 49,
    "was": 499,
+   "genres": [
+    "Shooter",
+    "Action",
+    "Stealth"
+   ],
    "url": "https://www.gog.com/en/game/sniper_ghost_warrior"
   },
   {
@@ -269,6 +417,11 @@
    "savings": 90,
    "now": 265,
    "was": 2649,
+   "genres": [
+    "Action",
+    "TPP",
+    "Modern"
+   ],
    "url": "https://www.gog.com/en/game/saints_row_the_third_remastered"
   },
   {
@@ -277,6 +430,11 @@
    "savings": 90,
    "now": 159,
    "was": 1599,
+   "genres": [
+    "Shooter",
+    "FPP",
+    "Espionage"
+   ],
    "url": "https://www.gog.com/en/game/xiii_remake"
   },
   {
@@ -285,6 +443,11 @@
    "savings": 90,
    "now": 99,
    "was": 999,
+   "genres": [
+    "Action",
+    "Combat",
+    "Fantasy"
+   ],
    "url": "https://www.gog.com/en/game/slain"
   },
   {
@@ -293,6 +456,11 @@
    "savings": 90,
    "now": 349,
    "was": 3499,
+   "genres": [
+    "Shooter",
+    "Action",
+    "Sci-fi"
+   ],
    "url": "https://www.gog.com/en/game/robocop_rogue_city"
   },
   {
@@ -301,6 +469,11 @@
    "savings": 90,
    "now": 349,
    "was": 3499,
+   "genres": [
+    "Action",
+    "Horror",
+    "Role-playing"
+   ],
    "url": "https://www.gog.com/en/game/vampyr"
   },
   {
@@ -309,6 +482,11 @@
    "savings": 90,
    "now": 149,
    "was": 1499,
+   "genres": [
+    "Action",
+    "Combat",
+    "Sci-fi"
+   ],
    "url": "https://www.gog.com/en/game/ruiner"
   },
   {
@@ -317,6 +495,11 @@
    "savings": 90,
    "now": 199,
    "was": 1999,
+   "genres": [
+    "Shooter",
+    "Action",
+    "Stealth"
+   ],
    "url": "https://www.gog.com/en/game/sniper_ghost_warrior_3_gold_edition"
   },
   {
@@ -325,6 +508,11 @@
    "savings": 90,
    "now": 349,
    "was": 3499,
+   "genres": [
+    "Strategy",
+    "Turn-based",
+    "Historical"
+   ],
    "url": "https://www.gog.com/en/game/old_world"
   },
   {
@@ -333,6 +521,11 @@
    "savings": 90,
    "now": 225,
    "was": 2249,
+   "genres": [
+    "Action",
+    "Combat",
+    "Platformer"
+   ],
    "url": "https://www.gog.com/en/game/valfaris"
   },
   {
@@ -341,6 +534,11 @@
    "savings": 90,
    "now": 129,
    "was": 1299,
+   "genres": [
+    "TPP",
+    "Fantasy",
+    "Adventure"
+   ],
    "url": "https://www.gog.com/en/game/syberia_3_the_complete_journey"
   },
   {
@@ -349,6 +547,11 @@
    "savings": 90,
    "now": 249,
    "was": 2499,
+   "genres": [
+    "Strategy",
+    "Real-time",
+    "Historical"
+   ],
    "url": "https://www.gog.com/en/game/stronghold_crusader_2"
   },
   {
@@ -357,6 +560,11 @@
    "savings": 90,
    "now": 179,
    "was": 1779,
+   "genres": [
+    "Shooter",
+    "FPP",
+    "Sci-fi"
+   ],
    "url": "https://www.gog.com/en/game/metro_2033_redux"
   },
   {
@@ -365,6 +573,11 @@
    "savings": 89,
    "now": 79,
    "was": 749,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Platformer"
+   ],
    "url": "https://www.gog.com/en/game/tomb_raider_underworld"
   },
   {
@@ -373,6 +586,11 @@
    "savings": 89,
    "now": 79,
    "was": 749,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Platformer"
+   ],
    "url": "https://www.gog.com/en/game/tomb_raider_anniversary"
   },
   {
@@ -381,6 +599,11 @@
    "savings": 86,
    "now": 85,
    "was": 599,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Platformer"
+   ],
    "url": "https://www.gog.com/en/game/tomb_raider_legend"
   },
   {
@@ -389,6 +612,11 @@
    "savings": 86,
    "now": 475,
    "was": 3409,
+   "genres": [
+    "Action",
+    "Simulation",
+    "Stealth"
+   ],
    "url": "https://www.gog.com/en/game/thief_bundle"
   },
   {
@@ -397,6 +625,11 @@
    "savings": 85,
    "now": 185,
    "was": 1249,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Puzzle"
+   ],
    "url": "https://www.gog.com/en/game/lara_croft_and_the_guardian_of_light"
   },
   {
@@ -405,6 +638,11 @@
    "savings": 85,
    "now": 245,
    "was": 1649,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Puzzle"
+   ],
    "url": "https://www.gog.com/en/game/lara_croft_and_the_temple_of_osiris"
   },
   {
@@ -413,6 +651,11 @@
    "savings": 85,
    "now": 125,
    "was": 849,
+   "genres": [
+    "Turn-based",
+    "Adventure",
+    "Puzzle"
+   ],
    "url": "https://www.gog.com/en/game/lara_croft_go"
   },
   {
@@ -421,6 +664,11 @@
    "savings": 85,
    "now": 679,
    "was": 4549,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Exploration"
+   ],
    "url": "https://www.gog.com/en/game/tomb_raider_ivi_remastered"
   }
  ],
@@ -430,280 +678,402 @@
    "savings": 94,
    "now": 43,
    "was": 719,
-   "url": "https://itad.link/018d9386-c4b2-7265-ab25-7c95244730e5/?app=tpolff"
+   "url": "https://itad.link/018d9386-c4b2-7265-ab25-7c95244730e5/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Elendia Ceus",
    "savings": 94,
    "now": 42,
    "was": 699,
-   "url": "https://itad.link/018d9386-56f1-73a8-9218-8a17e8170b93/?app=tpolff"
+   "url": "https://itad.link/018d9386-56f1-73a8-9218-8a17e8170b93/?app=tpolff",
+   "genres": [
+    "Indie",
+    "RPG"
+   ]
   },
   {
    "title": "NeverSynth",
    "savings": 94,
    "now": 72,
    "was": 1199,
-   "url": "https://itad.link/018d9386-a119-7306-b56b-3ea29fc90d75/?app=tpolff"
+   "url": "https://itad.link/018d9386-a119-7306-b56b-3ea29fc90d75/?app=tpolff",
+   "genres": [
+    "Action",
+    "Indie",
+    "Racing"
+   ]
   },
   {
    "title": "The King's Heroes",
    "savings": 94,
    "now": 42,
    "was": 699,
-   "url": "https://itad.link/018d9386-8769-710a-a2d5-e3bc15a59c8c/?app=tpolff"
+   "url": "https://itad.link/018d9386-8769-710a-a2d5-e3bc15a59c8c/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Vagrant Hearts 2",
    "savings": 94,
    "now": 42,
    "was": 699,
-   "url": "https://itad.link/018d9386-ed31-7148-87dc-38c81a2454d2/?app=tpolff"
+   "url": "https://itad.link/018d9386-ed31-7148-87dc-38c81a2454d2/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Valiant: Resurrection",
    "savings": 94,
    "now": 42,
    "was": 699,
-   "url": "https://itad.link/018d9386-ed38-7310-a2f9-1e8f9cb6cf71/?app=tpolff"
+   "url": "https://itad.link/018d9386-ed38-7310-a2f9-1e8f9cb6cf71/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Fated Souls",
    "savings": 94,
    "now": 42,
    "was": 699,
-   "url": "https://itad.link/018d9386-61a7-72d7-b4a7-e62a1cf1ff48/?app=tpolff"
+   "url": "https://itad.link/018d9386-61a7-72d7-b4a7-e62a1cf1ff48/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "A Timely Intervention",
    "savings": 94,
    "now": 42,
    "was": 699,
-   "url": "https://itad.link/018d9386-2a99-736e-b2fd-88250a8e70fa/?app=tpolff"
+   "url": "https://itad.link/018d9386-2a99-736e-b2fd-88250a8e70fa/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Black Home",
    "savings": 94,
    "now": 42,
    "was": 699,
-   "url": "https://itad.link/018d9386-31fa-71e5-bb54-e5bd3e852f1b/?app=tpolff"
+   "url": "https://itad.link/018d9386-31fa-71e5-bb54-e5bd3e852f1b/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Ashes of Immortality",
    "savings": 94,
    "now": 42,
    "was": 699,
-   "url": "https://itad.link/018d9386-269a-7151-a42c-ca3fc5294f27/?app=tpolff"
+   "url": "https://itad.link/018d9386-269a-7151-a42c-ca3fc5294f27/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Undefeated",
    "savings": 94,
    "now": 42,
    "was": 699,
-   "url": "https://itad.link/018d9386-ebfc-7291-8f88-bd501a7fdbb3/?app=tpolff"
+   "url": "https://itad.link/018d9386-ebfc-7291-8f88-bd501a7fdbb3/?app=tpolff",
+   "genres": [
+    "Action",
+    "Indie"
+   ]
   },
   {
    "title": "Fantasy Heroes 2",
    "savings": 92,
    "now": 47,
    "was": 589,
-   "url": "https://itad.link/0196da25-fc98-73ea-aaf0-8bb63e41f497/?app=tpolff"
+   "url": "https://itad.link/0196da25-fc98-73ea-aaf0-8bb63e41f497/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "RPG"
+   ]
   },
   {
    "title": "You... and who else?",
    "savings": 92,
    "now": 40,
    "was": 499,
-   "url": "https://itad.link/018d9386-fbb8-7268-bc31-c302373ac4f4/?app=tpolff"
+   "url": "https://itad.link/018d9386-fbb8-7268-bc31-c302373ac4f4/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Skyfall",
    "savings": 92,
    "now": 42,
    "was": 519,
-   "url": "https://itad.link/0196da26-4688-70af-8f19-695b39cfab03/?app=tpolff"
+   "url": "https://itad.link/0196da26-4688-70af-8f19-695b39cfab03/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "RPG"
+   ]
   },
   {
    "title": "Opaline",
    "savings": 92,
    "now": 38,
    "was": 479,
-   "url": "https://itad.link/018d9386-a6fe-710a-b44e-78b40f5522f0/?app=tpolff"
+   "url": "https://itad.link/018d9386-a6fe-710a-b44e-78b40f5522f0/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Wind Child",
    "savings": 91,
    "now": 43,
    "was": 479,
-   "url": "https://itad.link/018d9386-f618-725a-abf6-582f79b8f605/?app=tpolff"
+   "url": "https://itad.link/018d9386-f618-725a-abf6-582f79b8f605/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "A Plunge into Darkness",
    "savings": 91,
    "now": 43,
    "was": 479,
-   "url": "https://itad.link/018d9386-24f9-71f3-8924-3f08649c0e9b/?app=tpolff"
+   "url": "https://itad.link/018d9386-24f9-71f3-8924-3f08649c0e9b/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Indie",
+    "RPG"
+   ]
   },
   {
    "title": "Witch Hunt",
    "savings": 90,
    "now": 150,
    "was": 1499,
-   "url": "https://itad.link/018d9386-f730-72bc-8e42-90b26be3f720/?app=tpolff"
+   "url": "https://itad.link/018d9386-f730-72bc-8e42-90b26be3f720/?app=tpolff",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ]
   },
   {
    "title": "Bus Driver Simulator - Murom Suburbs",
    "savings": 90,
    "now": 130,
    "was": 1299,
-   "url": "https://itad.link/018d9386-37dc-735f-ac1e-b7a12e2c4b99/?app=tpolff"
+   "url": "https://itad.link/018d9386-37dc-735f-ac1e-b7a12e2c4b99/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Bus Driver Simulator",
    "savings": 90,
    "now": 180,
    "was": 1799,
-   "url": "https://itad.link/018d9386-37db-73a2-8779-cb80869ec1bd/?app=tpolff"
+   "url": "https://itad.link/018d9386-37db-73a2-8779-cb80869ec1bd/?app=tpolff",
+   "genres": []
   },
   {
    "title": "The Companion",
    "savings": 90,
    "now": 72,
    "was": 719,
-   "url": "https://itad.link/018d9386-3fa5-71fa-a153-76cddc5eb568/?app=tpolff"
+   "url": "https://itad.link/018d9386-3fa5-71fa-a153-76cddc5eb568/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Metro Simulator",
    "savings": 90,
    "now": 150,
    "was": 1499,
-   "url": "https://itad.link/018d9386-96c6-731c-bf10-06721bce9099/?app=tpolff"
+   "url": "https://itad.link/018d9386-96c6-731c-bf10-06721bce9099/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Fantasy Heroes",
    "savings": 89,
    "now": 44,
    "was": 399,
-   "url": "https://itad.link/018d9386-5ffd-7060-9cf1-e5d8f4782747/?app=tpolff"
+   "url": "https://itad.link/018d9386-5ffd-7060-9cf1-e5d8f4782747/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "IronBorn",
    "savings": 89,
    "now": 44,
    "was": 399,
-   "url": "https://itad.link/018d9386-81b9-707d-8bbe-7ffeb38b7877/?app=tpolff"
+   "url": "https://itad.link/018d9386-81b9-707d-8bbe-7ffeb38b7877/?app=tpolff",
+   "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+   ]
   },
   {
    "title": "Thorne - Son of Slaves (Ep.2)",
    "savings": 87,
    "now": 38,
    "was": 289,
-   "url": "https://itad.link/018d9386-de3b-70f2-a4fe-ef8ee9bd7f99/?app=tpolff"
+   "url": "https://itad.link/018d9386-de3b-70f2-a4fe-ef8ee9bd7f99/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Thorne - Death Merchants",
    "savings": 87,
    "now": 38,
    "was": 289,
-   "url": "https://itad.link/018d9386-de3a-7125-8ab2-093a1b7bd9bb/?app=tpolff"
+   "url": "https://itad.link/018d9386-de3a-7125-8ab2-093a1b7bd9bb/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Invasion Protocol",
    "savings": 85,
    "now": 135,
    "was": 899,
-   "url": "https://itad.link/019ff6b9-050f-73f5-a3c4-0f9e4c0438fd/?app=tpolff"
+   "url": "https://itad.link/019ff6b9-050f-73f5-a3c4-0f9e4c0438fd/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Paws Against the World",
    "savings": 85,
    "now": 90,
    "was": 599,
-   "url": "https://itad.link/0197bf6c-7993-72df-b6a1-c161f30d9b3b/?app=tpolff"
+   "url": "https://itad.link/0197bf6c-7993-72df-b6a1-c161f30d9b3b/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Nauticrawl",
    "savings": 85,
    "now": 192,
    "was": 1279,
-   "url": "https://itad.link/018d9386-a033-733a-981d-4fb931e9ce25/?app=tpolff"
+   "url": "https://itad.link/018d9386-a033-733a-981d-4fb931e9ce25/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Expect the Unexpected",
    "savings": 85,
    "now": 90,
    "was": 599,
-   "url": "https://itad.link/018d9386-5cee-736c-bb5a-fd11daf32cd8/?app=tpolff"
+   "url": "https://itad.link/018d9386-5cee-736c-bb5a-fd11daf32cd8/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Mutant Meltdown",
    "savings": 85,
    "now": 135,
    "was": 899,
-   "url": "https://itad.link/018d9386-9cf4-70ed-867f-1c24f0c47a74/?app=tpolff"
+   "url": "https://itad.link/018d9386-9cf4-70ed-867f-1c24f0c47a74/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Paths & Danger",
    "savings": 85,
    "now": 135,
    "was": 899,
-   "url": "https://itad.link/018d9386-aa9b-72ef-8d80-5d394e09b2c6/?app=tpolff"
+   "url": "https://itad.link/018d9386-aa9b-72ef-8d80-5d394e09b2c6/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Commander Bug Wars",
    "savings": 85,
    "now": 135,
    "was": 899,
-   "url": "https://itad.link/01943d72-1f60-72f0-b4e2-330dd12b7e19/?app=tpolff"
+   "url": "https://itad.link/01943d72-1f60-72f0-b4e2-330dd12b7e19/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Z Dawn",
    "savings": 85,
    "now": 135,
    "was": 899,
-   "url": "https://itad.link/018d9386-fcfa-723e-85eb-bc8f1cd9eb1c/?app=tpolff"
+   "url": "https://itad.link/018d9386-fcfa-723e-85eb-bc8f1cd9eb1c/?app=tpolff",
+   "genres": []
   },
   {
    "title": "YOU - God Mode",
    "savings": 82,
    "now": 38,
    "was": 209,
-   "url": "https://itad.link/018d9386-fbbd-7134-bf2c-a1d4d4ddee9e/?app=tpolff"
+   "url": "https://itad.link/018d9386-fbbd-7134-bf2c-a1d4d4ddee9e/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Last Heroes",
    "savings": 82,
    "now": 38,
    "was": 209,
-   "url": "https://itad.link/018d9386-89bf-733a-bf43-7049f687f838/?app=tpolff"
+   "url": "https://itad.link/018d9386-89bf-733a-bf43-7049f687f838/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Lost Planet 3 Complete Pack",
    "savings": 80,
    "now": 600,
    "was": 2999,
-   "url": "https://itad.link/018d9386-8fde-7018-a839-8402d758a86d/?app=tpolff"
+   "url": "https://itad.link/018d9386-8fde-7018-a839-8402d758a86d/?app=tpolff",
+   "genres": []
   },
   {
    "title": "VCB: Why City 4k",
    "savings": 80,
    "now": 80,
    "was": 399,
-   "url": "https://itad.link/018d9386-ed4c-73ec-a167-2f94d9aeb199/?app=tpolff"
+   "url": "https://itad.link/018d9386-ed4c-73ec-a167-2f94d9aeb199/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Bus Driver Simulator - European Minibus",
    "savings": 80,
    "now": 80,
    "was": 399,
-   "url": "https://itad.link/018d9386-37dc-735f-ac1e-b7a11e472524/?app=tpolff"
+   "url": "https://itad.link/018d9386-37dc-735f-ac1e-b7a11e472524/?app=tpolff",
+   "genres": []
   },
   {
    "title": "Bus Driver Simulator - Hungarian Legend",
    "savings": 80,
    "now": 80,
    "was": 399,
-   "url": "https://itad.link/018d9386-37dc-735f-ac1e-b7a11eafcd49/?app=tpolff"
+   "url": "https://itad.link/018d9386-37dc-735f-ac1e-b7a11eafcd49/?app=tpolff",
+   "genres": []
   }
  ],
  "usd_gbp": 0.76978,
@@ -716,7 +1086,12 @@
    "now": 624,
    "was": 2499,
    "url": "https://store.steampowered.com/app/1096530",
-   "low": null
+   "low": null,
+   "genres": [
+    "Adventure",
+    "RPG",
+    "Strategy"
+   ]
   },
   {
    "id": 2186680,
@@ -725,7 +1100,12 @@
    "now": 1074,
    "was": 4299,
    "url": "https://store.steampowered.com/app/2186680",
-   "low": null
+   "low": null,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+   ]
   },
   {
    "id": 281990,
