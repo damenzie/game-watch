@@ -157,7 +157,7 @@ function sales(){
  (D.gog||[]).forEach(function(x){G.push(card(x.title,"-"+x.savings+"% · "+px(x),link("was "+pw(x),x.url,x.id),match(x.title),"gog"))});
  (D.humble||[]).forEach(function(x){H.push(card(x.title,"-"+x.savings+"% · "+px(x),link("was "+pw(x),x.url),match(x.title),"humble"))});
  fill($("wl"),WL,12,D.steam_wishlist&&D.steam_wishlist.length?"Nothing on your wishlist is discounted right now.":"Steam wishlist: "+(D.steam_wishlist_status||"no status yet. Replace update.py and re-run the workflow."));
- fill($("epic"),E,8,"Nothing detected.");fill($("events"),V,6,"");fill($("steam"),T,15,"No data yet.");fill($("gog"),G,15,"No GOG deals found. Check the workflow log.");fill($("humble"),H,15,"No Humble deals found. Check the workflow log.");
+ fill($("epic"),E,8,"Nothing detected.");fill($("events"),V,6,"");fill($("steam"),T,15,"No data yet.");fill($("gog"),G,15,"No GOG deals found. Check the workflow log.");fill($("humble"),H,15,"No Humble deals. Humble blocks GitHub’s servers, so this needs a free IsThereAnyDeal key (ITAD_API_KEY secret).");
 }
 function fcard(it){var c=el("div","card k-"+it.c),r=el("div","row"),l=el("span","nm");l.title=it.name;l.appendChild(el("span","badge b-"+it.c,it.b));if(it.low)l.appendChild(el("span","badge b-pink","🔥 low"));l.appendChild(it.url?link(it.name,it.url,it.gid):document.createTextNode(it.name));
  r.appendChild(l);var rt=el("span","when",it.when),x=el("button","x","×");x.title="Hide";x.onclick=function(){S.hidden[it.k]=1;save();feed()};rt.appendChild(document.createTextNode(" "));rt.appendChild(x);r.appendChild(rt);c.appendChild(r);return c}
