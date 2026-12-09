@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-09T00:16:48+00:00",
+ "updated": "2026-12-09T00:32:05+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
@@ -128,14 +128,6 @@
    "url": "https://www.gog.com/en/game/dex"
   },
   {
-   "id": "1403000599",
-   "title": "The Saboteur™",
-   "savings": 90,
-   "now": 159,
-   "was": 1579,
-   "url": "https://www.gog.com/en/game/saboteur"
-  },
-  {
    "id": "1757179626",
    "title": "Hitman: Absolution",
    "savings": 90,
@@ -208,12 +200,12 @@
    "url": "https://www.gog.com/en/game/hitman_2_silent_assassin"
   },
   {
-   "id": "1407750955",
-   "title": "Tomb Raider I-III Remastered Starring Lara Croft",
+   "id": "1207658755",
+   "title": "POSTAL 2",
    "savings": 90,
-   "now": 249,
-   "was": 2499,
-   "url": "https://www.gog.com/en/game/tomb_raider_i_to_iii_remastered"
+   "now": 85,
+   "was": 850,
+   "url": "https://www.gog.com/en/game/postal_2"
   },
   {
    "id": "1844816308",
@@ -222,14 +214,6 @@
    "now": 275,
    "was": 2729,
    "url": "https://www.gog.com/en/game/blasphemous_digital_deluxe_edition"
-  },
-  {
-   "id": "1207658755",
-   "title": "POSTAL 2",
-   "savings": 90,
-   "now": 85,
-   "was": 850,
-   "url": "https://www.gog.com/en/game/postal_2"
   },
   {
    "id": "1435294665",
@@ -256,14 +240,6 @@
    "url": "https://www.gog.com/en/game/warhammer_40000_mechanicus_omnissiah_edition"
   },
   {
-   "id": "1345222405",
-   "title": "Sniper: Ghost Warrior",
-   "savings": 90,
-   "now": 49,
-   "was": 499,
-   "url": "https://www.gog.com/en/game/sniper_ghost_warrior"
-  },
-  {
    "id": "1578751181",
    "title": "Darkwood",
    "savings": 90,
@@ -278,6 +254,14 @@
    "now": 69,
    "was": 699,
    "url": "https://www.gog.com/en/game/sniper_ghost_warrior_2"
+  },
+  {
+   "id": "1345222405",
+   "title": "Sniper: Ghost Warrior",
+   "savings": 90,
+   "now": 49,
+   "was": 499,
+   "url": "https://www.gog.com/en/game/sniper_ghost_warrior"
   },
   {
    "id": "1435738629",
@@ -352,20 +336,28 @@
    "url": "https://www.gog.com/en/game/valfaris"
   },
   {
-   "id": "1407287452",
-   "title": "Metro Exodus",
-   "savings": 90,
-   "now": 265,
-   "was": 2649,
-   "url": "https://www.gog.com/en/game/metro_exodus"
-  },
-  {
    "id": "1965973671",
    "title": "Syberia 3: The Complete Journey",
    "savings": 90,
    "now": 129,
    "was": 1299,
    "url": "https://www.gog.com/en/game/syberia_3_the_complete_journey"
+  },
+  {
+   "id": "1433852499",
+   "title": "Stronghold Crusader 2",
+   "savings": 90,
+   "now": 249,
+   "was": 2499,
+   "url": "https://www.gog.com/en/game/stronghold_crusader_2"
+  },
+  {
+   "id": "1436434037",
+   "title": "METRO 2033 Redux",
+   "savings": 90,
+   "now": 179,
+   "was": 1779,
+   "url": "https://www.gog.com/en/game/metro_2033_redux"
   },
   {
    "id": "1900745791",
@@ -422,6 +414,14 @@
    "now": 125,
    "was": 849,
    "url": "https://www.gog.com/en/game/lara_croft_go"
+  },
+  {
+   "id": "1446538488",
+   "title": "Tomb Raider I-VI Remastered",
+   "savings": 85,
+   "now": 679,
+   "was": 4549,
+   "url": "https://www.gog.com/en/game/tomb_raider_ivi_remastered"
   }
  ],
  "humble": [],
