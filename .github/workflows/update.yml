@@ -16,6 +16,7 @@ jobs:
       - run: python scripts/update.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ITAD_API_KEY: ${{ secrets.ITAD_API_KEY }}
       - name: Commit changes
         run: |
           git config user.name "game-watch-bot"
