@@ -146,22 +146,20 @@ def humble_deals():
     return sorted(out, key=lambda x: -x["savings"])[:40]
 
 
-def itad_humble():
-    """Optional: IsThereAnyDeal API (free key in the ITAD_API_KEY secret). Prices come back in GBP."""
-    key = os.environ.get("ITAD_API_KEY", "").strip()
-    if not key:
+def itad_shop_deals(words, fallback_id):
+    """Discounted games for one shop from IsThereAnyDeal (needs ITAD_API_KEY). Prices come back in GBP."""
+    if not itad_on():
         return []
-    base, shop = "https://api.isthereanydeal.com/", 37
+    shop = fallback_id
     try:
-        for sh in jget(base + "service/shops/v1?" + urllib.parse.urlencode({"country": "GB"})):
+        for sh in itad("service/shops/v1", country="GB"):
             t = sh.get("title", "").lower()
-            if "humble" in t and "store" in t:
+            if all(w in t for w in words):
                 shop = sh["id"]
                 break
     except Exception as e:
         print(f"[warn] ITAD shop lookup failed, assuming id {shop}: {e}", file=sys.stderr)
-    d = jget(base + "deals/v2?" + urllib.parse.urlencode(
-        {"key": key, "country": "GB", "shops": shop, "limit": 200}))
+    d = itad("deals/v2", country="GB", shops=shop, limit=200)
     out = []
     for it in d.get("list", []):
         x = it.get("deal") or it
@@ -172,10 +170,22 @@ def itad_humble():
         cut = x.get("cut") or (round(100 * (1 - now / was)) if was else 0)
         if was > 0 and now < was and cut >= 20:
             out.append({"title": it.get("title"), "savings": cut, "now": now, "was": was,
-                        "url": x.get("url") or "https://www.humblebundle.com/store"})
+                        "url": x.get("url") or "https://store.epicgames.com/"})
     if not out:
-        raise RuntimeError("no Humble deals parsed from the ITAD response")
+        raise RuntimeError(f"no deals parsed from the ITAD response for {' '.join(words)}")
     return sorted(out, key=lambda v: -v["savings"])[:40]
+
+
+def itad_humble():
+    return itad_shop_deals(("humble", "store"), 37)
+
+
+def itad_epic():
+    return itad_shop_deals(("epic",), 16)
+
+
+def epic_via_cheapshark():
+    return store_deals(store_id("Epic"))
 
 
 def first_ok(name, *fns, default):
@@ -495,7 +505,7 @@ def owned_appids(steamid):
 
 def add_scores_owned(data, owned):
     groups = [(data["steam"], True), (data.get("steam_wishlist", []), True), (data["gog"], False),
-              (data["humble"], False), (data["epic"]["now"], False), (data.get("free", []), False)]
+              (data["humble"], False), (data.get("epic_deals", []), False), (data["epic"]["now"], False), (data.get("free", []), False)]
 
     def app_of(it, has_app):
         return it.get("app") or (it.get("id") if has_app else None)
@@ -550,7 +560,7 @@ def genres_for(title, appid=None, own=None):
 
 def add_genres(data):
     groups = [(data["epic"]["now"], False), (data["epic"]["upcoming"], False), (data.get("free", []), False),
-              (data["steam"], True), (data.get("steam_wishlist", []), True), (data["gog"], False), (data["humble"], False)]
+              (data["steam"], True), (data.get("steam_wishlist", []), True), (data["gog"], False), (data["humble"], False), (data.get("epic_deals", []), False)]
     fails = 0
     for items, has_app in groups:
         for it in items:
@@ -882,6 +892,7 @@ def main():
     data["gog"] = first_ok("gog deals", gog_deals, gog_via_cheapshark, default=prev.get("gog", []))
     data["events"] = safe("steam events", steam_events, prev.get("events", []))
     data["free"] = free_list(data["epic"]["now"])
+    data["epic_deals"] = first_ok("epic deals", itad_epic, epic_via_cheapshark, default=prev.get("epic_deals", []))
     data["humble"] = first_ok("humble deals", itad_humble, humble_deals, humble_via_cheapshark, default=prev.get("humble", []))
     data["usd_gbp"] = safe("exchange rate", fx, prev.get("usd_gbp"))
     data["wishlist"] = [wish(t) for t in cfg["titles"]]
