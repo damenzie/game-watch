@@ -1,32 +1,32 @@
 {
  "schema": 3,
- "updated": "2026-12-18T12:38:18+00:00",
+ "updated": "2026-12-18T21:55:44+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
    {
-    "title": "My Time at Sandrock",
-    "url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
-    "starts": "2026-12-17T16:00:00.000Z",
-    "ends": "2026-12-18T16:00:00.000Z",
-    "app": 1084600,
+    "title": "PlateUp!",
+    "url": "https://store.epicgames.com/en-US/p/plateup-a99631",
+    "starts": "2026-12-18T16:00:00.000Z",
+    "ends": "2026-12-19T16:00:00.000Z",
+    "app": 1599600,
     "genres": [
-     "Adventure",
+     "Action",
      "Casual",
      "Indie"
     ],
     "score": {
-     "pct": 88,
-     "n": 24384
+     "pct": 94,
+     "n": 19589
     }
    }
   ],
   "upcoming": [
    {
-    "title": "Mystery Game 3 - Holiday Sale 2026",
+    "title": "Mystery Game 4 - Holiday Sale 2026",
     "url": "https://store.epicgames.com/en-US/p/[]",
-    "starts": "2026-12-18T16:00:00.000Z",
-    "ends": "2026-12-19T16:00:00.000Z",
+    "starts": "2026-12-19T16:00:00.000Z",
+    "ends": "2026-12-20T16:00:00.000Z",
     "genres": []
    }
   ]
@@ -80,19 +80,19 @@
    }
   },
   {
-   "id": 3764200,
-   "title": "Resident Evil Requiem",
-   "pct": 43,
-   "was": 5999,
-   "now": 3419,
-   "url": "https://store.steampowered.com/app/3764200",
+   "id": 814380,
+   "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "pct": 50,
+   "was": 4990,
+   "now": 2495,
+   "url": "https://store.steampowered.com/app/814380",
    "genres": [
     "Action",
     "Adventure"
    ],
    "score": {
-    "pct": 96,
-    "n": 120999
+    "pct": 95,
+    "n": 264897
    }
   },
   {
@@ -160,7 +160,7 @@
    ],
    "score": {
     "pct": 81,
-    "n": 78365
+    "n": 78409
    }
   },
   {
@@ -181,19 +181,20 @@
    }
   },
   {
-   "id": 3321460,
-   "title": "Crimson Desert Enhanced",
+   "id": 1799840,
+   "title": "Queen's Domain",
    "pct": 20,
-   "was": 5499,
-   "now": 4399,
-   "url": "https://store.steampowered.com/app/3321460",
+   "was": 1599,
+   "now": 1279,
+   "url": "https://store.steampowered.com/app/1799840",
    "genres": [
     "Action",
-    "Adventure"
+    "Adventure",
+    "Indie"
    ],
    "score": {
-    "pct": 84,
-    "n": 129027
+    "pct": 96,
+    "n": 18497
    }
   }
  ],
@@ -215,6 +216,23 @@
    ],
    "url": "https://www.gog.com/en/game/outward_definitive_edition",
    "app": 794260
+  },
+  {
+   "id": "1207659105",
+   "score": {
+    "pct": 820,
+    "n": null
+   },
+   "title": "Divinity 2: Developer's Cut",
+   "savings": 90,
+   "now": 149,
+   "was": 1499,
+   "genres": [
+    "Role-playing",
+    "TPP",
+    "Fantasy"
+   ],
+   "url": "https://www.gog.com/en/game/divinity_2_developers_cut"
   },
   {
    "id": "1275526091",
@@ -252,75 +270,22 @@
    "url": "https://www.gog.com/en/game/bioshock_2_remastered"
   },
   {
-   "id": "1578751181",
+   "id": "1403000599",
    "score": {
-    "pct": 94,
-    "n": 22863
+    "pct": 91,
+    "n": 2994
    },
-   "title": "Darkwood",
+   "title": "The Saboteur™",
    "savings": 90,
-   "now": 179,
-   "was": 1799,
-   "genres": [
-    "Action",
-    "Horror",
-    "Survival"
-   ],
-   "url": "https://www.gog.com/en/game/darkwood",
-   "app": 274520
-  },
-  {
-   "id": "1942346586",
-   "score": {
-    "pct": 93,
-    "n": 13926
-   },
-   "title": "Hitman: Blood Money",
-   "savings": 90,
-   "now": 95,
-   "was": 929,
+   "now": 159,
+   "was": 1579,
    "genres": [
     "Action",
     "TPP",
     "Stealth"
    ],
-   "url": "https://www.gog.com/en/game/hitman_blood_money",
-   "app": 6860
-  },
-  {
-   "id": "1986644574",
-   "score": {
-    "pct": 87,
-    "n": 38962
-   },
-   "title": "Beyond: Two Souls",
-   "savings": 90,
-   "now": 169,
-   "was": 1699,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Narrative"
-   ],
-   "url": "https://www.gog.com/en/game/beyond_two_souls",
-   "app": 960990
-  },
-  {
-   "id": "1207659105",
-   "score": {
-    "pct": 820,
-    "n": null
-   },
-   "title": "Divinity 2: Developer's Cut",
-   "savings": 90,
-   "now": 149,
-   "was": 1499,
-   "genres": [
-    "Role-playing",
-    "TPP",
-    "Fantasy"
-   ],
-   "url": "https://www.gog.com/en/game/divinity_2_developers_cut"
+   "url": "https://www.gog.com/en/game/saboteur",
+   "app": 24880
   },
   {
    "id": "1207658996",
@@ -341,101 +306,12 @@
    "app": 6900
   },
   {
-   "id": "1757179626",
+   "id": "1986644574",
    "score": {
-    "pct": 93,
-    "n": 50828
+    "pct": 87,
+    "n": 38962
    },
-   "title": "Hitman: Absolution",
-   "savings": 90,
-   "now": 149,
-   "was": 1499,
-   "genres": [
-    "Action",
-    "TPP",
-    "Stealth"
-   ],
-   "url": "https://www.gog.com/en/game/hitman_absolution",
-   "app": 203140
-  },
-  {
-   "id": "1525025499",
-   "score": {
-    "pct": 84,
-    "n": 2130
-   },
-   "title": "Bloodshed",
-   "savings": 90,
-   "now": 109,
-   "was": 1099,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Roguelike"
-   ],
-   "url": "https://www.gog.com/en/game/bloodshed",
-   "app": 2747550
-  },
-  {
-   "id": "1403000599",
-   "score": {
-    "pct": 91,
-    "n": 2994
-   },
-   "title": "The Saboteur™",
-   "savings": 90,
-   "now": 159,
-   "was": 1579,
-   "genres": [
-    "Action",
-    "TPP",
-    "Stealth"
-   ],
-   "url": "https://www.gog.com/en/game/saboteur",
-   "app": 24880
-  },
-  {
-   "id": "1635627436",
-   "score": {
-    "pct": 92,
-    "n": 19640
-   },
-   "title": "Dome Keeper",
-   "savings": 90,
-   "now": 139,
-   "was": 1399,
-   "genres": [
-    "Action",
-    "Building",
-    "Survival"
-   ],
-   "url": "https://www.gog.com/en/game/dome_keeper",
-   "app": 1637320
-  },
-  {
-   "id": "1435294665",
-   "score": {
-    "pct": 820,
-    "n": null
-   },
-   "title": "Metro Exodus - Gold Edition",
-   "savings": 90,
-   "now": 349,
-   "was": 3499,
-   "genres": [
-    "Shooter",
-    "FPP",
-    "Sci-fi"
-   ],
-   "url": "https://www.gog.com/en/game/metro_exodus_gold_edition"
-  },
-  {
-   "id": "2055511884",
-   "score": {
-    "pct": 85,
-    "n": 28199
-   },
-   "title": "Heavy Rain",
+   "title": "Beyond: Two Souls",
    "savings": 90,
    "now": 169,
    "was": 1699,
@@ -444,43 +320,8 @@
     "Adventure",
     "Narrative"
    ],
-   "url": "https://www.gog.com/en/game/heavy_rain",
-   "app": 960910
-  },
-  {
-   "id": "1207660853",
-   "score": {
-    "pct": 820,
-    "n": null
-   },
-   "title": "Hitman 3: Contracts",
-   "savings": 90,
-   "now": 85,
-   "was": 829,
-   "genres": [
-    "Action",
-    "TPP",
-    "Stealth"
-   ],
-   "url": "https://www.gog.com/en/game/hitman_contracts"
-  },
-  {
-   "id": "1207658755",
-   "score": {
-    "pct": 96,
-    "n": 120135
-   },
-   "title": "POSTAL 2",
-   "savings": 90,
-   "now": 85,
-   "was": 850,
-   "genres": [
-    "Shooter",
-    "Action",
-    "Modern"
-   ],
-   "url": "https://www.gog.com/en/game/postal_2",
-   "app": 223470
+   "url": "https://www.gog.com/en/game/beyond_two_souls",
+   "app": 960990
   },
   {
    "id": "1207659002",
@@ -501,6 +342,23 @@
    "app": 6850
   },
   {
+   "id": "1207659051",
+   "score": {
+    "pct": 900,
+    "n": null
+   },
+   "title": "Sid Meier's Colonization",
+   "savings": 90,
+   "now": 49,
+   "was": 475,
+   "genres": [
+    "Strategy",
+    "Turn-based",
+    "Managerial"
+   ],
+   "url": "https://www.gog.com/en/game/sid_meiers_colonization"
+  },
+  {
    "id": "1812138501",
    "score": {
     "pct": 93,
@@ -519,23 +377,92 @@
    "app": 1608230
   },
   {
-   "id": "1900745791",
+   "id": "1635627436",
    "score": {
-    "pct": 76,
-    "n": 6301
+    "pct": 92,
+    "n": 19640
    },
-   "title": "Tomb Raider: Underworld",
-   "savings": 89,
-   "now": 79,
-   "was": 749,
+   "title": "Dome Keeper",
+   "savings": 90,
+   "now": 139,
+   "was": 1399,
    "genres": [
     "Action",
-    "Adventure",
-    "Platformer"
+    "Building",
+    "Survival"
    ],
-   "url": "https://www.gog.com/en/game/tomb_raider_underworld",
-   "app": 8140,
-   "owned": true
+   "url": "https://www.gog.com/en/game/dome_keeper",
+   "app": 1637320
+  },
+  {
+   "id": "1942346586",
+   "score": {
+    "pct": 93,
+    "n": 13926
+   },
+   "title": "Hitman: Blood Money",
+   "savings": 90,
+   "now": 95,
+   "was": 929,
+   "genres": [
+    "Action",
+    "TPP",
+    "Stealth"
+   ],
+   "url": "https://www.gog.com/en/game/hitman_blood_money",
+   "app": 6860
+  },
+  {
+   "id": "2010300617",
+   "score": {
+    "pct": 82,
+    "n": 6277
+   },
+   "title": "Old World",
+   "savings": 90,
+   "now": 349,
+   "was": 3499,
+   "genres": [
+    "Strategy",
+    "Turn-based",
+    "Historical"
+   ],
+   "url": "https://www.gog.com/en/game/old_world",
+   "app": 597180
+  },
+  {
+   "id": "1435294665",
+   "score": {
+    "pct": 820,
+    "n": null
+   },
+   "title": "Metro Exodus - Gold Edition",
+   "savings": 90,
+   "now": 349,
+   "was": 3499,
+   "genres": [
+    "Shooter",
+    "FPP",
+    "Sci-fi"
+   ],
+   "url": "https://www.gog.com/en/game/metro_exodus_gold_edition"
+  },
+  {
+   "id": "1207660853",
+   "score": {
+    "pct": 820,
+    "n": null
+   },
+   "title": "Hitman 3: Contracts",
+   "savings": 90,
+   "now": 85,
+   "was": 829,
+   "genres": [
+    "Action",
+    "TPP",
+    "Stealth"
+   ],
+   "url": "https://www.gog.com/en/game/hitman_contracts"
   },
   {
    "id": "1202885143",
@@ -554,6 +481,25 @@
    ],
    "url": "https://www.gog.com/en/game/tomb_raider_anniversary",
    "app": 8000,
+   "owned": true
+  },
+  {
+   "id": "1900745791",
+   "score": {
+    "pct": 76,
+    "n": 6301
+   },
+   "title": "Tomb Raider: Underworld",
+   "savings": 89,
+   "now": 79,
+   "was": 749,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Platformer"
+   ],
+   "url": "https://www.gog.com/en/game/tomb_raider_underworld",
+   "app": 8140,
    "owned": true
   },
   {
@@ -629,40 +575,6 @@
    "app": 219760
   },
   {
-   "id": "1194848616",
-   "score": {
-    "pct": 0,
-    "n": null
-   },
-   "title": "Batman™: Arkham Bundle",
-   "savings": 86,
-   "now": 1235,
-   "was": 8995,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Stealth"
-   ],
-   "url": "https://www.gog.com/en/game/batman_arkham_bundle"
-  },
-  {
-   "id": "1207658924",
-   "score": {
-    "pct": 920,
-    "n": null
-   },
-   "title": "The Witcher: Enhanced Edition",
-   "savings": 85,
-   "now": 105,
-   "was": 699,
-   "genres": [
-    "Role-playing",
-    "Action",
-    "Fantasy"
-   ],
-   "url": "https://www.gog.com/en/game/the_witcher"
-  },
-  {
    "id": "1207658930",
    "score": {
     "pct": 89,
@@ -682,39 +594,39 @@
    "owned": true
   },
   {
-   "id": "2049660654",
+   "id": "1207658924",
    "score": {
-    "pct": 840,
+    "pct": 920,
     "n": null
    },
-   "title": "Divinity: Original Sin - Enhanced Edition",
+   "title": "The Witcher: Enhanced Edition",
    "savings": 85,
-   "now": 449,
-   "was": 2999,
+   "now": 105,
+   "was": 699,
    "genres": [
     "Role-playing",
-    "Turn-based",
+    "Action",
     "Fantasy"
    ],
-   "url": "https://www.gog.com/en/game/divinity_original_sin_enhanced_edition"
+   "url": "https://www.gog.com/en/game/the_witcher"
   },
   {
-   "id": "1426246476",
+   "id": "1741843789",
    "score": {
-    "pct": 89,
-    "n": 3335
+    "pct": 94,
+    "n": 72257
    },
-   "title": "Men of War™",
+   "title": "Sleeping Dogs: Definitive Edition",
    "savings": 85,
-   "now": 65,
-   "was": 429,
+   "now": 239,
+   "was": 1599,
    "genres": [
-    "Strategy",
-    "Real-time",
-    "Historical"
+    "Action",
+    "Adventure",
+    "Open World"
    ],
-   "url": "https://www.gog.com/en/game/men_of_war",
-   "app": 7830
+   "url": "https://www.gog.com/en/game/sleeping_dogs_definitive_edition",
+   "app": 307690
   },
   {
    "id": "1296467424",
@@ -752,75 +664,39 @@
    "url": "https://www.gog.com/en/game/tomb_raider_goty"
   },
   {
-   "id": "1741843789",
+   "id": "1931614212",
    "score": {
-    "pct": 94,
-    "n": 72257
+    "pct": 860,
+    "n": null
    },
-   "title": "Sleeping Dogs: Definitive Edition",
+   "title": "Life is Strange: Complete Season",
    "savings": 85,
    "now": 239,
    "was": 1599,
    "genres": [
     "Action",
     "Adventure",
-    "Open World"
+    "Mystery"
    ],
-   "url": "https://www.gog.com/en/game/sleeping_dogs_definitive_edition",
-   "app": 307690
+   "url": "https://www.gog.com/en/game/life_is_strange_complete_season"
   },
   {
-   "id": "1430740458",
+   "id": "1231956919",
    "score": {
-    "pct": 75,
-    "n": 13068
+    "pct": 95,
+    "n": 11432
    },
-   "title": "Saints Row 2",
+   "title": "The Forgotten City",
    "savings": 85,
-   "now": 119,
-   "was": 789,
+   "now": 289,
+   "was": 1949,
    "genres": [
-    "Action",
-    "TPP",
-    "Modern"
-   ],
-   "url": "https://www.gog.com/en/game/saints_row_2",
-   "app": 9480
-  },
-  {
-   "id": "1182943037",
-   "score": {
-    "pct": 820,
-    "n": null
-   },
-   "title": "Kingdom Come: Deliverance Royal Edition",
-   "savings": 85,
-   "now": 525,
-   "was": 3499,
-   "genres": [
-    "Role-playing",
     "Adventure",
-    "Historical"
+    "Role-playing",
+    "Exploration"
    ],
-   "url": "https://www.gog.com/en/game/kingdom_come_deliverance_royal_edition",
-   "app": 368776
-  },
-  {
-   "id": "1207658664",
-   "score": {
-    "pct": 860,
-    "n": null
-   },
-   "title": "Soldiers: Heroes of World War II",
-   "savings": 85,
-   "now": 65,
-   "was": 429,
-   "genres": [
-    "Strategy",
-    "Real-time",
-    "Tactical"
-   ],
-   "url": "https://www.gog.com/en/game/soldiers_heroes_of_world_war_ii"
+   "url": "https://www.gog.com/en/game/the_forgotten_city",
+   "app": 874260
   },
   {
    "id": "1446538488",
@@ -840,39 +716,57 @@
    "url": "https://www.gog.com/en/game/tomb_raider_ivi_remastered"
   },
   {
-   "id": "1320703337",
+   "id": "2049660654",
    "score": {
-    "pct": 81,
-    "n": 35951
-   },
-   "title": "Wolfenstein II: The New Colossus",
-   "savings": 85,
-   "now": 375,
-   "was": 2499,
-   "genres": [
-    "Shooter",
-    "FPP",
-    "Sci-fi"
-   ],
-   "url": "https://www.gog.com/en/game/wolfenstein_ii_the_new_colossus",
-   "app": 612880
-  },
-  {
-   "id": "1926077727",
-   "score": {
-    "pct": 900,
+    "pct": 840,
     "n": null
    },
-   "title": "Rise of the Tomb Raider: 20 Year Celebration",
+   "title": "Divinity: Original Sin - Enhanced Edition",
    "savings": 85,
-   "now": 375,
-   "was": 2499,
+   "now": 449,
+   "was": 2999,
    "genres": [
-    "Action",
-    "Adventure",
-    "Survival"
+    "Role-playing",
+    "Turn-based",
+    "Fantasy"
    ],
-   "url": "https://www.gog.com/en/game/rise_of_the_tomb_raider_20_year_celebration"
+   "url": "https://www.gog.com/en/game/divinity_original_sin_enhanced_edition"
+  },
+  {
+   "id": "1426246476",
+   "score": {
+    "pct": 89,
+    "n": 3335
+   },
+   "title": "Men of War™",
+   "savings": 85,
+   "now": 65,
+   "was": 429,
+   "genres": [
+    "Strategy",
+    "Real-time",
+    "Historical"
+   ],
+   "url": "https://www.gog.com/en/game/men_of_war",
+   "app": 7830
+  },
+  {
+   "id": "1182943037",
+   "score": {
+    "pct": 820,
+    "n": null
+   },
+   "title": "Kingdom Come: Deliverance Royal Edition",
+   "savings": 85,
+   "now": 525,
+   "was": 3499,
+   "genres": [
+    "Role-playing",
+    "Adventure",
+    "Historical"
+   ],
+   "url": "https://www.gog.com/en/game/kingdom_come_deliverance_royal_edition",
+   "app": 368776
   },
   {
    "id": "1142020247",
@@ -908,6 +802,111 @@
    ],
    "url": "https://www.gog.com/en/game/dungeon_keeper_2",
    "app": 2616460
+  },
+  {
+   "id": "1207658934",
+   "score": {
+    "pct": 92,
+    "n": 611
+   },
+   "title": "Dungeon Keeper Gold™",
+   "savings": 83,
+   "now": 79,
+   "was": 475,
+   "genres": [
+    "Strategy",
+    "Action",
+    "Fantasy"
+   ],
+   "url": "https://www.gog.com/en/game/dungeon_keeper",
+   "app": 1996630
+  },
+  {
+   "id": "1207659027",
+   "score": {
+    "pct": 87,
+    "n": 465
+   },
+   "title": "Populous™: The Beginning",
+   "savings": 83,
+   "now": 79,
+   "was": 475,
+   "genres": [
+    "Strategy",
+    "Fantasy",
+    "Role-playing"
+   ],
+   "url": "https://www.gog.com/en/game/populous_the_beginning",
+   "app": 2616430
+  },
+  {
+   "id": "1207658936",
+   "score": {
+    "pct": 89,
+    "n": 626
+   },
+   "title": "Sid Meier's Alpha Centauri™ Planetary Pack",
+   "savings": 83,
+   "now": 79,
+   "was": 475,
+   "genres": [
+    "Strategy",
+    "Turn-based",
+    "Sci-fi"
+   ],
+   "url": "https://www.gog.com/en/game/sid_meiers_alpha_centauri",
+   "app": 2204130
+  },
+  {
+   "id": "1207660423",
+   "score": {
+    "pct": 760,
+    "n": null
+   },
+   "title": "Theme Park",
+   "savings": 83,
+   "now": 79,
+   "was": 475,
+   "genres": [
+    "Simulation",
+    "Building",
+    "Managerial"
+   ],
+   "url": "https://www.gog.com/en/game/theme_park"
+  },
+  {
+   "id": "1207658992",
+   "score": {
+    "pct": 920,
+    "n": null
+   },
+   "title": "Syndicate Plus™",
+   "savings": 83,
+   "now": 79,
+   "was": 475,
+   "genres": [
+    "Action",
+    "Real-time",
+    "Tactical"
+   ],
+   "url": "https://www.gog.com/en/game/syndicate"
+  },
+  {
+   "id": "1432782902",
+   "score": {
+    "pct": 720,
+    "n": null
+   },
+   "title": "Pathfinder: Kingmaker - Imperial Edition Bundle",
+   "savings": 81,
+   "now": 565,
+   "was": 2983,
+   "genres": [
+    "Role-playing",
+    "Adventure",
+    "Fantasy"
+   ],
+   "url": "https://www.gog.com/en/game/pathfinder_kingmaker_imperial_edition"
   }
  ],
  "events": [
@@ -1099,6 +1098,21 @@
    "url": "https://itad.link/01a187ad-2368-72dd-afc8-0c82c317116b/?app=tpolff",
    "ends": null,
    "genres": []
+  },
+  {
+   "store": "Steam",
+   "title": "Vampire Party",
+   "url": "https://itad.link/01a28a18-f78d-7208-a126-507167e58b0b/?app=tpolff",
+   "ends": "2026-12-20T17:00:00+01:00",
+   "app": 5711280,
+   "genres": [
+    "Action",
+    "Casual"
+   ],
+   "score": {
+    "pct": 100,
+    "n": 3
+   }
   },
   {
    "store": "Epic Game Store",
@@ -1467,14 +1481,6 @@
    "genres": []
   },
   {
-   "title": "Heroes of Might and Magic III: Complete Edition",
-   "savings": 75,
-   "now": 214,
-   "was": 859,
-   "url": "https://itad.link/018d959e-e7de-7105-86dd-1193bcfca56b/?app=tpolff",
-   "genres": []
-  },
-  {
    "title": "Silent Hunter 4: Wolves of the Pacific - Gold Edition",
    "savings": 75,
    "now": 312,
@@ -1523,6 +1529,14 @@
     "pct": 100,
     "n": 1
    }
+  },
+  {
+   "title": "Assassin's Creed Valhalla + Immortals Fenyx Rising Bundle",
+   "savings": 75,
+   "now": 1874,
+   "was": 7499,
+   "url": "https://itad.link/018d959e-98ac-71b4-b364-482ae297a6d1/?app=tpolff",
+   "genres": []
   }
  ],
  "humble": [
@@ -1663,21 +1677,6 @@
    "genres": []
   },
   {
-   "title": "Car Mechanic Simulator 2014",
-   "savings": 90,
-   "now": 50,
-   "was": 499,
-   "url": "https://itad.link/018d9386-3a07-70c2-aca8-dfcdb879c747/?app=tpolff",
-   "app": 270850,
-   "genres": [
-    "Simulation"
-   ],
-   "score": {
-    "pct": 82,
-    "n": 4052
-   }
-  },
-  {
    "title": "Metro Redux Bundle",
    "savings": 90,
    "now": 250,
@@ -1784,7 +1783,7 @@
    "title": "Wizardry Pack",
    "savings": 85,
    "now": 176,
-   "was": 1173,
+   "was": 1171,
    "url": "https://itad.link/018d9386-f735-71bb-afb0-1c5d5709b9ae/?app=tpolff",
    "genres": []
   },
@@ -1800,7 +1799,7 @@
    "title": "7th Guest + 11th Hour Pack",
    "savings": 85,
    "now": 117,
-   "was": 782,
+   "was": 781,
    "url": "https://itad.link/018d9386-ef37-7031-abe8-ae8ce2888c27/?app=tpolff",
    "genres": []
   },
@@ -1916,9 +1915,26 @@
    "was": 5249,
    "url": "https://itad.link/018d9386-b70a-716c-a3a2-f300767d25b6/?app=tpolff",
    "genres": []
+  },
+  {
+   "title": "Age of Fear: The Undead King",
+   "savings": 80,
+   "now": 220,
+   "was": 1099,
+   "url": "https://itad.link/018d9386-1bcb-72ac-a8d7-e550b06bbe29/?app=tpolff",
+   "app": 351480,
+   "genres": [
+    "Indie",
+    "RPG",
+    "Strategy"
+   ],
+   "score": {
+    "pct": 89,
+    "n": 294
+   }
   }
  ],
- "usd_gbp": 0.78282,
+ "usd_gbp": 0.78146,
  "wishlist": [],
  "steam_wishlist": [
   {
@@ -1939,8 +1955,8 @@
     "src": "itad"
    },
    "score": {
-    "pct": 85,
-    "n": 141379
+    "pct": 84,
+    "n": 141405
    }
   },
   {
@@ -1981,7 +1997,7 @@
    "low": {
     "flag": null,
     "ever": 198,
-    "now": 499,
+    "now": 481,
     "src": "itad"
    },
    "score": {
@@ -2027,12 +2043,12 @@
    "low": {
     "flag": "near",
     "ever": 816,
-    "now": 818,
+    "now": 817,
     "src": "itad"
    },
    "score": {
     "pct": 87,
-    "n": 36025
+    "n": 36063
    }
   },
   {
@@ -2099,7 +2115,7 @@
    },
    "score": {
     "pct": 87,
-    "n": 98138
+    "n": 98477
    }
   },
   {
@@ -2115,9 +2131,9 @@
     "Casual"
    ],
    "low": {
-    "flag": "low",
+    "flag": "near",
     "ever": 1612,
-    "now": 1611,
+    "now": 1613,
     "src": "itad"
    },
    "score": {
@@ -2167,7 +2183,7 @@
    },
    "score": {
     "pct": 48,
-    "n": 46211
+    "n": 46223
    }
   },
   {
