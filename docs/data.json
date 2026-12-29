@@ -1,30 +1,32 @@
 {
  "schema": 3,
- "updated": "2026-12-29T14:57:19+00:00",
+ "updated": "2026-12-29T23:31:52+00:00",
  "min_discount": 30,
  "epic": {
   "now": [
    {
-    "title": "Alien: Isolation",
-    "url": "https://store.epicgames.com/en-US/p/alien-isolation",
-    "starts": "2026-12-28T16:00:00.000Z",
-    "ends": "2026-12-29T16:00:00.000Z",
-    "app": 214490,
+    "title": "The Survivalists",
+    "url": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc",
+    "starts": "2026-12-29T16:00:00.000Z",
+    "ends": "2026-12-30T16:00:00.000Z",
+    "app": 897450,
     "genres": [
-     "Action"
+     "Action",
+     "Adventure",
+     "Casual"
     ],
     "score": {
-     "pct": 92,
-     "n": 49401
+     "pct": 76,
+     "n": 8181
     }
    }
   ],
   "upcoming": [
    {
-    "title": "Mystery Game 14 - Holiday Sale 2026",
+    "title": "Mystery Game 15 - Holiday Sale 2026",
     "url": "https://store.epicgames.com/en-US/p/[]",
-    "starts": "2026-12-29T16:00:00.000Z",
-    "ends": "2026-12-30T16:00:00.000Z",
+    "starts": "2026-12-30T16:00:00.000Z",
+    "ends": "2026-12-31T16:00:00.000Z",
     "genres": []
    }
   ]
@@ -62,23 +64,6 @@
    }
   },
   {
-   "id": 1817070,
-   "title": "Marvel’s Spider-Man Remastered",
-   "pct": 60,
-   "was": 4999,
-   "now": 1999,
-   "url": "https://store.steampowered.com/app/1817070",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Casual"
-   ],
-   "score": {
-    "pct": 96,
-    "n": 106096
-   }
-  },
-  {
    "id": 3768760,
    "title": "007 First Light",
    "pct": 50,
@@ -95,19 +80,20 @@
    }
   },
   {
-   "id": 3764200,
-   "title": "Resident Evil Requiem",
-   "pct": 43,
-   "was": 5999,
-   "now": 3419,
-   "url": "https://store.steampowered.com/app/3764200",
+   "id": 3164500,
+   "title": "Schedule I",
+   "pct": 40,
+   "was": 1675,
+   "now": 1005,
+   "url": "https://store.steampowered.com/app/3164500",
    "genres": [
     "Action",
-    "Adventure"
+    "Indie",
+    "Simulation"
    ],
    "score": {
-    "pct": 96,
-    "n": 121760
+    "pct": 97,
+    "n": 298285
    }
   },
   {
@@ -124,7 +110,7 @@
    ],
    "score": {
     "pct": 96,
-    "n": 773194
+    "n": 773452
    },
    "owned": true
   },
@@ -158,7 +144,24 @@
    ],
    "score": {
     "pct": 81,
-    "n": 80644
+    "n": 80648
+   }
+  },
+  {
+   "id": 2483190,
+   "title": "Forza Horizon 6",
+   "pct": 25,
+   "was": 5999,
+   "now": 4499,
+   "url": "https://store.steampowered.com/app/2483190",
+   "genres": [
+    "Racing",
+    "Simulation",
+    "Sports"
+   ],
+   "score": {
+    "pct": 81,
+    "n": 105083
    }
   },
   {
@@ -192,11 +195,29 @@
    ],
    "score": {
     "pct": 81,
-    "n": 21043
+    "n": 21062
    }
   }
  ],
  "gog": [
+  {
+   "id": "1091409855",
+   "score": {
+    "pct": 72,
+    "n": 25086
+   },
+   "title": "Outward Definitive Edition",
+   "savings": 95,
+   "now": 175,
+   "was": 3499,
+   "genres": [
+    "Role-playing",
+    "Fantasy",
+    "Survival"
+   ],
+   "url": "https://www.gog.com/en/game/outward_definitive_edition",
+   "app": 794260
+  },
   {
    "id": "1207659105",
    "score": {
@@ -213,6 +234,41 @@
     "Fantasy"
    ],
    "url": "https://www.gog.com/en/game/divinity_2_developers_cut"
+  },
+  {
+   "id": "1111208428",
+   "score": {
+    "pct": 780,
+    "n": null
+   },
+   "title": "BioShock™ 2 Remastered",
+   "savings": 90,
+   "now": 139,
+   "was": 1399,
+   "genres": [
+    "Shooter",
+    "FPP",
+    "Sci-fi"
+   ],
+   "url": "https://www.gog.com/en/game/bioshock_2_remastered"
+  },
+  {
+   "id": "1986644574",
+   "score": {
+    "pct": 87,
+    "n": 38962
+   },
+   "title": "Beyond: Two Souls",
+   "savings": 90,
+   "now": 169,
+   "was": 1699,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Narrative"
+   ],
+   "url": "https://www.gog.com/en/game/beyond_two_souls",
+   "app": 960990
   },
   {
    "id": "1942346586",
@@ -233,6 +289,24 @@
    "app": 6860
   },
   {
+   "id": "2055511884",
+   "score": {
+    "pct": 85,
+    "n": 28199
+   },
+   "title": "Heavy Rain",
+   "savings": 90,
+   "now": 169,
+   "was": 1699,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Narrative"
+   ],
+   "url": "https://www.gog.com/en/game/heavy_rain",
+   "app": 960910
+  },
+  {
    "id": "1403000599",
    "score": {
     "pct": 91,
@@ -249,24 +323,6 @@
    ],
    "url": "https://www.gog.com/en/game/saboteur",
    "app": 24880
-  },
-  {
-   "id": "1207658996",
-   "score": {
-    "pct": 69,
-    "n": 4348
-   },
-   "title": "Hitman: Codename 47",
-   "savings": 90,
-   "now": 69,
-   "was": 719,
-   "genres": [
-    "Action",
-    "Simulation",
-    "Stealth"
-   ],
-   "url": "https://www.gog.com/en/game/hitman_codename_47",
-   "app": 6900
   },
   {
    "id": "1275526091",
@@ -305,6 +361,24 @@
    "app": 6850
   },
   {
+   "id": "1207658996",
+   "score": {
+    "pct": 69,
+    "n": 4348
+   },
+   "title": "Hitman: Codename 47",
+   "savings": 90,
+   "now": 69,
+   "was": 719,
+   "genres": [
+    "Action",
+    "Simulation",
+    "Stealth"
+   ],
+   "url": "https://www.gog.com/en/game/hitman_codename_47",
+   "app": 6900
+  },
+  {
    "id": "1207659051",
    "score": {
     "pct": 900,
@@ -322,56 +396,22 @@
    "url": "https://www.gog.com/en/game/sid_meiers_colonization"
   },
   {
-   "id": "1207660853",
+   "id": "1207658755",
    "score": {
-    "pct": 820,
-    "n": null
+    "pct": 96,
+    "n": 120657
    },
-   "title": "Hitman 3: Contracts",
+   "title": "POSTAL 2",
    "savings": 90,
    "now": 85,
-   "was": 829,
-   "genres": [
-    "Action",
-    "TPP",
-    "Stealth"
-   ],
-   "url": "https://www.gog.com/en/game/hitman_contracts"
-  },
-  {
-   "id": "1407750955",
-   "score": {
-    "pct": 85,
-    "n": 7117
-   },
-   "title": "Tomb Raider I-III Remastered Starring Lara Croft",
-   "savings": 90,
-   "now": 249,
-   "was": 2499,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Exploration"
-   ],
-   "url": "https://www.gog.com/en/game/tomb_raider_i_to_iii_remastered",
-   "app": 2478970
-  },
-  {
-   "id": "1111208428",
-   "score": {
-    "pct": 780,
-    "n": null
-   },
-   "title": "BioShock™ 2 Remastered",
-   "savings": 90,
-   "now": 139,
-   "was": 1399,
+   "was": 850,
    "genres": [
     "Shooter",
-    "FPP",
-    "Sci-fi"
+    "Action",
+    "Modern"
    ],
-   "url": "https://www.gog.com/en/game/bioshock_2_remastered"
+   "url": "https://www.gog.com/en/game/postal_2",
+   "app": 223470
   },
   {
    "id": "1812138501",
@@ -392,22 +432,93 @@
    "app": 1608230
   },
   {
-   "id": "1207658755",
+   "id": "1207659037",
    "score": {
-    "pct": 96,
-    "n": 120657
+    "pct": 89,
+    "n": 47393
    },
-   "title": "POSTAL 2",
+   "title": "Alan Wake",
+   "savings": 90,
+   "now": 115,
+   "was": 1139,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Horror"
+   ],
+   "url": "https://www.gog.com/en/game/alan_wake",
+   "app": 108710
+  },
+  {
+   "id": "1207660853",
+   "score": {
+    "pct": 820,
+    "n": null
+   },
+   "title": "Hitman 3: Contracts",
    "savings": 90,
    "now": 85,
-   "was": 850,
+   "was": 829,
+   "genres": [
+    "Action",
+    "TPP",
+    "Stealth"
+   ],
+   "url": "https://www.gog.com/en/game/hitman_contracts"
+  },
+  {
+   "id": "1436434037",
+   "score": {
+    "pct": 91,
+    "n": 97584
+   },
+   "title": "METRO 2033 Redux",
+   "savings": 90,
+   "now": 179,
+   "was": 1779,
    "genres": [
     "Shooter",
-    "Action",
-    "Modern"
+    "FPP",
+    "Sci-fi"
    ],
-   "url": "https://www.gog.com/en/game/postal_2",
-   "app": 223470
+   "url": "https://www.gog.com/en/game/metro_2033_redux",
+   "app": 286690
+  },
+  {
+   "id": "1833855510",
+   "score": {
+    "pct": 840,
+    "n": null
+   },
+   "title": "Just Cause 2 - Complete Edition",
+   "savings": 90,
+   "now": 149,
+   "was": 1499,
+   "genres": [
+    "Action",
+    "TPP",
+    "Open World"
+   ],
+   "url": "https://www.gog.com/en/game/just_cause_2_complete_edition"
+  },
+  {
+   "id": "1257094744",
+   "score": {
+    "pct": 89,
+    "n": 7658
+   },
+   "title": "Tainted Grail: Conquest",
+   "savings": 90,
+   "now": 155,
+   "was": 1549,
+   "genres": [
+    "Role-playing",
+    "Fantasy",
+    "Strategy"
+   ],
+   "url": "https://www.gog.com/en/game/tainted_grail",
+   "app": 1199030,
+   "owned": true
   },
   {
    "id": "1900745791",
@@ -446,6 +557,23 @@
    "url": "https://www.gog.com/en/game/tomb_raider_anniversary",
    "app": 8000,
    "owned": true
+  },
+  {
+   "id": "1232709808",
+   "score": {
+    "pct": 0,
+    "n": null
+   },
+   "title": "Dungeons & Dragons: Enhanced Classics Ultimate Bundle",
+   "savings": 87,
+   "now": 1409,
+   "was": 11105,
+   "genres": [
+    "Role-playing",
+    "Real-time",
+    "Fantasy"
+   ],
+   "url": "https://www.gog.com/en/game/dungeons_dragons_enhanced_classics_ultimate_bundle"
   },
   {
    "id": "1810841502",
@@ -557,6 +685,25 @@
    "app": 307690
   },
   {
+   "id": "1449651388",
+   "score": {
+    "pct": 93,
+    "n": 94881
+   },
+   "title": "Grim Dawn",
+   "savings": 85,
+   "now": 345,
+   "was": 2299,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Role-playing"
+   ],
+   "url": "https://www.gog.com/en/game/grim_dawn",
+   "app": 219990,
+   "owned": true
+  },
+  {
    "id": "1296467424",
    "score": {
     "pct": 91,
@@ -573,40 +720,6 @@
    ],
    "url": "https://www.gog.com/en/game/mad_max",
    "app": 234140
-  },
-  {
-   "id": "1898192656",
-   "score": {
-    "pct": 380,
-    "n": null
-   },
-   "title": "Blade Runner - Enhanced Edition",
-   "savings": 85,
-   "now": 109,
-   "was": 719,
-   "genres": [
-    "TPP",
-    "Sci-fi",
-    "Adventure"
-   ],
-   "url": "https://www.gog.com/en/game/blade_runner_enhanced_edition"
-  },
-  {
-   "id": "1207658664",
-   "score": {
-    "pct": 860,
-    "n": null
-   },
-   "title": "Soldiers: Heroes of World War II",
-   "savings": 85,
-   "now": 65,
-   "was": 429,
-   "genres": [
-    "Strategy",
-    "Real-time",
-    "Tactical"
-   ],
-   "url": "https://www.gog.com/en/game/soldiers_heroes_of_world_war_ii"
   },
   {
    "id": "1426246476",
@@ -627,38 +740,22 @@
    "app": 7830
   },
   {
-   "id": "1724969043",
+   "id": "1182943037",
    "score": {
-    "pct": 900,
+    "pct": 820,
     "n": null
    },
-   "title": "Tomb Raider GOTY",
+   "title": "Kingdom Come: Deliverance Royal Edition",
    "savings": 85,
-   "now": 225,
-   "was": 1499,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Survival"
-   ],
-   "url": "https://www.gog.com/en/game/tomb_raider_goty"
-  },
-  {
-   "id": "2049660654",
-   "score": {
-    "pct": 840,
-    "n": null
-   },
-   "title": "Divinity: Original Sin - Enhanced Edition",
-   "savings": 85,
-   "now": 449,
-   "was": 2999,
+   "now": 525,
+   "was": 3499,
    "genres": [
     "Role-playing",
-    "Turn-based",
-    "Fantasy"
+    "Adventure",
+    "Historical"
    ],
-   "url": "https://www.gog.com/en/game/divinity_original_sin_enhanced_edition"
+   "url": "https://www.gog.com/en/game/kingdom_come_deliverance_royal_edition",
+   "app": 368776
   },
   {
    "id": "1446538488",
@@ -678,42 +775,55 @@
    "url": "https://www.gog.com/en/game/tomb_raider_ivi_remastered"
   },
   {
-   "id": "1423058931",
+   "id": "2049660654",
    "score": {
-    "pct": 88,
-    "n": 2252
+    "pct": 840,
+    "n": null
    },
-   "title": "LEGO Harry Potter: Years 5-7",
+   "title": "Divinity: Original Sin - Enhanced Edition",
    "savings": 85,
-   "now": 239,
-   "was": 1599,
+   "now": 449,
+   "was": 2999,
    "genres": [
-    "Action",
-    "Adventure",
-    "Platformer"
+    "Role-playing",
+    "Turn-based",
+    "Fantasy"
    ],
-   "url": "https://www.gog.com/en/game/lego_harry_potter_years_57",
-   "app": 204120,
-   "owned": true
+   "url": "https://www.gog.com/en/game/divinity_original_sin_enhanced_edition"
   },
   {
-   "id": "1423058817",
+   "id": "1724969043",
    "score": {
-    "pct": 85,
-    "n": 6492
+    "pct": 900,
+    "n": null
    },
-   "title": "LEGO Harry Potter: Years 1-4",
+   "title": "Tomb Raider GOTY",
    "savings": 85,
-   "now": 239,
-   "was": 1599,
+   "now": 225,
+   "was": 1499,
    "genres": [
     "Action",
     "Adventure",
-    "Platformer"
+    "Survival"
    ],
-   "url": "https://www.gog.com/en/game/lego_harry_potter_years_14",
-   "app": 21130,
-   "owned": true
+   "url": "https://www.gog.com/en/game/tomb_raider_goty"
+  },
+  {
+   "id": "1898192656",
+   "score": {
+    "pct": 380,
+    "n": null
+   },
+   "title": "Blade Runner - Enhanced Edition",
+   "savings": 85,
+   "now": 109,
+   "was": 719,
+   "genres": [
+    "TPP",
+    "Sci-fi",
+    "Adventure"
+   ],
+   "url": "https://www.gog.com/en/game/blade_runner_enhanced_edition"
   },
   {
    "id": "1207658959",
@@ -787,41 +897,6 @@
    "url": "https://www.gog.com/en/game/theme_park"
   },
   {
-   "id": "1207658936",
-   "score": {
-    "pct": 89,
-    "n": 626
-   },
-   "title": "Sid Meier's Alpha Centauri™ Planetary Pack",
-   "savings": 83,
-   "now": 79,
-   "was": 475,
-   "genres": [
-    "Strategy",
-    "Turn-based",
-    "Sci-fi"
-   ],
-   "url": "https://www.gog.com/en/game/sid_meiers_alpha_centauri",
-   "app": 2204130
-  },
-  {
-   "id": "1207659193",
-   "score": {
-    "pct": 860,
-    "n": null
-   },
-   "title": "Syndicate Wars™",
-   "savings": 83,
-   "now": 79,
-   "was": 475,
-   "genres": [
-    "Action",
-    "Sci-fi",
-    "Strategy"
-   ],
-   "url": "https://www.gog.com/en/game/syndicate_wars"
-  },
-  {
    "id": "1207658992",
    "score": {
     "pct": 920,
@@ -837,75 +912,6 @@
     "Tactical"
    ],
    "url": "https://www.gog.com/en/game/syndicate"
-  },
-  {
-   "id": "1264259540",
-   "score": {
-    "pct": 0,
-    "n": null
-   },
-   "title": "Prince of Persia Bundle",
-   "savings": 82,
-   "now": 609,
-   "was": 3436,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "url": "https://www.gog.com/en/game/prince_of_persia_bundle"
-  },
-  {
-   "id": "1127581981",
-   "score": {
-    "pct": 720,
-    "n": null
-   },
-   "title": "Pathfinder: Kingmaker - Enhanced Plus Edition",
-   "savings": 82,
-   "now": 289,
-   "was": 1599,
-   "genres": [
-    "Role-playing",
-    "Adventure",
-    "Fantasy"
-   ],
-   "url": "https://www.gog.com/en/game/pathfinder_kingmaker_explorer_edition"
-  },
-  {
-   "id": "1242989820",
-   "score": {
-    "pct": 820,
-    "n": null
-   },
-   "title": "The Elder Scrolls IV: Oblivion - Game of the Year Edition Deluxe",
-   "savings": 80,
-   "now": 319,
-   "was": 1599,
-   "genres": [
-    "Role-playing",
-    "Adventure",
-    "Fantasy"
-   ],
-   "url": "https://www.gog.com/en/game/elder_scrolls_iv_oblivion_game_of_the_year_edition_deluxe_the"
-  },
-  {
-   "id": "1711230643",
-   "score": {
-    "pct": 94,
-    "n": 226588
-   },
-   "title": "The Elder Scrolls V: Skyrim Special Edition",
-   "savings": 80,
-   "now": 699,
-   "was": 3499,
-   "genres": [
-    "Role-playing",
-    "Adventure",
-    "Fantasy"
-   ],
-   "url": "https://www.gog.com/en/game/the_elder_scrolls_v_skyrim_special_edition",
-   "app": 489830
   }
  ],
  "events": [
@@ -1092,6 +1098,13 @@
  ],
  "free": [
   {
+   "store": "Microsoft Store",
+   "title": "PlanetCraft: Block Craft Games",
+   "url": "https://itad.link/018d9386-af6b-70b5-b694-1cccd53059cd/?app=tpolff",
+   "ends": null,
+   "genres": []
+  },
+  {
    "store": "Epic Game Store",
    "title": "Wondering Heart",
    "url": "https://itad.link/01a13e99-270a-7277-9b7f-da40f4a3025d/?app=tpolff",
@@ -1103,13 +1116,6 @@
    "title": "PInlody Midnight Gold",
    "url": "https://itad.link/01a1b895-5ced-729e-b840-36763e0e04b1/?app=tpolff",
    "ends": "2027-01-09T02:28:00+01:00",
-   "genres": []
-  },
-  {
-   "store": "Epic Game Store",
-   "title": "Two Skateboards Driving Simulator",
-   "url": "https://itad.link/018d959c-5be8-72c9-8014-e5e6a4d85135/?app=tpolff",
-   "ends": "2027-01-11T00:00:00+01:00",
    "genres": []
   },
   {
@@ -1127,6 +1133,13 @@
     "pct": 0,
     "n": 0
    }
+  },
+  {
+   "store": "Epic Game Store",
+   "title": "Two Skateboards Driving Simulator",
+   "url": "https://itad.link/018d959c-5be8-72c9-8014-e5e6a4d85135/?app=tpolff",
+   "ends": "2027-01-11T00:00:00+01:00",
+   "genres": []
   },
   {
    "store": "Epic Game Store",
@@ -1150,40 +1163,9 @@
     "pct": 51,
     "n": 416
    }
-  },
-  {
-   "store": "Epic Game Store",
-   "title": "The Seven Enchantments",
-   "url": "https://itad.link/019681fc-0b1e-704b-93d7-c83a8081057d/?app=tpolff",
-   "ends": "2026-12-29T21:02:00+01:00",
-   "app": 3612720,
-   "genres": [
-    "Adventure",
-    "Indie"
-   ],
-   "score": {
-    "pct": 40,
-    "n": 10
-   }
   }
  ],
  "epic_deals": [
-  {
-   "title": "Space Explore",
-   "savings": 90,
-   "now": 79,
-   "was": 799,
-   "url": "https://itad.link/018d959b-aa0e-73ea-9baf-01867e2bca12/?app=tpolff",
-   "app": 1583190,
-   "genres": [
-    "Adventure",
-    "Simulation"
-   ],
-   "score": {
-    "pct": 37,
-    "n": 8
-   }
-  },
   {
    "title": "Hercule Poirot - The First Cases",
    "savings": 90,
@@ -1209,27 +1191,27 @@
    "genres": []
   },
   {
+   "title": "Kids Learn",
+   "savings": 85,
+   "now": 83,
+   "was": 559,
+   "url": "https://itad.link/018d959b-b506-7274-9701-72b9a12c4358/?app=tpolff",
+   "app": 890210,
+   "genres": [
+    "Casual",
+    "Indie"
+   ],
+   "score": {
+    "pct": 50,
+    "n": 12
+   }
+  },
+  {
    "title": "Game and Soundtrack Bundle",
    "savings": 85,
    "now": 194,
    "was": 1299,
    "url": "https://itad.link/019fd49b-4bba-7061-a010-4647b617fa5b/?app=tpolff",
-   "genres": []
-  },
-  {
-   "title": "MotoGP™21 - VIP Multiplier Pack",
-   "savings": 85,
-   "now": 59,
-   "was": 399,
-   "url": "https://itad.link/018d959e-e749-72e0-9e7c-1db95aecbc84/?app=tpolff",
-   "genres": []
-  },
-  {
-   "title": "MotoGP™21 - Limited Edition Liveries",
-   "savings": 85,
-   "now": 59,
-   "was": 399,
-   "url": "https://itad.link/018d959e-e748-71b6-9479-039290c147ed/?app=tpolff",
    "genres": []
   },
   {
@@ -1251,6 +1233,14 @@
    "now": 374,
    "was": 2499,
    "url": "https://itad.link/018d959d-fae7-7000-95cc-39e39bd99590/?app=tpolff",
+   "genres": []
+  },
+  {
+   "title": "Astria Ascending - The Art of Astria Ascending",
+   "savings": 85,
+   "now": 59,
+   "was": 399,
+   "url": "https://itad.link/018d959e-7910-7206-ade5-3f5dde7bf71f/?app=tpolff",
    "genres": []
   },
   {
@@ -1278,11 +1268,35 @@
    "genres": []
   },
   {
+   "title": "Operation Eagle",
+   "savings": 85,
+   "now": 266,
+   "was": 1779,
+   "url": "https://itad.link/018d959e-987a-7354-b509-d51bd15fbf4f/?app=tpolff",
+   "genres": []
+  },
+  {
+   "title": "Original Soundtrack",
+   "savings": 80,
+   "now": 159,
+   "was": 799,
+   "url": "https://itad.link/018d959e-e78d-7218-995b-cb37bd59f9a5/?app=tpolff",
+   "genres": []
+  },
+  {
    "title": "Trials Rising Crash n Sunburn",
    "savings": 80,
    "now": 199,
    "was": 999,
    "url": "https://itad.link/018d959f-7378-7253-acd2-311e9488f7ed/?app=tpolff",
+   "genres": []
+  },
+  {
+   "title": "112 Operator - Masks - CHARITY",
+   "savings": 80,
+   "now": 47,
+   "was": 239,
+   "url": "https://itad.link/01988531-1e53-7260-910e-9dfcdb8d2cee/?app=tpolff",
    "genres": []
   },
   {
@@ -1304,6 +1318,14 @@
    "now": 111,
    "was": 559,
    "url": "https://itad.link/01988531-1e54-728c-b63b-dd878cb93aef/?app=tpolff",
+   "genres": []
+  },
+  {
+   "title": "Road 96 Hitchhiker Bundle",
+   "savings": 80,
+   "now": 493,
+   "was": 2466,
+   "url": "https://itad.link/018d959e-889d-712d-9d49-f7f686f996d8/?app=tpolff",
    "genres": []
   },
   {
@@ -1339,6 +1361,19 @@
    "genres": []
   },
   {
+   "title": "No Longer Home Soundtrack",
+   "savings": 80,
+   "now": 143,
+   "was": 719,
+   "url": "https://itad.link/018d959e-88a8-7112-93e8-e2244b151335/?app=tpolff",
+   "app": 1629750,
+   "genres": [],
+   "score": {
+    "pct": 100,
+    "n": 1
+   }
+  },
+  {
    "title": "An Act of Creation",
    "savings": 80,
    "now": 119,
@@ -1363,11 +1398,11 @@
    "genres": []
   },
   {
-   "title": "RollerCoaster Tycoon Adventures",
+   "title": "Expeditions: Viking - Soundtrack and Art Book",
    "savings": 75,
-   "now": 624,
-   "was": 2499,
-   "url": "https://itad.link/018d959f-7384-73a1-bfd8-db3bfe68bac2/?app=tpolff",
+   "now": 199,
+   "was": 799,
+   "url": "https://itad.link/018d959e-78cc-724a-95f8-87b184d0aab0/?app=tpolff",
    "genres": []
   },
   {
@@ -1416,11 +1451,11 @@
    }
   },
   {
-   "title": "BIOMUTANT - Soundtrack",
+   "title": "Assassin's Creed Valhalla + Immortals Fenyx Rising Bundle",
    "savings": 75,
-   "now": 99,
-   "was": 399,
-   "url": "https://itad.link/018d959e-9881-7110-8034-be7ea57eacfa/?app=tpolff",
+   "now": 1874,
+   "was": 7499,
+   "url": "https://itad.link/018d959e-98ac-71b4-b364-482ae297a6d1/?app=tpolff",
    "genres": []
   },
   {
@@ -1430,6 +1465,21 @@
    "was": 899,
    "url": "https://itad.link/018d959f-1431-71b1-ab82-485f49c3ea04/?app=tpolff",
    "genres": []
+  },
+  {
+   "title": "HUMANKIND™ Digital Deluxe Upgrade",
+   "savings": 75,
+   "now": 200,
+   "was": 800,
+   "url": "https://itad.link/018d959e-8879-70d2-ad2d-8159e9fde2db/?app=tpolff",
+   "app": 1633650,
+   "genres": [
+    "Strategy"
+   ],
+   "score": {
+    "pct": 0,
+    "n": 0
+   }
   },
   {
    "title": "Aeon Must Die! - Wrathful King Set",
@@ -1445,14 +1495,6 @@
    "now": 99,
    "was": 399,
    "url": "https://itad.link/018d959e-08a0-73f6-aeda-7746c8a7255d/?app=tpolff",
-   "genres": []
-  },
-  {
-   "title": "The Textorcist: The Village - Soundtrack",
-   "savings": 75,
-   "now": 42,
-   "was": 169,
-   "url": "https://itad.link/018d959d-fab5-71f7-8e9e-771ecbf660bb/?app=tpolff",
    "genres": []
   },
   {
@@ -1477,38 +1519,6 @@
    "now": 299,
    "was": 1199,
    "url": "https://itad.link/018d959d-736c-7387-ab21-3429b577dd38/?app=tpolff",
-   "genres": []
-  },
-  {
-   "title": "Rusviet Revolution",
-   "savings": 75,
-   "now": 94,
-   "was": 379,
-   "url": "https://itad.link/018d959e-f658-71d5-a3e0-318612b947d8/?app=tpolff",
-   "genres": []
-  },
-  {
-   "title": "Child of Light - Ultimate Edition",
-   "savings": 70,
-   "now": 509,
-   "was": 1699,
-   "url": "https://itad.link/018d959f-81c6-72af-bfc9-1538e8bb1eb9/?app=tpolff",
-   "genres": []
-  },
-  {
-   "title": "THIEF The Forsaken  Challenge Map",
-   "savings": 70,
-   "now": 119,
-   "was": 399,
-   "url": "https://itad.link/018d959b-a9f6-7282-b2c8-e3612d19165b/?app=tpolff",
-   "genres": []
-  },
-  {
-   "title": "CastleStorm 2",
-   "savings": 70,
-   "now": 479,
-   "was": 1599,
-   "url": "https://itad.link/018d959f-13b5-7281-8d9a-1a1ddbb32e8c/?app=tpolff",
    "genres": []
   }
  ],
@@ -1562,6 +1572,22 @@
    "genres": []
   },
   {
+   "title": "Commander Bug Wars",
+   "savings": 90,
+   "now": 90,
+   "was": 899,
+   "url": "https://itad.link/01943d72-1f60-72f0-b4e2-330dd12b7e19/?app=tpolff",
+   "app": 2881810,
+   "genres": [
+    "RPG",
+    "Strategy"
+   ],
+   "score": {
+    "pct": 77,
+    "n": 18
+   }
+  },
+  {
    "title": "Paws Against the World",
    "savings": 90,
    "now": 60,
@@ -1612,30 +1638,6 @@
    }
   },
   {
-   "title": "Invasion Protocol",
-   "savings": 90,
-   "now": 90,
-   "was": 899,
-   "url": "https://itad.link/019ff6b9-050f-73f5-a3c4-0f9e4c0438fd/?app=tpolff",
-   "app": 4586620,
-   "genres": [
-    "Action",
-    "Casual"
-   ],
-   "score": {
-    "pct": 100,
-    "n": 12
-   }
-  },
-  {
-   "title": "Marc Eck's Getting Up: Contents Under Pressure",
-   "savings": 90,
-   "now": 120,
-   "was": 1199,
-   "url": "https://itad.link/018d9386-9322-7103-8a74-0e6abf47c184/?app=tpolff",
-   "genres": []
-  },
-  {
    "title": "King's Bounty: Dark Side Premium",
    "savings": 85,
    "now": 195,
@@ -1652,14 +1654,6 @@
    "genres": []
   },
   {
-   "title": "Shadow Warrior: Special Edition",
-   "savings": 85,
-   "now": 465,
-   "was": 3099,
-   "url": "https://itad.link/018d9386-c4ba-7230-877e-a77aba45e8b5/?app=tpolff",
-   "genres": []
-  },
-  {
    "title": "Letters - Artbook",
    "savings": 85,
    "now": 31,
@@ -1668,36 +1662,11 @@
    "genres": []
   },
   {
-   "title": "Touhou Spell Carnival",
-   "savings": 85,
-   "now": 630,
-   "was": 4199,
-   "url": "https://itad.link/0198c9ce-7ff5-73dc-9d0c-3492a8ee372b/?app=tpolff",
-   "app": 3469190,
-   "genres": [
-    "Action",
-    "RPG",
-    "Strategy"
-   ],
-   "score": {
-    "pct": 77,
-    "n": 53
-   }
-  },
-  {
    "title": "Neptunia Riders VS Dogoos - Art Book + Wallpaper",
    "savings": 85,
    "now": 139,
    "was": 929,
    "url": "https://itad.link/01971853-1d4b-700b-9a0c-c4cfc30f11fd/?app=tpolff",
-   "genres": []
-  },
-  {
-   "title": "Watch Dogs® Legions",
-   "savings": 85,
-   "now": 750,
-   "was": 4999,
-   "url": "https://itad.link/018d9386-f4bd-7272-b7f0-9c855187fe03/?app=tpolff",
    "genres": []
   },
   {
@@ -1725,6 +1694,14 @@
    "genres": []
   },
   {
+   "title": "Red Faction Collection",
+   "savings": 80,
+   "now": 1050,
+   "was": 5249,
+   "url": "https://itad.link/018d9386-b70a-716c-a3a2-f300767d25b6/?app=tpolff",
+   "genres": []
+  },
+  {
    "title": "Death end re;Quest / デス エンド リクエスト / 死亡終局 輪廻試練",
    "savings": 80,
    "now": 476,
@@ -1749,11 +1726,27 @@
    "genres": []
   },
   {
+   "title": "Gods Will Be Watching Special Edition",
+   "savings": 80,
+   "now": 300,
+   "was": 1499,
+   "url": "https://itad.link/018d9386-6c9a-735d-8074-974aa8fbb0e8/?app=tpolff",
+   "genres": []
+  },
+  {
    "title": "Okhlos",
    "savings": 80,
    "now": 200,
    "was": 999,
    "url": "https://itad.link/018d9386-a519-7087-b979-a3f91be21d6d/?app=tpolff",
+   "genres": []
+  },
+  {
+   "title": "FRAMED Collection Deluxe Edition",
+   "savings": 80,
+   "now": 260,
+   "was": 1299,
+   "url": "https://itad.link/018d9386-67fb-733d-bf16-792abf8f6f9a/?app=tpolff",
    "genres": []
   },
   {
@@ -1765,11 +1758,11 @@
    "genres": []
   },
   {
-   "title": "Dragon Star Varnir - Complete Deluxe Edition Bundle",
+   "title": "Aveyond Bundle",
    "savings": 80,
-   "now": 807,
-   "was": 4034,
-   "url": "https://itad.link/018d9386-51a1-7039-8935-98cec93032a8/?app=tpolff",
+   "now": 560,
+   "was": 2800,
+   "url": "https://itad.link/018d9386-2b4d-731d-93c3-6e81ad655883/?app=tpolff",
    "genres": []
   },
   {
@@ -1805,6 +1798,22 @@
    "genres": []
   },
   {
+   "title": "Light Fairytale Episode 2 Collector Edition",
+   "savings": 80,
+   "now": 217,
+   "was": 1087,
+   "url": "https://itad.link/018d9386-8d15-7316-9d2e-9436eb6aca09/?app=tpolff",
+   "genres": []
+  },
+  {
+   "title": "Light Fairytale Prologue Collector Edition",
+   "savings": 80,
+   "now": 432,
+   "was": 2161,
+   "url": "https://itad.link/018d9386-8d15-7316-9d2e-9436efd484b5/?app=tpolff",
+   "genres": []
+  },
+  {
    "title": "No Longer Home Farewell Edition",
    "savings": 80,
    "now": 330,
@@ -1830,23 +1839,6 @@
    }
   },
   {
-   "title": "Burning Faith",
-   "savings": 80,
-   "now": 234,
-   "was": 1171,
-   "url": "https://itad.link/0196a80f-d60e-7248-8556-35fc16575f81/?app=tpolff",
-   "app": 1798150,
-   "genres": [
-    "Indie",
-    "RPG",
-    "Simulation"
-   ],
-   "score": {
-    "pct": 55,
-    "n": 9
-   }
-  },
-  {
    "title": "The Pale Beyond Collector's Edition",
    "savings": 80,
    "now": 428,
@@ -1863,29 +1855,20 @@
    "genres": []
   },
   {
+   "title": "Rune Factory 3 Special - Digital Deluxe Edition",
+   "savings": 80,
+   "now": 900,
+   "was": 4499,
+   "url": "https://itad.link/01993b43-5e4f-7075-ae70-dbc3fb84b929/?app=tpolff",
+   "genres": []
+  },
+  {
    "title": "Neptunia Game Maker R:Evolution - Deluxe Pack",
    "savings": 80,
    "now": 256,
    "was": 1279,
    "url": "https://itad.link/019978c2-278c-7310-9429-55a5159b035b/?app=tpolff",
    "genres": []
-  },
-  {
-   "title": "Autonauts vs PirateBots",
-   "savings": 80,
-   "now": 320,
-   "was": 1599,
-   "url": "https://itad.link/018d9386-2b45-7271-bf77-f688a0808ff5/?app=tpolff",
-   "app": 1907720,
-   "genres": [
-    "Casual",
-    "Indie",
-    "Simulation"
-   ],
-   "score": {
-    "pct": 80,
-    "n": 339
-   }
   },
   {
    "title": "Isle of Skye",
@@ -1905,15 +1888,15 @@
    }
   },
   {
-   "title": "Dark Rose Valkyrie - Deluxe Bundle",
-   "savings": 77,
-   "now": 417,
-   "was": 1814,
-   "url": "https://itad.link/018d9386-47bf-7291-b61c-dd26ad4fb629/?app=tpolff",
+   "title": "Dragon Star Varnir - DLC Bundle",
+   "savings": 79,
+   "now": 711,
+   "was": 3387,
+   "url": "https://itad.link/018d9386-51a2-720e-8e9a-2459e850a5bc/?app=tpolff",
    "genres": []
   }
  ],
- "usd_gbp": 0.78241,
+ "usd_gbp": 0.78236,
  "wishlist": [],
  "steam_wishlist": [
   {
@@ -2110,9 +2093,9 @@
     "Casual"
    ],
    "low": {
-    "flag": "low",
+    "flag": "near",
     "ever": 1612,
-    "now": 1611,
+    "now": 1617,
     "src": "itad"
    },
    "score": {
@@ -2183,7 +2166,7 @@
    },
    "score": {
     "pct": 48,
-    "n": 46377
+    "n": 46383
    }
   },
   {
